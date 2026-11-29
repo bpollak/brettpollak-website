@@ -29,7 +29,7 @@ export type NowSnapshot = {
 };
 
 export const currentNow: NowSnapshot = {
-  lastUpdated: "2026-11-22",
+  lastUpdated: "2026-11-29",
   location: "San Diego, California",
   intro:
     "A short record of where my attention is going, at UC San Diego and on the apps I build. Updated when something material changes.",
@@ -37,27 +37,27 @@ export const currentNow: NowSnapshot = {
     {
       label: "Institutional AI at UC San Diego",
       body:
-        "TritonGPT runs across campus and defaults to university-hosted infrastructure, so routine traffic stays on hardware we control. Voice Mode, an in-chat coding sandbox, and a Canvas LMS integration are live. In November we put the platform in front of campus in one session with about 600 attendees, and the sharpest feedback was simple: show the first click, not just finished demos. December's session is step by step, one tool at a time. The proposed follow-on is a five-session series through spring on the same format, alongside a campus AI council that is still forming.",
+        "TritonGPT runs across campus and defaults to university-hosted infrastructure, so routine traffic stays on hardware we control. Voice Mode, an in-chat coding sandbox, and a Canvas LMS integration are live. The November town hall drew about 600 people and the sharpest feedback was simple: show the first click, not a finished demo. December's session is step by step, one tool at a time, and the proposed follow-on is a five-session series through spring alongside a campus AI council that is still forming. Late November brought the first statewide press: CalMatters called TritonGPT the most advanced university-controlled AI platform in California, and the community college system now cites UC San Diego as a partner in its own AI network proposal.",
     },
     {
       label: "Developer enablement and operational agents",
       body:
-        "The TritonAI Harness is the supported build path for campus developers. It is on 0.4.2 with a rebuilt training course, and more than 400 active installs since October. On-premises inference carries no recharge for campus administrative work, while cloud routes bill to a departmental chartstring. Access stopped being the constraint this year. Fluency is the constraint now. Meanwhile, supervised agents are moving into core workflows, including offer-drafting with peer benchmarks, self-service AI platform access requests, and leadership Q&A over institutional data.",
+        "The TritonAI Harness is the supported build path for campus developers, with a rebuilt training course and regular releases on the 0.4 line. On-premises inference carries no recharge for campus administrative work, while cloud routes bill to a departmental chartstring. Access stopped being the constraint this year. Fluency is the constraint now. The team publishes an anonymous usage snapshot, so adoption claims are checkable instead of asserted. Supervised agents are moving into core workflows: offer drafting with peer benchmarks, self-service access requests, and leadership Q&A over institutional data.",
     },
     {
       label: "Shared infrastructure across campuses",
       body:
-        "The shared TritonAI platform now supports peer institutions including UC Berkeley (BearGPT), UC Merced (SCOUT), UC Agriculture and Natural Resources, and Fairleigh Dickinson University (FredGPT). I've been taking the Harness to the systemwide AI community of practice as a UC-agnostic build platform, and the first non-UC institutions are asking about it. GPU capacity for data science, machine learning, and teaching is funded and being built out under PARASOL, the platform's new name. On core infrastructure, on-premises capacity is going up, not down, while we modernize the campus data platform and identity registry.",
+        "The shared TritonAI platform now carries a handful of partner institutions, each running its own branded assistant on the same infrastructure, and institutions outside the UC system are asking about the same model. I've been taking the Harness to the systemwide AI community of practice as a UC-agnostic build platform. GPU capacity for data science, machine learning, and teaching is funded and being built out under Parasol, the platform's new name. On core infrastructure, on-premises capacity is going up, not down, while we modernize the campus data platform and identity registry.",
     },
     {
       label: "Systemwide and national AI governance",
       body:
-        "I serve on the inaugural NASH AI Advisory Board, the first national AI effort built exclusively for public higher education systems, on its Data Infrastructure and Privacy working group. My focus across systemwide and national conversations is consistent: one gateway in front of every model, access governed by data classification, and usage metering from day one.",
+        "I serve on the inaugural NASH AI Advisory Board, the first national AI effort built exclusively for public higher education systems, on its Data Infrastructure and Privacy working group. Across systemwide and national conversations my focus is the same: one gateway in front of every model, access governed by data classification, and usage metering from day one.",
     },
     {
       label: "The apps I build",
       body:
-        "Resolution Companion 1.6.1 is live on the App Store with per-habit reminders and polish fixes, and a New Year release is next. Horse Racing Companion 1.0.3 shipped its fall meet updates for Del Mar's Bing Crosby meet (Nov 6–29). Steel City Gameday 1.0.8 is mid-season with public Crew chat, weekly matchup cards, and live Flash Picks. I built a single-chat phone client for the Harness. It's in TestFlight: one conversation, no thread or model picking.",
+        "Resolution Companion 1.6.1 is live with per-habit reminders, and the next version has cleared review and is waiting on the store to serve it. Steel City Gameday shipped a navigation rebuild, a sticker pack, and a picks-first site refresh this week. Harness Chat, the phone client I built for the Harness, is on the App Store: a notification can show a short title only the phone can read, never the answer. I also started a voice-immersion language app; it's in TestFlight.",
     },
   ],
 };
