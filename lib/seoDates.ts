@@ -29,7 +29,7 @@ export const staticPageDates: Record<string, string> = {
   ...Object.fromEntries(projectWalkthroughs.map(project => [`/products/${project.slug}`, "2026-09-07"])),
   "/": "2026-11-29",  // homepage: Resolution Companion 1.7.0, Steel City Gameday 1.0.11
   "/work": "2026-11-20",  // TritonAI case study updated through 2026
-  "/about": "2026-11-24",  // four App Store apps
+  "/about": "2026-11-29",  // Harness build path, partner list, CalMatters coverage
   "/tritongpt": "2026-11-26",  // Visual redesign: screenshots, demo player, results charts, roadmap timeline
   "/speaking": "2026-11-20",  // refreshed bio, 2026 topics, May 2026 UC AI Council featured session
   "/products": "2026-11-25",  // Harness Chat spotlight + case study; App Store count, Pocket Relay 1.2.0
