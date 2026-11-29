@@ -1001,8 +1001,9 @@ export default function TritonGPTContent() {
       {/* ---------------- Recognition ---------------- */}
       <section className="mx-auto max-w-7xl px-6 py-16">
         <p className="rule-label mb-6">External recognition</p>
-        <div className="grid gap-4 md:grid-cols-2">
+        <div className="grid gap-4 md:grid-cols-3">
           {[
+            { title: 'CalMatters', note: 'Nov 2026: "the most advanced, university-controlled AI platform" in California', href: 'https://calmatters.org/education/higher-education/2026/11/california-colleges-ai/', tone: 'green' as Tone },
             { title: 'CIO 100 Award', note: '2025 CIO 100 recipient', href: 'https://www.cio.com/article/4032770/unpacking-uc-san-diegos-use-of-llms-to-boost-access-to-knowledge.html', tone: 'gold' as Tone },
             { title: 'Gartner Eye on Innovation', note: 'Finalist in the education category', href: 'https://www.gartner.com/en/about/awards/eye-on-innovation', tone: 'blue' as Tone },
           ].map((award) => (
