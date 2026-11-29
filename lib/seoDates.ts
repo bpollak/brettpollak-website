@@ -34,7 +34,7 @@ export const staticPageDates: Record<string, string> = {
   "/speaking": "2026-11-20",  // refreshed bio, 2026 topics, May 2026 UC AI Council featured session
   "/products": "2026-11-25",  // Harness Chat spotlight + case study; App Store count, Pocket Relay 1.2.0
   "/products/resolution-companion": "2026-11-25",  // status names the App Store listing title
-  "/products/tritonai-harness-chat": "2026-11-25",  // new: Harness Chat beta case study
+  "/products/tritonai-harness-chat": "2026-11-29",  // refreshed for 1.3.x: current screenshots, Ideas, Library, sharing, King Triton status
   "/products/pocket-relay": "2026-11-25",  // Pocket Relay 1.2.0: encrypted relay, one-command setup
   "/products/passports-visitor-management": "2026-11-20",  // clarified prototype vs campus production
   "/products/cason-recruiting-crm": "2026-07-14",

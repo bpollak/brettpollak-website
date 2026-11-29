@@ -224,7 +224,7 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
   {
     "slug": "tritonai-harness-chat",
     "image": "/harness-chat-pocket.jpg",
-    "imageAlt": "TritonAI Harness Chat on an iPhone: the TritonAI assistant asks \"What can I do for you?\" with suggested requests, under the line \"Your work computer, right in your pocket.\"",
+    "imageAlt": "TritonAI Harness Chat on an iPhone: King Triton waves above \"What can I do for you?\" and three suggested requests, under the line \"Your work computer, right in your pocket.\"",
     "imageCaption": "App Store screenshots of the built-in demo, which uses sample answers rather than anyone's real information.",
     "imageWidth": 598,
     "imageHeight": 1300,
@@ -238,7 +238,11 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
       "Ask in your own words; the Harness on your computer does the work",
       "Answers about how things are done at UC San Diego, with the source",
       "Drafts of emails, agendas, and summaries to copy or open in Mail and send yourself",
+      "Attach or paste a photo or a document, or share a page or file from another app",
       "Scheduled routines, such as a morning brief or meeting prep",
+      "Ideas for what to ask next, and a searchable Library of everything it wrote",
+      "King Triton shows what the assistant is doing and raises a hand when it needs your OK",
+      "Notifications that say what a finished request was about, with a switch to turn that off",
       "Asks before opening a web page, and can ask before every step",
       "Requests and answers go only to your own computer"
     ],
@@ -249,11 +253,11 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
       ],
       [
         "Ask from your phone",
-        "Type or speak a question or a small task. The Harness on your computer does the work with the files, calendar, and tools it already has, and the answer appears in the conversation."
+        "Type or speak a question or a small task, and add a photo, a document, or a page shared from another app if it helps. The Harness on your computer does the work with the files, calendar, and tools it already has, and the answer appears in the conversation."
       ],
       [
         "Stay in charge",
-        "Approve steps when it asks, then review what it wrote. Drafts are for you to send yourself; nothing is sent on your behalf."
+        "King Triton at the top of the chat shows what the assistant is doing and raises a hand when it needs your OK. Approve the step, then review what it wrote. Drafts are for you to send yourself; nothing is sent on your behalf."
       ]
     ],
     "boundary": "An experiment, not a supported UC San Diego service. The beta is for UC San Diego employees who already use the TritonAI Harness on a Mac or PC, and it may or may not go further. The app is listed on the App Store, but apart from its demo it does nothing without a connected Harness: the computer has to be on with the Harness open, and the phone needs the same Wi-Fi, or Tailscale on both devices to work from anywhere. Requires iOS 18 or later.",
@@ -262,14 +266,14 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
     "gallery": [
       {
         "image": "/harness-chat-answer.jpg",
-        "alt": "Harness Chat demo answering \"How do I get reimbursed for a conference trip?\" in three steps, with its source linked",
+        "alt": "Harness Chat demo answering \"How do I get reimbursed for a conference trip?\" in three steps with its source linked, and King Triton at the top of the chat",
         "width": 598,
         "height": 1300,
         "caption": "Ask in your own words: a plain answer with the source it came from."
       },
       {
         "image": "/harness-chat-approval.jpg",
-        "alt": "Harness Chat asking \"Open blink.ucsd.edu to look this up?\" with Yes once, No, and Yes and don't ask again buttons",
+        "alt": "Harness Chat showing \"I need your OK to keep going\" and asking \"Open blink.ucsd.edu to look this up?\" with Yes once, No, and Yes and don't ask again buttons",
         "width": 598,
         "height": 1300,
         "caption": "Nothing happens without your OK: the assistant asks before it opens a web page."
@@ -287,6 +291,27 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
         "width": 598,
         "height": 1300,
         "caption": "Routines that run on your computer while you are away, with answers delivered to the conversation."
+      },
+      {
+        "image": "/harness-chat-ideas.jpg",
+        "alt": "Harness Chat Ideas to try screen: two chats to pick up from today, then suggested requests from the computer such as a reimbursement question, a reminder email, and tomorrow's calendar",
+        "width": 598,
+        "height": 1300,
+        "caption": "Ideas for what to ask next: chats to pick up, and requests suggested by your computer."
+      },
+      {
+        "image": "/harness-chat-share.jpg",
+        "alt": "Harness Chat with a shared web address and the request \"Summarize this page for me\", asking for an OK before it opens the page",
+        "width": 598,
+        "height": 1300,
+        "caption": "Share a page or a file from another app. It still asks before opening anything."
+      },
+      {
+        "image": "/harness-chat-library.jpg",
+        "alt": "Harness Chat Library screen listing three earlier answers, an agenda outline, a reminder email, and reimbursement steps, above a search box",
+        "width": 598,
+        "height": 1300,
+        "caption": "The Library keeps everything it wrote, with search."
       }
     ]
   },
