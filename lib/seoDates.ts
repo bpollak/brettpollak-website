@@ -27,13 +27,13 @@ export const SITE_URL = "https://brettcpollak.com";
  */
 export const staticPageDates: Record<string, string> = {
   ...Object.fromEntries(projectWalkthroughs.map(project => [`/products/${project.slug}`, "2026-09-07"])),
-  "/": "2026-11-25",  // homepage: Harness Chat spotlight, featured podcast band, Pocket Relay 1.2.0
+  "/": "2026-11-29",  // homepage: Resolution Companion 1.7.0, Steel City Gameday 1.0.11
   "/work": "2026-11-20",  // TritonAI case study updated through 2026
   "/about": "2026-11-24",  // four App Store apps
   "/tritongpt": "2026-11-26",  // Visual redesign: screenshots, demo player, results charts, roadmap timeline
   "/speaking": "2026-11-20",  // refreshed bio, 2026 topics, May 2026 UC AI Council featured session
   "/products": "2026-11-25",  // Harness Chat spotlight + case study; App Store count, Pocket Relay 1.2.0
-  "/products/resolution-companion": "2026-11-25",  // status names the App Store listing title
+  "/products/resolution-companion": "2026-11-29",  // version 1.7.0 live on the App Store
   "/products/tritonai-harness-chat": "2026-11-29",  // refreshed for 1.3.x: current screenshots, Ideas, Library, sharing, King Triton status
   "/products/pocket-relay": "2026-11-25",  // Pocket Relay 1.2.0: encrypted relay, one-command setup
   "/products/passports-visitor-management": "2026-11-20",  // clarified prototype vs campus production

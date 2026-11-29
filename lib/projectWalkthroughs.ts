@@ -10,14 +10,14 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
     "slug": "resolution-companion",
     "image": "/resolution-companion-social.webp",
     "imageAlt": "Resolution Companion: a real app screen showing a reading habit and its two-minute alternative, with the app name and tagline.",
-    "imageCaption": "Current social card from resolutioncompanion.com. App screens below show the core Today, Plan, Journey, and Coach flows; version 1.6.1 is live on the App Store.",
+    "imageCaption": "Current social card from resolutioncompanion.com. App screens below show the core Today, Plan, Journey, and Coach flows; version 1.7.0 is live on the App Store.",
     "imageWidth": 1200,
     "imageHeight": 630,
     "title": "Resolution Companion",
     "group": "app-store",
     "category": "AI-powered habit building",
-    "status": "Available on iOS as “Resolution: Habit Tracker” · v1.6.1",
-    "description": "An iPhone app for identity-based habit change: define who you're becoming, complete small daily actions, and review progress with an AI coach. Version 1.6.1 is now live on the App Store.",
+    "status": "Available on iOS as “Resolution: Habit Tracker” · v1.7.0",
+    "description": "An iPhone app for identity-based habit change: define who you're becoming, complete small daily actions, and review progress with an AI coach. Version 1.7.0 is now live on the App Store.",
     "purpose": "Most habit apps count streaks, and one broken streak ends the habit. Resolution Companion starts from identity instead: name who you are becoming, then log small daily actions that reinforce it, with an AI coach in the loop for the days when motivation runs out.",
     "features": [
       "Identity-based plans, not streak counts",
@@ -40,7 +40,7 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
         "Chat-based check-ins, weekly reviews, and direct habit adjustments from the Journey calendar. Nothing changes until it is confirmed."
       ]
     ],
-    "boundary": "Resolution Companion is live on the App Store with a free core and an optional Premium subscription. Plans and actions are stored on the device; the AI coach provides motivational and informational guidance only. Version 1.6.1 is live on the App Store as of November 11, 2026.",
+    "boundary": "Resolution Companion is live on the App Store with a free core and an optional Premium subscription. Plans and actions are stored on the device; the AI coach provides motivational and informational guidance only. Version 1.7.0 is live on the App Store as of November 28, 2026.",
     "gallery": [
       {
         "image": "/resolution-companion-screen-today.webp",
