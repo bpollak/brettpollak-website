@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { IBM_Plex_Sans, Newsreader } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -134,16 +134,25 @@ const siteSchema = {
   ]
 };
 
-const interfaceFont = IBM_Plex_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+// Self-hosted (2026-12-05): both families ship as single variable woff2 files in app/fonts.
+// next/font/google fetched them from Google at BUILD time, and that request failed
+// intermittently inside GitHub Actions (TypeError: Cannot read properties of null
+// reading '1' in @next/font/dist/google/loader.js), failing the CI build while the
+// identical commit deployed fine. Local files remove the network from the build.
+const interfaceFont = localFont({
+  src: "./fonts/ibm-plex-sans.woff2",
+  weight: "400 700",
+  style: "normal",
   variable: "--font-interface",
+  display: "swap",
 });
 
-const displayFont = Newsreader({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+const displayFont = localFont({
+  src: "./fonts/newsreader.woff2",
+  weight: "400 700",
+  style: "normal",
   variable: "--font-display",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
