@@ -39,7 +39,7 @@ export const staticPageDates: Record<string, string> = {
   "/products/passports-visitor-management": "2026-11-20",  // clarified prototype vs campus production
   "/products/cason-recruiting-crm": "2026-07-14",
   "/products/cason-scholarship-agent": "2026-07-25",
-  "/ai-agent-architecture": "2026-11-29",  // weekly refresh: graph 1,083 nodes, wiki 1,675 pages
+  "/ai-agent-architecture": "2026-12-06",  // weekly refresh: graph 1,135 nodes, wiki 1,722 pages
   "/podcasts": "2026-06-01",
   "/linkedin": "2026-10-26",  // title
   "/tritonai-meeting-scheduler": "2026-10-04",

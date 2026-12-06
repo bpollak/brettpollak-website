@@ -97,7 +97,7 @@ export default function AiAgentArchitecturePage() {
           in a university setting and which remain untested.
         </p>
         <p className="text-sm text-body mb-10">
-          Architecture snapshot: November 29, 2026 &middot; Reading layout updated September 5, 2026.
+          Architecture snapshot: December 6, 2026 &middot; Reading layout updated September 5, 2026.
         </p>
 
         <nav aria-label="Architecture sections" className="reading-links mb-8">
@@ -109,11 +109,11 @@ export default function AiAgentArchitecturePage() {
         <div className="grid sm:grid-cols-3 gap-4 mb-10">
           <div className="editorial-panel p-6" data-tone="blue">
           <div className="rule-label mb-2">Automated jobs</div>
-          <div className="text-2xl font-semibold text-ink">95 enabled jobs</div>
+          <div className="text-2xl font-semibold text-ink">96 enabled jobs</div>
           </div>
           <div className="editorial-panel p-6" data-tone="green">
           <div className="rule-label mb-2">Durable memory</div>
-          <div className="text-2xl font-semibold text-ink">1,083 nodes · 1,675 pages</div>
+          <div className="text-2xl font-semibold text-ink">1,135 nodes · 1,722 pages</div>
           </div>
           <div className="editorial-panel p-6" data-tone="gold">
             <div className="rule-label mb-2">Context loading</div>
@@ -178,9 +178,9 @@ export default function AiAgentArchitecturePage() {
             whether the accumulated information is useful later.
           </p>
           <p>
-            This page documents how I built that knowledge layer for myself: 95 enabled automated
+            This page documents how I built that knowledge layer for myself: 96 enabled automated
             jobs routed through UC San Diego&rsquo;s TritonAI gateway, entirely on open-weight
-            models, with the primary inference path hosted on-prem. A 1,083-node knowledge graph, 1,675 wiki pages, a
+            models, with the primary inference path hosted on-prem. A 1,135-node knowledge graph, 1,722 wiki pages, a
             three-layer memory system, and a memory ecosystem that Claude Code, Codex, and
             the Hermes agent all read from and write back to.
             It also provides a starting point for considering whether parts of the
@@ -245,7 +245,7 @@ export default function AiAgentArchitecturePage() {
             <code className="text-[0.9em] bg-wash-green px-1.5 py-0.5 rounded">wiki/tech-stack/{'{tool-id}'}.md</code>.
             Ask &ldquo;why did we go with X?&rdquo; and it scans{' '}
             <code className="text-[0.9em] bg-wash-green px-1.5 py-0.5 rounded">wiki/decisions/</code>.
-            In this system, 1,675 wiki pages form a reference library. A relevant page is
+            In this system, 1,722 wiki pages form a reference library. A relevant page is
             retrieved when a matching person, project, technology, or decision is mentioned.
           </p>
           <p>
@@ -278,7 +278,7 @@ export default function AiAgentArchitecturePage() {
         </h2>
         <div className="text-body text-[1.06rem] leading-8 space-y-5 max-w-3xl">
           <p>
-            95 enabled jobs build the knowledge layer on a predictable daily rhythm. A typical
+            96 enabled jobs build the knowledge layer on a predictable daily rhythm. A typical
             weekday:
           </p>
         </div>
@@ -335,7 +335,7 @@ export default function AiAgentArchitecturePage() {
               <div className="text-xs uppercase tracking-[0.18em] text-signal-blue font-semibold mb-2">
                 Knowledge Graph
               </div>
-              <div className="text-2xl font-bold text-ink mb-2">1,083 nodes · 1,184 edges</div>
+              <div className="text-2xl font-bold text-ink mb-2">1,135 nodes · 1,258 edges</div>
               <p className="text-sm text-body leading-6">
                 Nodes: people, technologies, vendors, decisions, projects. Edges: relationships
                 (&ldquo;meets_with,&rdquo; &ldquo;often_meets_with,&rdquo; &ldquo;uses&rdquo;).
@@ -347,7 +347,7 @@ export default function AiAgentArchitecturePage() {
               <div className="text-xs uppercase tracking-[0.18em] text-signal-gold-ink font-semibold mb-2">
                 Wiki
               </div>
-              <div className="text-2xl font-bold text-ink mb-2">1,675 narrative pages</div>
+              <div className="text-2xl font-bold text-ink mb-2">1,722 narrative pages</div>
               <p className="text-sm text-body leading-6">
                 Markdown pages mirroring the highest-weight entities: people, tech-stack,
                 decisions, projects, concepts. Slow, rich, narrative. Good at answering
@@ -407,7 +407,7 @@ export default function AiAgentArchitecturePage() {
             returns a text description into the conversation.
           </p>
           <p>
-            As of November 29, 2026, <strong>all 95 enabled jobs run through{' '}
+            As of December 6, 2026, <strong>all 96 enabled jobs run through{' '}
             <a
               href="https://tritonai.ucsd.edu/"
               className="font-semibold text-signal-blue underline decoration-2 underline-offset-4 decoration-blue-600 hover:text-signal-blue"
@@ -416,7 +416,7 @@ export default function AiAgentArchitecturePage() {
             </a></strong>, UC San Diego&rsquo;s institutional AI gateway. The fleet runs on a
             two-tier design: 61 inference jobs on open-weight models hosted on-prem — 60 on
             GLM 5.3 for reasoning, tools, and long-horizon synthesis, and 1 on the faster
-            GLM 5.3 Flash for lightweight recurring scans. The other 34 jobs are
+            GLM 5.3 Flash for lightweight recurring scans. The other 35 jobs are
             deterministic scripts that never call a model at all. Four of the 61
             inference jobs pair with monitor
             mode: a deterministic script checks the source first, and the model call is
@@ -462,7 +462,7 @@ export default function AiAgentArchitecturePage() {
                 <td className="px-4 py-3 font-mono text-xs text-body">—</td>
                 <td className="px-4 py-3 text-body">Local scripts (deterministic)</td>
                 <td className="px-4 py-3 text-body">Syncs, refreshes, health checks, and other jobs that run without a model call</td>
-                <td className="px-4 py-3 text-right font-semibold text-ink">34</td>
+                <td className="px-4 py-3 text-right font-semibold text-ink">35</td>
               </tr>
               <tr>
                 <td className="px-4 py-3 font-semibold text-ink" rowSpan={2}>Fallback chain</td>
@@ -479,7 +479,7 @@ export default function AiAgentArchitecturePage() {
             </tbody>
           </table>
           <div className="px-4 py-3 text-xs text-muted border-t border-line">
-            Counts current as of November 29, 2026. Every fallback rung is verified with a
+            Counts current as of December 6, 2026. Every fallback rung is verified with a
             real completion call — the gateway&rsquo;s model listing is not trusted, after it
             was found advertising models that reject actual requests.
           </div>
@@ -932,6 +932,22 @@ export default function AiAgentArchitecturePage() {
         </div>
 
         <ol className="space-y-6 relative before:absolute before:top-2 before:bottom-2 before:left-[7px] before:w-0.5 before:bg-wash-green pl-8">
+          <li className="relative">
+            <TimelineDot />
+            <Eyebrow>
+              December 6, 2026
+            </Eyebrow>
+            <div className="text-ink font-semibold mb-1">Graph adds 52 nodes, wiki 47 pages; debrief-to-calendar script joins the fleet</div>
+            <p className="text-sm text-body leading-6">
+              The knowledge graph grew from 1,083 to 1,135 nodes and 1,184 to 1,258 edges,
+              and the wiki went from 1,675 to 1,722 pages. One deterministic job was added:
+              debrief-to-calendar, which reads the evening debrief and books an 8:00 AM
+              block for the next day through the calendar bridge. That moved the fleet from
+              95 to 96 enabled jobs and scripts from 34 to 35. Inference held at 61, with
+              60 on GLM 5.3 and one on GLM 5.3 Flash. Four inference jobs still run in
+              monitor mode.
+            </p>
+          </li>
           <li className="relative">
             <TimelineDot />
             <Eyebrow>
