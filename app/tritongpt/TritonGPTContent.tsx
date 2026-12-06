@@ -90,7 +90,7 @@ const OFFERINGS: { title: string; body: string; href: string; icon: keyof typeof
   },
   {
     title: 'TritonAI Harness',
-    body: "UC San Diego's supported agent workspace for Mac and Windows. It works with local files, code, Microsoft 365, Google Workspace, GitHub, and more, under supervised approval modes.",
+    body: "UC San Diego's supported agent workspace for Mac and Windows, plus an iPhone companion app in early beta. It works with local files, code, Microsoft 365, Google Workspace, GitHub, and more, under supervised approval modes.",
     href: 'https://tritonai.ucsd.edu/developer-apis/harness.html',
     icon: 'bolt',
     tone: 'gold',
@@ -370,7 +370,7 @@ export default function TritonGPTContent() {
         <div className="mx-auto max-w-7xl px-6 pb-14 pt-16 md:pb-20 md:pt-24">
           <div className="grid items-center gap-12 lg:grid-cols-[0.85fr_1.15fr]">
             <div>
-              <p className="rule-label mb-6">Program overview · Updated November 2026</p>
+              <p className="rule-label mb-6">Program overview · Updated December 2026</p>
               <h1 className="text-5xl font-medium leading-none text-ink md:text-7xl">TritonAI</h1>
               <p className="mt-7 text-2xl leading-9 text-body md:text-3xl md:leading-10">
                 AI tools, training, and support for UC San Diego, from everyday chat to supervised campus workflows.
@@ -789,7 +789,7 @@ export default function TritonGPTContent() {
               </div>
             </div>
             <figcaption id="governed-route-caption" className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-line pt-4">
-              <span className="font-mono text-[0.62rem] uppercase tracking-[0.14em] text-body">Human review — ownership · evidence</span>
+              <span className="font-mono text-[0.62rem] uppercase tracking-[0.14em] text-body">Human review · ownership · evidence</span>
               <span className="inline-flex flex-wrap items-center gap-1.5">
                 {[
                   { label: 'Evaluation', dot: 'bg-signal-coral' },
