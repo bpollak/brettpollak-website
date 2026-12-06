@@ -194,9 +194,8 @@ export default function About() {
               <h3 className="text-lg font-bold text-ink mb-4">Writing</h3>
               <p className="text-base leading-7 text-body">
                 EDUCAUSE Review on AI-driven data insights at UC San Diego
-                (2025), CIO.com on data foundations and AI success (2026),
-                plus Ithaka S+R, the Journal of Higher Education Web
-                Professionals, and others.
+                (2025, co-authored) and a 2012 Link Journal piece on the
+                campus responsive redesign.
               </p>
               <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
                 <Link href="/ai-digest" className="text-sm font-semibold text-signal-blue underline underline-offset-4">
