@@ -54,7 +54,7 @@ const SPEAKING_TOPICS = [
   {
     title: 'Institutional AI: From Pilot to Service',
     description:
-      'How UC San Diego grew TritonGPT from an early pilot into a supported campus service with 89%+ self-hosted traffic. Covers architecture, governance, on-premises hosting at SDSC, and lessons from real campus adoption.',
+      'How UC San Diego grew TritonGPT from an early pilot into a supported campus service, with 88.6% of gateway tokens served on self-hosted and internal routes through November 2026. Covers architecture, governance, on-premises hosting at SDSC, and lessons from real campus adoption.',
     takeaway: 'What it takes to move from a pilot to a supported, accountable campus service.',
   },
   {
