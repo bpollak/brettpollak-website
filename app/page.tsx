@@ -276,7 +276,7 @@ export default function Home() {
     "@type": "Person",
     "name": "Brett Pollak",
     "jobTitle": "Executive Director, IT Services",
-    "description": "Executive Director at UC San Diego responsible for teams working across infrastructure, data, service desk, collaboration, endpoint management, and AI platforms.",
+    "description": "Executive Director at UC San Diego responsible for teams working across infrastructure, data, enterprise architecture, and AI platforms.",
     "url": "https://brettcpollak.com/",
     "image": "https://brettcpollak.com/brett-pollak-headshot-sit-center.png",
     "worksFor": {
@@ -524,7 +524,7 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-6 py-14 md:py-[4.5rem]">
           <div className="flex flex-wrap items-baseline justify-between gap-x-5 gap-y-2">
             <h2 id="featured-apps-heading" className="text-3xl font-normal md:text-[2.5rem]">Apps I&apos;ve built</h2>
-            <Link href="/products" className="text-[15px] font-semibold text-signal-blue underline-offset-4 hover:underline">All 23 projects →</Link>
+            <Link href="/products" className="text-[15px] font-semibold text-signal-blue underline-offset-4 hover:underline">All 24 projects →</Link>
           </div>
           <p className="mt-3 max-w-2xl text-base leading-7 text-body">
             Nights and weekends I build independent mobile apps, campus prototypes, and automated personal agent systems.
