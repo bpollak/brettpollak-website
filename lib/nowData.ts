@@ -29,7 +29,7 @@ export type NowSnapshot = {
 };
 
 export const currentNow: NowSnapshot = {
-  lastUpdated: "2026-11-29",
+  lastUpdated: "2026-12-06",
   location: "San Diego, California",
   intro:
     "A short record of where my attention is going, at UC San Diego and on the apps I build. Updated when something material changes.",
@@ -37,27 +37,27 @@ export const currentNow: NowSnapshot = {
     {
       label: "Institutional AI at UC San Diego",
       body:
-        "TritonGPT runs across campus and defaults to university-hosted infrastructure, so routine traffic stays on hardware we control. Voice Mode, an in-chat coding sandbox, and a Canvas LMS integration are live. The November town hall drew about 600 people and the sharpest feedback was simple: show the first click, not a finished demo. December's session is step by step, one tool at a time, and the proposed follow-on is a five-session series through spring alongside a campus AI council that is still forming. Late November brought the first statewide press: CalMatters called TritonGPT the most advanced university-controlled AI platform in California, and the community college system now cites UC San Diego as a partner in its own AI network proposal.",
+        "TritonGPT runs across campus on university-hosted infrastructure. Routine traffic stays on hardware we control. The November town hall drew about 600 people, and the clearest feedback was that the hard part is the first click, not the demo. December's follow-up is one tool at a time, step by step. The proposal on the table is a five-session series through spring, alongside a campus AI council that is still taking shape. Late November brought the first statewide press. CalMatters called TritonGPT the most advanced university-controlled AI platform in California.",
     },
     {
       label: "Developer enablement and operational agents",
       body:
-        "The TritonAI Harness is the supported build path for campus developers, with a rebuilt training course and regular releases on the 0.4 line. On-premises inference carries no recharge for campus administrative work, while cloud routes bill to a departmental chartstring. Access stopped being the constraint this year. Fluency is the constraint now. The team publishes an anonymous usage snapshot, so adoption claims are checkable instead of asserted. Supervised agents are moving into core workflows: offer drafting with peer benchmarks, self-service access requests, and leadership Q&A over institutional data.",
+        "The TritonAI Harness is the supported build path for campus developers. Training sits behind it and releases ship steadily on the 0.4 line. On-premises inference carries no recharge for administrative work. Cloud routes bill to a departmental chartstring. Access stopped being the constraint this year, and fluency is the constraint now. The team publishes an anonymous usage snapshot, so adoption claims are checkable instead of asserted. Agents are moving into real workflows: offer drafting against peer benchmarks, self-service access requests, leadership questions over institutional data.",
     },
     {
       label: "Shared infrastructure across campuses",
       body:
-        "The shared TritonAI platform now carries a handful of partner institutions, each running its own branded assistant on the same infrastructure, and institutions outside the UC system are asking about the same model. I've been taking the Harness to the systemwide AI community of practice as a UC-agnostic build platform. GPU capacity for data science, machine learning, and teaching is funded and being built out under Parasol, the platform's new name. On core infrastructure, on-premises capacity is going up, not down, while we modernize the campus data platform and identity registry.",
+        "Partner institutions run their own branded assistants on the shared TritonAI platform. Institutions outside the UC system keep asking about the same model. GPU capacity for data science, machine learning, and teaching is funded and being built out under Parasol. On core infrastructure the direction is up, not down. More on-premises capacity, cloud workloads coming back, and the data platform and identity registry both being modernized.",
     },
     {
       label: "Systemwide and national AI governance",
       body:
-        "I serve on the inaugural NASH AI Advisory Board, the first national AI effort built exclusively for public higher education systems, on its Data Infrastructure and Privacy working group. Across systemwide and national conversations my focus is the same: one gateway in front of every model, access governed by data classification, and usage metering from day one.",
+        "I serve on the inaugural NASH AI Advisory Board, on its Data Infrastructure and Privacy working group. It is the first national AI effort built exclusively for public higher education systems. A systemwide commercial assistant agreement landed in November, which makes the case for institutional control sharper, not weaker. The position doesn't move: one gateway in front of every model, access governed by data classification, and usage metering from day one.",
     },
     {
       label: "The apps I build",
       body:
-        "Resolution Companion 1.6.1 is live with per-habit reminders, and the next version has cleared review and is waiting on the store to serve it. Steel City Gameday shipped a navigation rebuild, a sticker pack, and a picks-first site refresh this week. Harness Chat, the phone client I built for the Harness, is on the App Store: a notification can show a short title only the phone can read, never the answer. I also started a voice-immersion language app; it's in TestFlight.",
+        "Resolution Companion 1.7 is live. Its coach now names two or three steps toward a goal so you can pick a first one. Harness Chat 1.4 is on the App Store: a notification can show a short title only that phone can read, never the answer. A voice-immersion language app is in TestFlight. A fantasy football app of mine is back there too, after its builds expired.",
     },
   ],
 };
