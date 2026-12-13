@@ -69,7 +69,7 @@ const eras = [
     years: "2024 – now",
     org: "UC San Diego",
     role: "Executive Director, IT Services",
-    body: "Now infrastructure, data, and enterprise architecture, plus the AI program that grew out of a late-2023 pilot. TritonGPT runs campus-wide, mostly on university infrastructure, and the TritonAI Harness is the supported build path for campus developers. The shared platform now runs assistants for other campuses, including UC Berkeley’s BearGPT, SCOUT at UC Merced, and Fairleigh Dickinson University. My current questions are adoption, governance, and how agent workflows fit campus operations.",
+    body: "Now infrastructure, data, and enterprise architecture, plus the AI program that grew out of a late-2023 pilot. TritonGPT runs campus-wide, mostly on university infrastructure, and the TritonAI Harness is the supported build path for campus developers. The shared platform now runs assistants for other UC locations and institutions, including UC Berkeley’s BearGPT, SCOUT at UC Merced, UC ANR, and Fairleigh Dickinson University. My current questions are adoption, governance, and how agent workflows fit campus operations.",
     tone: "coral" as const,
   },
 ];
