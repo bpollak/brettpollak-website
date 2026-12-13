@@ -37,7 +37,7 @@ export const currentNow: NowSnapshot = {
     {
       label: "Institutional AI at UC San Diego",
       body:
-        "TritonGPT runs across campus on infrastructure we own. Demand doubles every two or three months. The hard problem has moved from adoption to capacity. November's town hall drew about 600 people. It made the gap obvious: most people don't know what the first click is. December's follow-up is one tool at a time, step by step, and it drew more sign-ups than November. Next is a five-session series through spring, plus a campus AI council still taking shape. CalMatters called TritonGPT the most advanced university-controlled AI platform in California.",
+        "TritonGPT runs across campus on infrastructure we own. Demand doubles every two or three months. The hard problem has moved from adoption to capacity. November's town hall drew about 600 people. It made the gap obvious: most people don't know what the first click is. December's follow-up is one tool at a time, step by step, and sign-ups for it passed 860. Next is a five-session series through spring, plus a campus AI council still taking shape. CalMatters called TritonGPT the most advanced university-controlled AI platform in California.",
     },
     {
       label: "Developer enablement and operational agents",
