@@ -1,11 +1,11 @@
 /**
- * /now page data — what Brett is focused on right now.
+ * /now page data: what Brett is focused on right now.
  *
  * Auto-refreshed weekly by the Hermes `now-page-weekly-refresh` cron job
  * (Sundays ~11:33am PT). The cron only updates this file when it detects
  * meaningful drift; otherwise the file is unchanged.
  *
- * Manual edits welcome — the cron compares against current state and only
+ * Manual edits welcome. The cron compares against current state and only
  * pushes changes that the prompt has reasoned about, so a human edit will
  * stick until something materially changes.
  */
@@ -13,7 +13,7 @@
 export type NowItem = {
   /** Section heading, e.g., "Work focus" */
   label: string;
-  /** 1–3 sentences. Plain prose, written like you'd tell a friend. */
+  /** 1-3 sentences. Plain prose, written like you'd tell a friend. */
   body: string;
 };
 
@@ -29,7 +29,7 @@ export type NowSnapshot = {
 };
 
 export const currentNow: NowSnapshot = {
-  lastUpdated: "2026-12-06",
+  lastUpdated: "2026-12-13",
   location: "San Diego, California",
   intro:
     "A short record of where my attention is going, at UC San Diego and on the apps I build. Updated when something material changes.",
@@ -37,27 +37,27 @@ export const currentNow: NowSnapshot = {
     {
       label: "Institutional AI at UC San Diego",
       body:
-        "TritonGPT runs across campus on university-hosted infrastructure. Routine traffic stays on hardware we control. The November town hall drew about 600 people, and the clearest feedback was that the hard part is the first click, not the demo. December's follow-up is one tool at a time, step by step. The proposal on the table is a five-session series through spring, alongside a campus AI council that is still taking shape. Late November brought the first statewide press. CalMatters called TritonGPT the most advanced university-controlled AI platform in California.",
+        "TritonGPT runs across campus on infrastructure we own. Demand doubles every two or three months. The hard problem has moved from adoption to capacity. November's town hall drew about 600 people. It made the gap obvious: most people don't know what the first click is. December's follow-up is one tool at a time, step by step, and it drew more sign-ups than November. Next is a five-session series through spring, plus a campus AI council still taking shape. CalMatters called TritonGPT the most advanced university-controlled AI platform in California.",
     },
     {
       label: "Developer enablement and operational agents",
       body:
-        "The TritonAI Harness is the supported build path for campus developers. Training sits behind it and releases ship steadily on the 0.4 line. On-premises inference carries no recharge for administrative work. Cloud routes bill to a departmental chartstring. Access stopped being the constraint this year, and fluency is the constraint now. The team publishes an anonymous usage snapshot, so adoption claims are checkable instead of asserted. Agents are moving into real workflows: offer drafting against peer benchmarks, self-service access requests, leadership questions over institutional data.",
+        "The TritonAI Harness is the supported build path for campus developers. It ships on a steady cadence rather than in big releases. On-premises inference stays free for administrative work. Cloud routes bill to a chartstring, and a small personal monthly allowance now covers the try-it cases without a budget conversation. Access stopped being the constraint this year. Fluency is the limit now. The team publishes an anonymous usage snapshot, so adoption claims are checkable instead of asserted. Agents handle real work now: offer drafting against peer benchmarks, self-service access requests, leadership questions over institutional data.",
     },
     {
       label: "Shared infrastructure across campuses",
       body:
-        "Partner institutions run their own branded assistants on the shared TritonAI platform. Institutions outside the UC system keep asking about the same model. GPU capacity for data science, machine learning, and teaching is funded and being built out under Parasol. On core infrastructure the direction is up, not down. More on-premises capacity, cloud workloads coming back, and the data platform and identity registry both being modernized.",
+        "Partner institutions run their own branded assistants on the shared TritonAI platform. Peer campuses now sit in front of the same gateway. GPU capacity for data science, machine learning, and teaching is funded and getting built out under Parasol. On core infrastructure we're adding capacity, not shedding it. More on-premises machines, cloud workloads coming back, and a shorter bridge on the data warehouse. The long-term data platform is still being priced. A research IT group at a peer campus runs an agentic software factory against our hosted models. They offered to pay for the capacity. Whether we bill other campuses for inference is still an open policy question.",
     },
     {
       label: "Systemwide and national AI governance",
       body:
-        "I serve on the inaugural NASH AI Advisory Board, on its Data Infrastructure and Privacy working group. It is the first national AI effort built exclusively for public higher education systems. A systemwide commercial assistant agreement landed in November, which makes the case for institutional control sharper, not weaker. The position doesn't move: one gateway in front of every model, access governed by data classification, and usage metering from day one.",
+        "I serve on the inaugural NASH AI Advisory Board, on its Data Infrastructure and Privacy working group. It is the first national AI effort built exclusively for public higher education systems. A systemwide commercial assistant agreement landed in November and is still being papered campus by campus. A second agreement, at much deeper API discounts, has not been signed at the Office of the President. Nothing implements on our side until it is. Both sharpen the case for institutional control. The position doesn't move: one gateway in front of every model, access governed by data classification, metering from day one.",
     },
     {
       label: "The apps I build",
       body:
-        "Resolution Companion 1.7 is live. Its coach now names two or three steps toward a goal so you can pick a first one. Harness Chat 1.4 is on the App Store: a notification can show a short title only that phone can read, never the answer. A voice-immersion language app is in TestFlight. A fantasy football app of mine is back there too, after its builds expired.",
+        "Resolution Companion 1.7 is live. Its coach now names two or three steps toward a goal so you can pick a first one. Harness Chat 1.5 is on the App Store. Settings shows the month's TritonAI spend against budget, and a notification can show a short title that only that phone can read. A voice-immersion language app is in TestFlight. A fantasy football app is back in TestFlight after its builds expired. Pocket Relay, a small client for a desktop coding agent, is live.",
     },
   ],
 };
