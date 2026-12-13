@@ -133,7 +133,7 @@ const OFFERINGS: { title: string; body: string; href: string; icon: keyof typeof
   },
   {
     title: 'Approved AI Tools Guidance',
-    body: 'Which AI tools can be used with university data, and for what. ChatGPT Edu is not at UC San Diego yet; guidance will come with its rollout.',
+    body: 'Which AI tools can be used with university data, and for what. UC announced a systemwide OpenAI agreement on November 19; campus ChatGPT Edu access is still being planned.',
     href: 'https://tritonai.ucsd.edu/tools/index.html',
     icon: 'shield',
     tone: 'coral',
@@ -314,9 +314,9 @@ const MILESTONES: { when: string; title: string; body: string }[] = [
 ];
 
 const ROADMAP: { title: string; status: 'Pilot' | 'In development' | 'Exploring'; body: string }[] = [
-  { title: 'Instructional AI expansion', status: 'Pilot', body: 'Canvas tutors live for Fall 2026 courses; self-service course activation is in development.' },
+  { title: 'Instructional AI expansion', status: 'Pilot', body: 'Canvas tutors live for courses that request one; self-service course activation is in development.' },
   { title: 'Multi-institution expansion', status: 'In development', body: 'Partner instances inherit the same hosting, model choice, trust, and observability controls.' },
-  { title: 'Governed builder path', status: 'In development', body: 'Public Harness access and setup, with shared team and project memory still in design.' },
+  { title: 'Governed builder path', status: 'In development', body: 'Harness access and install are public; shared team and project memory is still in design.' },
   { title: 'Supported rollout', status: 'In development', body: 'Discovery Series, certificate streams, and office hours as Harness onboarding widens.' },
   { title: 'Academic advising agent', status: 'In development', body: 'A scoped prototype for tier-one advising questions and triage.' },
   { title: 'Governed agency at campus scale', status: 'Exploring', body: 'Before an agent can change a system: allowed scope, tests, audit logs, approval points, and a rollback owner.' },
