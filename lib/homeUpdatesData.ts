@@ -33,14 +33,14 @@ export type HomeUpdatesData = {
 };
 
 export const homeUpdates: HomeUpdatesData = {
-  lastUpdated: '2026-11-22',
+  lastUpdated: '2026-12-13',
   updates: [
     // ── UC San Diego work ─────────────────────────────────────────────
     {
-      date: '2026-11-14',
+      date: '2026-12-10',
       area: 'work',
-      text: 'Harness 0.4.2 is the current stable release',
-      note: 'A clearer Project Home and reorganized settings, plus follow-up flags in Outlook inbox listings and message reads.',
+      text: 'Harness 0.4.3 is the current stable release',
+      note: 'Default (Work / Tasks) or Heavy (Build / Code) model choice, Microsoft 365 sign-in through the browser, and dictation from the message box.',
       href: 'https://tritonai.ucsd.edu/developer-apis/harness-release-notes.html',
     },
     {

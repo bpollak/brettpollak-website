@@ -168,8 +168,8 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
     "title": "Pocket Relay",
     "group": "app-store",
     "category": "Developer tools",
-    "status": "Live on the App Store · v1.2.0",
-    "description": "A free iPhone and iPad app that pairs with Google Antigravity on your own computer, so you can follow your coding agent, approve or deny its actions, and answer its questions away from your desk, at home or anywhere else. Version 1.2.0 is live on the App Store.",
+    "status": "Live on the App Store · v1.3.0",
+    "description": "A free iPhone and iPad app that pairs with Google Antigravity on your own computer, so you can follow your coding agent, approve or deny its actions, and answer its questions away from your desk, at home or anywhere else. Version 1.3.0 is live on the App Store.",
     "purpose": "Coding agents now run for minutes at a time, and they stall the moment they need a person: a command to approve, a question to answer. Pocket Relay puts those moments on your phone, so a long task keeps moving while you are in a meeting or across the room.",
     "features": [
       "A one-line status of what the agent is doing right now",
