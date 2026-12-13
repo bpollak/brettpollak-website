@@ -15,6 +15,17 @@ export interface MediaItem {
 // allowed values, or the chart math will be off.
 export const mediaItems: MediaItem[] = [
 {
+    publication: 'ASU+GSV Summit 2027',
+    title: 'Speaker, session to be announced',
+    // GSV now lists Brett in the public 2027 speaker lineup (April 4-7, 2027,
+    // Manchester Grand Hyatt San Diego). The session title and format are not
+    // announced yet — replace this title once the 2027 agenda publishes.
+    url: 'https://asugsvsummit.com/speakers/brett-pollak',
+    date: '2027-04-04',
+    category: 'speaking'
+  },
+
+{
     publication: 'Campus Technology Insider',
     title: 'Supporting Citizen Developers and AI Innovation at UC San Diego',
     url: 'https://campustechnology.com/podcasts/2026/11/supporting-citizen-developers-and-ai-innovation-at-uc-san-diego.aspx',
