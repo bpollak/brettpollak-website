@@ -33,7 +33,7 @@ export type HomeUpdatesData = {
 };
 
 export const homeUpdates: HomeUpdatesData = {
-  lastUpdated: '2026-12-13',
+  lastUpdated: '2026-12-16',
   updates: [
     // ── UC San Diego work ─────────────────────────────────────────────
     {
@@ -74,25 +74,25 @@ export const homeUpdates: HomeUpdatesData = {
       href: 'https://pocketrelay.app/',
     },
     {
-      date: '2026-11-11',
+      date: '2026-11-28',
       area: 'personal',
-      text: 'Resolution Companion 1.6.1 released: per-habit reminders and polish',
-      note: 'Each reminder card names a routine that fits the suggested time, alongside fixes and polish.',
+      text: 'Resolution Companion 1.7.0: Coach names your next steps',
+      note: 'Coach now names two or three steps toward your resolution, with a cleaner plan review and improved reliability.',
       href: 'https://resolutioncompanion.com/',
     },
     {
       date: '2026-11-06',
       area: 'personal',
-      text: 'Horse Racing Companion 1.0.3 live for Del Mar fall meet',
-      note: 'Bing Crosby meet (Nov 6–29) included in the season pass, with official finish grading for dead heats.',
+      text: 'Horse Racing Companion 1.0.3: summer record 47/105 (44.8%)',
+      note: 'Del Mar summer and fall meets complete. Dead-heat grading, Pool money card, and Season Pass screen. Next meet: summer 2027.',
       href: 'https://horseracingcompanion.com/',
     },
     {
-      date: '2026-10-08',
+      date: '2026-12-13',
       area: 'personal',
-      text: 'Steel City Gameday 1.0.8 released: public Crew for fans',
-      note: 'Join Steel City Public Crew to chat and make picks with other fans, alongside your private Crews.',
-      href: 'https://steelcitygameday.com/updates/',
+      text: 'Steel City Gameday 1.0.13: Crew chat keeps your place',
+      note: 'Scroll back through a busy thread and reply without losing your spot, with correct tie displays and a Lock Screen refresh prompt.',
+      href: 'https://steelcitygameday.com/updates/#v1-0-13',
     },
 
     // ── Media & speaking ──────────────────────────────────────────────

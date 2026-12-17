@@ -86,7 +86,7 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
     "title": "Horse Racing Companion",
     "group": "app-store",
     "category": "Independent race-day analysis",
-    "status": "Available on iOS · v1.0.3 · Bing Crosby fall meet Nov 6–29",
+    "status": "Available on iOS · v1.0.3 · Next meet: Del Mar summer 2027",
     "description": "An independent iPhone app for Del Mar race days: one pick per race with the reasons, every horse's estimated win chance, and a saved record of each final pick beside the official result. Version 1.0.3 puts the current meet on the Season Pass screen, grades dead heats by official finish position, and adds the fall Bing Crosby meet schedule alongside the Pool money card that shows exotic-pool prices beside the pick.",
     "purpose": "A day at Del Mar had one frustrating part: the betting window. Horse Racing Companion weighs public odds, past Del Mar results for horses, trainers, jockeys, and post position the same way for every race — and says so when the information is not there.",
     "features": [
@@ -96,7 +96,7 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
       "Final picks saved before post and kept beside official results",
       "Summer record: 47 of 105 final picks matched (44.8%) across 13 tracked cards",
       "Pool money card: exotic-pool prices beside the pick — information only, never a bet slip",
-      "Fall Bing Crosby meet, November 6–29, included in the season pass"
+      "Del Mar summer 2027 meet included when season passes return"
     ],
     "steps": [
       [
@@ -112,7 +112,7 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
         "About two minutes before post the pick is saved. The Results tab shows it beside the official finish, marked Matched or Did Not Match, with a summary for each race day."
       ]
     ],
-    "boundary": "Horse Racing Companion is an independent app and is not affiliated with Del Mar Thoroughbred Club. It has no bet slip, wagering account, or connection to a betting operator, and it never places a wager. The tracked summer record — 47 of 105 final picks matched (44.8%) across 13 cards, August 20 through closing day September 7, 2026, with no pick in 16 of 121 settled races — is a small sample that does not establish profitability or a betting edge. The fall Bing Crosby meet (November 6–29) is included in the season pass at no additional charge. For adults 18+.",
+    "boundary": "Horse Racing Companion is an independent app and is not affiliated with Del Mar Thoroughbred Club. It has no bet slip, wagering account, or connection to a betting operator, and it never places a wager. The tracked summer record — 47 of 105 final picks matched (44.8%) across 13 cards, August 20 through closing day September 7, 2026, with no pick in 16 of 121 settled races — is a small sample that does not establish profitability or a betting edge. Del Mar summer and fall 2026 meets are complete. Next meet: summer 2027. For adults 18+.",
     "publicUrl": "https://horseracingcompanion.com/",
     "publicLabel": "Visit the app's website",
     "creditUrl": "https://apps.apple.com/us/app/horse-racing-companion/id6802113749",
@@ -128,8 +128,8 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
     "title": "Steel City Gameday",
     "group": "app-store",
     "category": "Sports group experience",
-    "status": "Live on the App Store · Fall 2026",
-    "description": "An iPhone app for Steelers fans: private invite-only Crews plus an optional public Crew for fan chat, with game-day picks, timed live polls, and season-long standings. Live on the App Store for the 2026 season.",
+    "status": "Live on the App Store · v1.0.13",
+    "description": "An iPhone app for Steelers fans: private invite-only Crews plus an optional public Crew for fan chat, with game-day picks, timed live polls, and season-long standings. Version 1.0.13 keeps your place in Crew chat when you scroll back and reply.",
     "purpose": "Watching the game apart is normal now, but group texts lose the season. Steel City Gameday turns the people you watch with into a Crew and gives every game a scored record that lasts all year.",
     "features": [
       "Private Crews by invite, plus an optional public Crew for fan chat",
@@ -229,27 +229,27 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
     "imageWidth": 598,
     "imageHeight": 1300,
     "title": "TritonAI Harness Chat",
-    "group": "experiments",
-    "category": "Mobile experiment for UC San Diego staff",
-    "status": "Experimental beta · UC San Diego employees only",
-    "description": "An experiment in reaching the TritonAI Harness from a phone. UC San Diego employees in the beta ask a question or hand off a small task on their iPhone, and the Harness on their Mac or PC does the work, with the answer coming back in one running conversation. It is a test of the idea, not a supported service, and it may or may not go further.",
-    "purpose": "Staff do a lot of their work away from a desk: between meetings, on the way across campus, at the end of the day. The Harness already does real work on their computer with their files, calendar, and campus tools. This beta tests whether a simple chat on the phone is a good way to reach it, without asking anyone to learn projects, threads, or model settings.",
+    "group": "campus-tools",
+    "category": "Mobile companion for UC San Diego staff",
+    "status": "Available on iOS · v1.6 · UC San Diego employees",
+    "description": "The phone side of the TritonAI Harness: UC San Diego employees ask a question or hand off a task on their iPhone, and the Harness on their Mac or PC does the work, with the answer in one running conversation. Version 1.6 adds search, project filtering, and file previews.",
+    "purpose": "Staff do a lot of their work away from a desk: between meetings, on the way across campus, at the end of the day. The Harness already does real work on their computer with their files, calendar, and campus tools. The phone app gives them the same assistant on a second screen, without projects, threads, or model settings to learn.",
     "features": [
       "Ask in your own words; the Harness on your computer does the work",
-      "Answers about how things are done at UC San Diego, with the source",
-      "Drafts of emails, agendas, and summaries to copy or open in Mail and send yourself",
-      "Attach or paste a photo or a document, or share a page or file from another app",
-      "Scheduled routines, such as a morning brief or meeting prep",
-      "Ideas for what to ask next, and a searchable Library of everything it wrote",
+      "Search chats by project or by words in answers",
+      "Filter to phone chats, computer chats, or those that need attention",
+      "Preview photos, PDFs, and text files before sending",
+      "See when a scheduled request runs next and check recent results",
+      "Drafts of emails, agendas, and summaries to copy or send yourself",
+      "Attach a photo, document, or share a page from another app",
       "King Triton shows what the assistant is doing and raises a hand when it needs your OK",
-      "Notifications that say what a finished request was about, with a switch to turn that off",
-      "Asks before opening a web page, and can ask before every step",
+      "Notifications that say what a finished request was about",
       "Requests and answers go only to your own computer"
     ],
     "steps": [
       [
         "Connect your computer",
-        "Open the TritonAI Harness (0.4.2 or later) on your Mac or PC, create a one-time link, and scan it with the phone. Setup takes about two minutes, and a demo with sample answers works before you connect anything."
+        "Open the TritonAI Harness on your Mac or PC, create a one-time link, and scan it with the phone. Setup takes about two minutes, and a demo with sample answers works before you connect anything."
       ],
       [
         "Ask from your phone",
@@ -260,9 +260,9 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
         "King Triton at the top of the chat shows what the assistant is doing and raises a hand when it needs your OK. Approve the step, then review what it wrote. Drafts are for you to send yourself; nothing is sent on your behalf."
       ]
     ],
-    "boundary": "An experiment, not a supported UC San Diego service. The beta is for UC San Diego employees who already use the TritonAI Harness on a Mac or PC, and it may or may not go further. The app is listed on the App Store, but apart from its demo it does nothing without a connected Harness: the computer has to be on with the Harness open, and the phone needs the same Wi-Fi, or Tailscale on both devices to work from anywhere. Requires iOS 18 or later.",
+    "boundary": "TritonAI Harness Chat is free and available to UC San Diego employees on the App Store. It requires the TritonAI Harness (0.4.2 or later) running on a Mac or PC: the computer has to be on with the Harness open, and the phone needs the same Wi-Fi, or Tailscale on both devices to work from anywhere. Version 1.6 is current as of December 14, 2026. Requires iOS 18 or later.",
     "creditUrl": "https://apps.apple.com/us/app/tritonai-harness-chat/id6837802331",
-    "creditLabel": "See the beta listing on the App Store",
+    "creditLabel": "See it on the App Store",
     "gallery": [
       {
         "image": "/harness-chat-answer.jpg",
