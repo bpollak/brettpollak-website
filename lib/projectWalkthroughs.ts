@@ -87,7 +87,7 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
     "group": "app-store",
     "category": "Independent race-day analysis",
     "status": "Available on iOS · v1.0.3 · Next meet: Del Mar summer 2027",
-    "description": "An independent iPhone app for Del Mar race days: one pick per race with the reasons, every horse's estimated win chance, and a saved record of each final pick beside the official result. Version 1.0.3 puts the current meet on the Season Pass screen, grades dead heats by official finish position, and adds the fall Bing Crosby meet schedule alongside the Pool money card that shows exotic-pool prices beside the pick.",
+    "description": "An independent iPhone app for Del Mar race days: one pick per race with the reasons, every horse's estimated win chance, and a saved record of each final pick beside the official result. Version 1.0.3 added dead-heat grading, the Pool money card showing exotic-pool prices beside the pick, and the Season Pass screen for meet-by-meet access.",
     "purpose": "A day at Del Mar had one frustrating part: the betting window. Horse Racing Companion weighs public odds, past Del Mar results for horses, trainers, jockeys, and post position the same way for every race — and says so when the information is not there.",
     "features": [
       "One pick per race: Win, Show, or a three-horse Trifecta box",
