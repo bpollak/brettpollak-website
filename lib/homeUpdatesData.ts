@@ -37,6 +37,13 @@ export const homeUpdates: HomeUpdatesData = {
   updates: [
     // ── UC San Diego work ─────────────────────────────────────────────
     {
+      date: '2026-12-16',
+      area: 'work',
+      text: 'TritonAI Dictation pilot: hold one key and speak in any app',
+      note: 'Mac and Windows speech-to-text installed through the TritonAI Harness, on UC-hosted speech models, with no transcript history.',
+      href: 'https://tritonai.ucsd.edu/dictation/',
+    },
+    {
       date: '2026-12-10',
       area: 'work',
       text: 'Harness 0.4.3 is the current stable release',
@@ -56,13 +63,6 @@ export const homeUpdates: HomeUpdatesData = {
       text: 'Harness 0.4.1: record a task, turn it into a reusable skill',
       note: 'Demonstrate a task in your desktop apps and the agent works with you to turn the recorded steps into a skill you can reuse.',
       href: 'https://tritonai.ucsd.edu/developer-apis/harness-release-notes.html',
-    },
-    {
-      date: '2026-10-04',
-      area: 'work',
-      text: 'TritonAI Discovery Series and certificate launch',
-      note: 'Short lessons on campus AI tools, data privacy, and responsible use, with browser-based knowledge checks.',
-      href: 'https://tritonai.ucsd.edu/training-resources/videos/index.html',
     },
 
     // ── Personal work ─────────────────────────────────────────────────

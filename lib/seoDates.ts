@@ -27,7 +27,7 @@ export const SITE_URL = "https://brettcpollak.com";
  */
 export const staticPageDates: Record<string, string> = {
   ...Object.fromEntries(projectWalkthroughs.map(project => [`/products/${project.slug}`, "2026-09-07"])),
-  "/": "2026-12-13",  // homepage: Pocket Relay 1.3.0, Steel City Gameday 1.0.12
+  "/": "2026-12-16",  // homepage cards: SCG 1.0.13, HRC season complete; Working on now includes Dictation
   "/work": "2026-11-20",  // TritonAI case study updated through 2026
   "/about": "2026-12-13",  // Peer platform list now names UC ANR alongside BearGPT, SCOUT, FredGPT
   "/tritongpt": "2026-11-26",  // Visual redesign: screenshots, demo player, results charts, roadmap timeline
@@ -45,8 +45,10 @@ export const staticPageDates: Record<string, string> = {
   "/tritonai-meeting-scheduler": "2026-10-04",
   "/sent-using-tritonai": "2026-10-02",
   "/contact": "2026-11-24",  // Pocket Relay in app feedback topic
-  "/products/horse-racing-companion": "2026-09-09",
-  "/products/steel-city-gameday": "2026-09-10",  // SCG live on the App Store
+  "/products/horse-racing-companion": "2026-12-16",  // 2026 season complete: 54 of 113 (47.8%) Bing Crosby, 45 of 103 (43.7%) summer
+  "/products/steel-city-gameday": "2026-12-16",  // v1.0.13
+  "/products/tritonai-dictation": "2026-12-16",  // new walkthrough: desktop pilot for Mac and Windows
+  "/products/uc-san-diego-next": "2026-12-16",  // new walkthrough: student-experience prototype
 };
 
 /** First-published dates for long-form pages that carry Article JSON-LD. */

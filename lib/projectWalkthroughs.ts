@@ -94,7 +94,7 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
       "Estimated win chance for every horse in the race",
       "Odds, scratches, and post times rechecked until just before post",
       "Final picks saved before post and kept beside official results",
-      "Summer record: 47 of 105 final picks matched (44.8%) across 13 tracked cards",
+      "2026 record: 54 of 113 (47.8%) across 13 Bing Crosby cards, 45 of 103 (43.7%) across 13 summer cards",
       "Pool money card: exotic-pool prices beside the pick — information only, never a bet slip",
       "Del Mar summer 2027 meet included when season passes return"
     ],
@@ -112,7 +112,7 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
         "About two minutes before post the pick is saved. The Results tab shows it beside the official finish, marked Matched or Did Not Match, with a summary for each race day."
       ]
     ],
-    "boundary": "Horse Racing Companion is an independent app and is not affiliated with Del Mar Thoroughbred Club. It has no bet slip, wagering account, or connection to a betting operator, and it never places a wager. The tracked summer record — 47 of 105 final picks matched (44.8%) across 13 cards, August 20 through closing day September 7, 2026, with no pick in 16 of 121 settled races — is a small sample that does not establish profitability or a betting edge. Del Mar summer and fall 2026 meets are complete. Next meet: summer 2027. For adults 18+.",
+    "boundary": "Horse Racing Companion is an independent app and is not affiliated with Del Mar Thoroughbred Club. It has no bet slip, wagering account, or connection to a betting operator, and it never places a wager. The tracked 2026 records — 54 of 113 final picks matched (47.8%) across 13 Bing Crosby cards, November 6–29, and 45 of 103 (43.7%) across 13 summer cards, August 20 through September 7, with no pick in 16 of 121 settled summer races — are small samples that do not establish profitability or a betting edge. Del Mar summer and fall 2026 meets are complete. Next meet: summer 2027. For adults 18+.",
     "publicUrl": "https://horseracingcompanion.com/",
     "publicLabel": "Visit the app's website",
     "creditUrl": "https://apps.apple.com/us/app/horse-racing-companion/id6802113749",
@@ -601,5 +601,85 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
       ]
     ],
     "boundary": "This is a local proof of concept, not an institutional performance-management service. The self-assessment workspace was run locally for this capture. No employee records or evaluations are shown here."
+  },
+  {
+    "slug": "tritonai-dictation",
+    "image": "/tritonai-dictation-social.webp",
+    "imageAlt": "TritonAI Dictation windows: a live recording with a waveform beside a sample transcript marked Cleaned, on a dark blue background.",
+    "imageCaption": "The Dictation windows, from the public site at tritonai.ucsd.edu/dictation/.",
+    "imageWidth": 1200,
+    "imageHeight": 630,
+    "title": "TritonAI Dictation",
+    "group": "campus-tools",
+    "category": "Speech-to-text for campus work",
+    "status": "Desktop pilot · Mac and Windows",
+    "description": "System-wide speech-to-text for Mac and Windows, distributed through the TritonAI Harness. Hold a key and speak in any app — email, chat, documents, forms — and the words appear at the cursor, cleaned up by an AI model on UC-hosted infrastructure.",
+    "purpose": "Typing slows people down most when the words are already in their head: a reply to a colleague, a form field, notes after a meeting. TritonAI Dictation puts voice input into every app on the computer, with filler removal and formatting handled by the same campus AI infrastructure the Harness already uses.",
+    "features": [
+      "Works in any app: email, chat, documents, and forms",
+      "Hold Right Option on a Mac or F8 on Windows, speak, release to insert",
+      "AI cleanup removes filler words and false starts",
+      "Formatting adapts to the app — email, chat, or document style",
+      "Three languages: English, Spanish, and French",
+      "Voice commands for punctuation, new lines, and bullets",
+      "Saved shortcuts: record a message and insert it by voice",
+      "UC-hosted speech models through the TritonAI Gateway"
+    ],
+    "steps": [
+      [
+        "Install through the Harness",
+        "Open the TritonAI Harness and paste the setup prompt. The Harness downloads, checks, and opens Dictation, handing it the key it already uses."
+      ],
+      [
+        "Hold a key and speak",
+        "Click where you want to write, hold Right Option, and talk. The microphone is usually ready the moment you press."
+      ],
+      [
+        "Release to insert",
+        "Your words appear at the cursor with filler sounds removed and formatting applied. You decide when to send."
+      ]
+    ],
+    "boundary": "TritonAI Dictation is a desktop pilot for UC San Diego employees and students with a TritonAI Gateway key. Recordings go through the TritonAI Gateway to UC-hosted speech models. The app keeps no transcript history, and saved vocabulary stays on the computer. The Mac build is signed and notarized; the Windows pilot is unsigned. Requires Apple silicon and macOS 13 or later, or Windows x64 with WebView2.",
+    "publicUrl": "https://tritonai.ucsd.edu/dictation/",
+    "publicLabel": "Visit the Dictation site"
+  },
+  {
+    "slug": "uc-san-diego-next",
+    "image": "/ucsd-next-portal.webp",
+    "imageAlt": "UC San Diego Next student portal for a sample student: Fall 2026, week 3, with the next class at the top.",
+    "imageCaption": "The sample-data web portal for UC San Diego Next, captured December 2026. The student shown is the app's built-in sample data.",
+    "imageWidth": 756,
+    "imageHeight": 413,
+    "title": "UC San Diego Next",
+    "group": "campus-tools",
+    "category": "Student mobile experience",
+    "status": "Prototype · TestFlight testing",
+    "description": "A student-experience mobile app for UC San Diego: a unified view of academics, money, campus life, and services on the iPhone, with a voice assistant and live public data including transit schedules, library hours, and campus events.",
+    "purpose": "Students piece together their day across half a dozen unrelated apps and portals. UC San Diego Next brings academics, finances, campus services, and daily logistics into one place, with a voice assistant that can answer campus questions without navigating menus.",
+    "features": [
+      "Today view: next class, upcoming work, and items needing attention",
+      "Academics: grades, course sources, and a final-exam calculator",
+      "Live campus data: Triton Transit and MTS schedules, library hours, campus events",
+      "Voice assistant: ask campus questions in your own words",
+      "Walking-time wayfinding between campus locations",
+      "Web portal and native iOS app maintained in parity"
+    ],
+    "steps": [
+      [
+        "Start with today",
+        "See the next class, upcoming assignments, and anything that needs attention — holds, payments, or deadlines — in one view."
+      ],
+      [
+        "Dig into the detail",
+        "Move into Academics for grades and course work, Money for account and aid, Campus for transit, library, and events, or Services for advising and support."
+      ],
+      [
+        "Ask by voice",
+        "Tap the voice assistant and ask a campus question. The answer draws on campus sources and says where it came from."
+      ]
+    ],
+    "boundary": "UC San Diego Next is a prototype in TestFlight testing. It uses sample student records and transactions, not live student data. The companion web portal is available at the demo link. The voice assistant provides informational answers only. Live integration and release readiness are still in progress.",
+    "publicUrl": "https://ucsd-student-experience.vercel.app/",
+    "publicLabel": "Open the sample-data web demo"
   }
 ];

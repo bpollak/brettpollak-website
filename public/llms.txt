@@ -2,7 +2,7 @@
 
 > Technology leadership at UC San Diego, and the apps I build outside it.
 
-This is the public home for Brett Pollak, Executive Director, IT Services at UC San Diego and an independent iOS app developer. It is intended to be discoverable by search engines and AI answer engines for queries about AI in higher education, TritonAI, TritonGPT, institutional AI governance, AI agents, data governance, and the consumer apps Brett builds (Resolution Companion, Horse Racing Companion, Steel City Gameday, Pocket Relay).
+This is the public home for Brett Pollak, Executive Director, IT Services at UC San Diego and an independent iOS app developer. It is intended to be discoverable by search engines and AI answer engines for queries about AI in higher education, TritonAI, TritonGPT, institutional AI governance, AI agents, data governance, and the consumer apps Brett builds (Resolution Companion, Horse Racing Companion, Steel City Gameday, Pocket Relay) and campus AI tools such as TritonAI Harness Chat and TritonAI Dictation.
 
 For a longer machine-readable briefing, use:
 
@@ -45,9 +45,9 @@ For a longer machine-readable briefing, use:
     - Steel City Gameday: https://brettcpollak.com/products/steel-city-gameday
       - Pittsburgh Steelers gameday iOS app (private Crews, pregame picks, Flash Picks); live on the App Store for the 2026 season. Case study.
     - Pocket Relay: https://brettcpollak.com/products/pocket-relay
-      - Free iPhone and iPad app for following and approving a Google Antigravity coding agent running on your own computer; version 1.2.0 live on the App Store (November 2026), works from anywhere through an end-to-end encrypted relay. Independent, not affiliated with Google. Case study with real session screens.
+      - Free iPhone and iPad app for following and approving a Google Antigravity coding agent running on your own computer; version 1.3.0 live on the App Store (December 2026), works from anywhere through an end-to-end encrypted relay. Independent, not affiliated with Google. Case study with real session screens.
     - TritonAI Harness Chat: https://brettcpollak.com/products/tritonai-harness-chat
-      - Experimental iPhone beta for UC San Diego employees: reach the TritonAI Harness on your Mac or PC from your phone. A test of the idea, not a supported service.
+      - iPhone app for UC San Diego employees: reach the TritonAI Harness on your Mac or PC from your phone. Version 1.6 live on the App Store.
   - Cason Recruiting CRM (walkthrough): https://brettcpollak.com/products/cason-recruiting-crm
     - What a private, family-only college-recruiting workspace does (pipeline, coach and conversation logs, questionnaires, tasks), illustrated with sample data. The tool itself is invite-only.
   - Scholarship Agent (walkthrough): https://brettcpollak.com/products/cason-scholarship-agent
@@ -114,3 +114,5 @@ The site is static HTML with public pages listed in the sitemap. Public content 
 - TritonVerify: https://brettcpollak.com/products/tritonverify — Restricted web prototype
 - Process Discovery / Fable: https://brettcpollak.com/products/process-discovery — Private web app · walkthrough
 - ReviewDraft: https://brettcpollak.com/products/reviewdraft — Local prototype · walkthrough
+- TritonAI Dictation: https://brettcpollak.com/products/tritonai-dictation — Desktop pilot · Mac and Windows. System-wide speech-to-text for campus work, distributed through the TritonAI Harness.
+- UC San Diego Next: https://brettcpollak.com/products/uc-san-diego-next — Prototype · TestFlight testing. Student-experience mobile app with a voice assistant and live campus data.
