@@ -81,10 +81,10 @@ export const homeUpdates: HomeUpdatesData = {
       href: 'https://resolutioncompanion.com/',
     },
     {
-      date: '2026-11-06',
+      date: '2026-11-30',
       area: 'personal',
-      text: 'Horse Racing Companion 1.0.3: summer record 47/105 (44.8%)',
-      note: 'Del Mar summer and fall meets complete. Dead-heat grading, Pool money card, and Season Pass screen. Next meet: summer 2027.',
+      text: 'Horse Racing Companion: 2026 season complete, 54 of 113 (47.8%) at Bing Crosby',
+      note: 'Summer: 45 of 103 (43.7%). Dead-heat grading, Pool money card, and Season Pass screen. Next meet: summer 2027.',
       href: 'https://horseracingcompanion.com/',
     },
     {

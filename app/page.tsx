@@ -157,7 +157,7 @@ const featuredApps = [
     title: 'Horse Racing Companion',
     category: 'Race-day analysis',
     description: 'An iOS app for independent Del Mar race-day analysis, with live odds, plain-language picks, and a record of results.',
-    latest: 'Version 1.0.3 on the App Store — summer record of 47/105 (44.8%), with dead-heat grading and exotic-pool prices. Next meet: Del Mar summer 2027.',
+    latest: 'Version 1.0.3 on the App Store — Bing Crosby meet 54 of 113 (47.8%), summer 45 of 103 (43.7%). Next meet: Del Mar summer 2027.',
     image: '/horse-racing-companion-social.jpg',
     imageAlt: 'Horse Racing Companion app screen showing a Del Mar race pick.',
     href: '/products/horse-racing-companion',
