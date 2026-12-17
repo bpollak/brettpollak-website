@@ -86,8 +86,8 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
     "title": "Horse Racing Companion",
     "group": "app-store",
     "category": "Independent race-day analysis",
-    "status": "Available on iOS · v1.0.3 · Bing Crosby fall meet Nov 6–29",
-    "description": "An independent iPhone app for Del Mar race days: one pick per race with the reasons, every horse's estimated win chance, and a saved record of each final pick beside the official result. Version 1.0.3 puts the current meet on the Season Pass screen, grades dead heats by official finish position, and adds the fall Bing Crosby meet schedule alongside the Pool money card that shows exotic-pool prices beside the pick.",
+    "status": "Available on iOS · v1.0.3 · 2026 season complete",
+    "description": "An independent iPhone app for Del Mar race days: one pick per race with the reasons, every horse's estimated win chance, and a saved record of each final pick beside the official result. Version 1.0.3 covered the summer and fall meets, with the Pool money card showing exotic-pool prices beside the pick.",
     "purpose": "A day at Del Mar had one frustrating part: the betting window. Horse Racing Companion weighs public odds, past Del Mar results for horses, trainers, jockeys, and post position the same way for every race — and says so when the information is not there.",
     "features": [
       "One pick per race: Win, Show, or a three-horse Trifecta box",
@@ -95,8 +95,7 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
       "Odds, scratches, and post times rechecked until just before post",
       "Final picks saved before post and kept beside official results",
       "Summer record: 47 of 105 final picks matched (44.8%) across 13 tracked cards",
-      "Pool money card: exotic-pool prices beside the pick — information only, never a bet slip",
-      "Fall Bing Crosby meet, November 6–29, included in the season pass"
+      "Pool money card: exotic-pool prices beside the pick — information only, never a bet slip"
     ],
     "steps": [
       [
@@ -112,7 +111,7 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
         "About two minutes before post the pick is saved. The Results tab shows it beside the official finish, marked Matched or Did Not Match, with a summary for each race day."
       ]
     ],
-    "boundary": "Horse Racing Companion is an independent app and is not affiliated with Del Mar Thoroughbred Club. It has no bet slip, wagering account, or connection to a betting operator, and it never places a wager. The tracked summer record — 47 of 105 final picks matched (44.8%) across 13 cards, August 20 through closing day September 7, 2026, with no pick in 16 of 121 settled races — is a small sample that does not establish profitability or a betting edge. The fall Bing Crosby meet (November 6–29) is included in the season pass at no additional charge. For adults 18+.",
+    "boundary": "Horse Racing Companion is an independent app and is not affiliated with Del Mar Thoroughbred Club. It has no bet slip, wagering account, or connection to a betting operator, and it never places a wager. The tracked summer record — 47 of 105 final picks matched (44.8%) across 13 cards, August 20 through closing day September 7, 2026, with no pick in 16 of 121 settled races — is a small sample that does not establish profitability or a betting edge. The 2026 season (summer and fall meets) is complete. For adults 18+.",
     "publicUrl": "https://horseracingcompanion.com/",
     "publicLabel": "Visit the app's website",
     "creditUrl": "https://apps.apple.com/us/app/horse-racing-companion/id6802113749",
@@ -128,8 +127,8 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
     "title": "Steel City Gameday",
     "group": "app-store",
     "category": "Sports group experience",
-    "status": "Live on the App Store · Fall 2026",
-    "description": "An iPhone app for Steelers fans: private invite-only Crews plus an optional public Crew for fan chat, with game-day picks, timed live polls, and season-long standings. Live on the App Store for the 2026 season.",
+    "status": "Live on the App Store · v1.0.13",
+    "description": "An iPhone app for Steelers fans: private invite-only Crews plus an optional public Crew for fan chat, with game-day picks, timed live polls, and season-long standings. Live on the App Store for the 2026–27 season.",
     "purpose": "Watching the game apart is normal now, but group texts lose the season. Steel City Gameday turns the people you watch with into a Crew and gives every game a scored record that lasts all year.",
     "features": [
       "Private Crews by invite, plus an optional public Crew for fan chat",
@@ -152,7 +151,7 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
         "Correct answers earn points, every game leaves a receipt, and Crew standings carry the season. The Wire keeps Steelers news alongside."
       ]
     ],
-    "boundary": "Steel City Gameday is live on the App Store as of September 10, 2026, built for the 2026 NFL season. Crews are private and join by invite only. Picks are for entertainment; there is no wagering, entry fee, or prize of monetary value. Crew chat is free; scored picks and standings are free for the first five played games, then a one-time 2026 Season Pass.",
+    "boundary": "Steel City Gameday is live on the App Store. Crews are private and join by invite only. Picks are for entertainment; there is no wagering, entry fee, or prize of monetary value. Crew chat is free; scored picks and standings are free for the first five played games, then a one-time Season Pass.",
     "publicUrl": "https://steelcitygameday.com/",
     "publicLabel": "Visit the app's website",
     "creditUrl": "https://apps.apple.com/us/app/steel-city-gameday/id6806732803",
@@ -230,10 +229,10 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
     "imageHeight": 1300,
     "title": "TritonAI Harness Chat",
     "group": "experiments",
-    "category": "Mobile experiment for UC San Diego staff",
-    "status": "Experimental beta · UC San Diego employees only",
-    "description": "An experiment in reaching the TritonAI Harness from a phone. UC San Diego employees in the beta ask a question or hand off a small task on their iPhone, and the Harness on their Mac or PC does the work, with the answer coming back in one running conversation. It is a test of the idea, not a supported service, and it may or may not go further.",
-    "purpose": "Staff do a lot of their work away from a desk: between meetings, on the way across campus, at the end of the day. The Harness already does real work on their computer with their files, calendar, and campus tools. This beta tests whether a simple chat on the phone is a good way to reach it, without asking anyone to learn projects, threads, or model settings.",
+    "category": "Mobile companion for UC San Diego staff",
+    "status": "Available on the App Store · v1.6 · UC San Diego employees",
+    "description": "An iPhone app that reaches the TritonAI Harness from a phone. UC San Diego employees ask a question or hand off a small task, and the Harness on their Mac or PC does the work, with the answer coming back in one running conversation. Version 1.6 is live on the App Store.",
+    "purpose": "Staff do a lot of their work away from a desk: between meetings, on the way across campus, at the end of the day. The Harness already does real work on their computer with their files, calendar, and campus tools. Harness Chat puts those moments on the phone, so a task keeps moving while the person is somewhere else.",
     "features": [
       "Ask in your own words; the Harness on your computer does the work",
       "Answers about how things are done at UC San Diego, with the source",
@@ -260,9 +259,9 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
         "King Triton at the top of the chat shows what the assistant is doing and raises a hand when it needs your OK. Approve the step, then review what it wrote. Drafts are for you to send yourself; nothing is sent on your behalf."
       ]
     ],
-    "boundary": "An experiment, not a supported UC San Diego service. The beta is for UC San Diego employees who already use the TritonAI Harness on a Mac or PC, and it may or may not go further. The app is listed on the App Store, but apart from its demo it does nothing without a connected Harness: the computer has to be on with the Harness open, and the phone needs the same Wi-Fi, or Tailscale on both devices to work from anywhere. Requires iOS 18 or later.",
+    "boundary": "Available on the App Store for UC San Diego employees who use the TritonAI Harness on a Mac or PC. The app does nothing without a connected Harness: the computer has to be on with the Harness open, and the phone needs the same Wi-Fi, or Tailscale on both devices to work from anywhere. Requires iOS 18 or later.",
     "creditUrl": "https://apps.apple.com/us/app/tritonai-harness-chat/id6837802331",
-    "creditLabel": "See the beta listing on the App Store",
+    "creditLabel": "Download on the App Store",
     "gallery": [
       {
         "image": "/harness-chat-answer.jpg",
@@ -601,5 +600,85 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
       ]
     ],
     "boundary": "This is a local proof of concept, not an institutional performance-management service. The self-assessment workspace was run locally for this capture. No employee records or evaluations are shown here."
+  },
+  {
+    "slug": "tritonai-dictation",
+    "image": "/tritonai-dictation-social.webp",
+    "imageAlt": "TritonAI Dictation site showing the headline Write with your voice and an email composed by speaking.",
+    "imageCaption": "The public site at tritonai.ucsd.edu/dictation/, captured December 2026.",
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "title": "TritonAI Dictation",
+    "group": "campus-tools",
+    "category": "Speech-to-text for campus work",
+    "status": "Desktop pilot · Mac and Windows",
+    "description": "System-wide speech-to-text for Mac and Windows, distributed through the TritonAI Harness. Hold a key and speak in any app — email, chat, documents, forms — and the words appear at the cursor, cleaned up by an AI model on UC-hosted infrastructure.",
+    "purpose": "Typing slows people down most when the words are already in their head: a reply to a colleague, a form field, notes after a meeting. TritonAI Dictation puts voice input into every app on the computer, with filler removal and formatting handled by the same campus AI infrastructure the Harness already uses.",
+    "features": [
+      "Works in any app: email, chat, documents, and forms",
+      "Hold Right Option on Mac and speak; release to insert",
+      "AI cleanup removes filler words and false starts",
+      "Formatting adapts to the app — email, chat, or document style",
+      "Three languages: English, Spanish, and French",
+      "Voice commands for punctuation, new lines, and bullets",
+      "Saved shortcuts: record a message and insert it by voice",
+      "UC-hosted speech models through the TritonAI Gateway"
+    ],
+    "steps": [
+      [
+        "Install through the Harness",
+        "Open the TritonAI Harness and paste the setup prompt. The Harness downloads, checks, and opens Dictation, handing it the key it already uses."
+      ],
+      [
+        "Hold a key and speak",
+        "Click where you want to write, hold Right Option, and talk. The microphone is usually ready the moment you press."
+      ],
+      [
+        "Release to insert",
+        "Your words appear at the cursor with filler sounds removed and formatting applied. You decide when to send."
+      ]
+    ],
+    "boundary": "TritonAI Dictation is a desktop pilot for UC San Diego employees and students with a TritonAI Gateway key. Recordings go through the TritonAI Gateway to UC-hosted speech models. The app keeps no transcript history, and saved vocabulary stays on the computer. Mac version is signed and notarized; Windows is in pilot. Requires macOS 13 or later, or Windows 10 or later.",
+    "publicUrl": "https://tritonai.ucsd.edu/dictation/",
+    "publicLabel": "Visit the Dictation site"
+  },
+  {
+    "slug": "uc-san-diego-next",
+    "image": "/ucsd-next-portal.webp",
+    "imageAlt": "UC San Diego Next student portal showing a Today view with classes, grades, and campus information for a sample student.",
+    "imageCaption": "Web prototype captured December 2026. All student records shown are the application's built-in sample data.",
+    "imageWidth": 756,
+    "imageHeight": 413,
+    "title": "UC San Diego Next",
+    "group": "campus-tools",
+    "category": "Student mobile experience",
+    "status": "Prototype · TestFlight internal testing",
+    "description": "A student-experience mobile app for UC San Diego: a unified view of academics, money, campus life, and services on the iPhone, with a voice assistant and live public data including transit schedules, library hours, and campus events.",
+    "purpose": "Students piece together their day across half a dozen unrelated apps and portals. UC San Diego Next brings academics, finances, campus services, and daily logistics into one place, with a voice assistant that can answer campus questions without navigating menus.",
+    "features": [
+      "Today view: next class, upcoming work, and items needing attention",
+      "Academics: grades, course sources, and a final-exam calculator",
+      "Live campus data: Triton Transit and MTS schedules, library hours, campus events",
+      "Voice assistant: ask campus questions in your own words",
+      "Walking-time wayfinding between campus locations",
+      "Web portal and native iOS app maintained in parity"
+    ],
+    "steps": [
+      [
+        "Start with today",
+        "See the next class, upcoming assignments, and anything that needs attention — holds, payments, or deadlines — in one view."
+      ],
+      [
+        "Dig into the detail",
+        "Move into Academics for grades and course work, Money for account and aid, Campus for transit, library, and events, or Services for advising and support."
+      ],
+      [
+        "Ask by voice",
+        "Tap the voice assistant and ask a campus question. The answer draws on campus sources and says where it came from."
+      ]
+    ],
+    "boundary": "UC San Diego Next is a prototype in internal TestFlight testing. It uses sample student records and transactions, not live student data. The companion web portal is available at the demo link. The voice assistant provides informational answers only. Live integration and release readiness are still in progress.",
+    "publicUrl": "https://ucsd-student-experience.vercel.app/",
+    "publicLabel": "Open the sample-data web demo"
   }
 ];

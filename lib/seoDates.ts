@@ -32,9 +32,9 @@ export const staticPageDates: Record<string, string> = {
   "/about": "2026-12-13",  // Peer platform list now names UC ANR alongside BearGPT, SCOUT, FredGPT
   "/tritongpt": "2026-11-26",  // Visual redesign: screenshots, demo player, results charts, roadmap timeline
   "/speaking": "2026-11-20",  // refreshed bio, 2026 topics, May 2026 UC AI Council featured session
-  "/products": "2026-12-13",  // Harness Chat spotlight + case study; App Store count, Pocket Relay 1.3.0
+  "/products": "2026-12-16",  // TritonAI Dictation + UC San Diego Next added; HRC season-over, SCG v1.0.13, Harness Chat v1.6
   "/products/resolution-companion": "2026-11-29",  // version 1.7.0 live on the App Store
-  "/products/tritonai-harness-chat": "2026-11-29",  // refreshed for 1.3.x: current screenshots, Ideas, Library, sharing, King Triton status
+  "/products/tritonai-harness-chat": "2026-12-16",  // v1.6 live on the App Store; no longer experimental beta
   "/products/pocket-relay": "2026-12-13",  // Pocket Relay 1.3.0: rebuilt chat, voice mode, encrypted relay
   "/products/passports-visitor-management": "2026-11-20",  // clarified prototype vs campus production
   "/products/cason-recruiting-crm": "2026-07-14",
