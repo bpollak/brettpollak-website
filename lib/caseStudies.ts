@@ -1,3 +1,5 @@
+import { tritonAiMetrics } from './tritonAiMetrics';
+
 export const caseStudies = [
   {
     id: 'responsive-web', category: 'Campus services', period: '2012', tone: 'blue',
@@ -30,10 +32,11 @@ export const caseStudies = [
     summary: 'TritonAI grew from an early chatbot pilot into a governed campus platform serving 73,000+ eligible users and peer universities.',
     problem: 'Staff, faculty, and students needed secure AI tools grounded in university policies and data, without leaking sensitive information or multiplying vendor silos.',
     role: 'I serve as service owner for TritonAI within IT Services, working alongside Operational Strategic Initiatives, SDSC, and campus partners.',
-    work: 'Our teams built TritonGPT on UC-hosted infrastructure at the San Diego Supercomputer Center, added an API gateway and the TritonAI Harness developer workspace, and shipped supervised workflows including contract review and transcript matching.',
-    result: 'TritonGPT opened to employees in spring 2024 and students in June 2025. Through October 2026, the TritonAI Gateway processed 598B+ tokens and 166M+ requests with 89.6% served on self-hosted models. The platform won a 2025 CIO 100 Award and now supports peer campuses including UC Berkeley (BearGPT), UC Merced (SCOUT), UC ANR, and Fairleigh Dickinson University (FredGPT).',
+    work: 'Our teams built TritonGPT on UC-hosted infrastructure at the San Diego Supercomputer Center, connected campus applications through the Gateway, introduced the Harness desktop pilot, and shipped supervised workflows including contract review and transcript matching.',
+    result: `TritonGPT opened to employees in spring 2024 and students in June 2025. In ${tritonAiMetrics.gateway.period}, the Gateway processed ${tritonAiMetrics.gateway.tokensBillions} billion tokens and logged ${tritonAiMetrics.gateway.requestsMillions} million requests. Self-hosted and internal routes accounted for ${tritonAiMetrics.gateway.selfHostedAndInternalPercent}% of tokens. The platform won a 2025 CIO 100 Award and now supports peer campuses including UC Berkeley (BearGPT), UC Merced (SCOUT), UC ANR, and Fairleigh Dickinson University (FredGPT).`,
     lesson: 'Shared infrastructure and curated campus context matter more than any single model. Models keep changing; governance, named service owners, and workflow integration are what make an AI program last.',
     sources: [
+      { title: 'Gateway usage and measurement notes', publisher: 'UC San Diego TritonAI', url: tritonAiMetrics.gateway.source },
       { title: 'TritonGPT is Here and Ready to Help', publisher: 'UC San Diego Magazine · November 21, 2025', url: 'https://today.ucsd.edu/story/tritongpt-is-here-and-ready-to-help' },
       { title: 'Ushering in a New Era of AI-Driven Data Insights at UC San Diego', publisher: 'EDUCAUSE Review · February 20, 2025', url: 'https://er.educause.edu/articles/2025/2/ushering-in-a-new-era-of-ai-driven-data-insights-at-uc-san-diego' },
       { title: 'How poor data foundations can undermine AI success', publisher: 'CIO.com · April 17, 2026', url: 'https://www.cio.com/article/4158048/how-poor-data-foundations-can-undermine-ai-success.html' },

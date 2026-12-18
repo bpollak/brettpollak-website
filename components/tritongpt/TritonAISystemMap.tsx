@@ -6,10 +6,10 @@ import SystemMap, {
 // Four pillars flank a shared, governed core (two left, two right) so every
 // connector meets the core chip on its left/right edge — no label crossings.
 const NODES: SystemMapNode[] = [
-  { x: 40, y: 56, width: 240, height: 78, tone: 'blue', label: 'Knowledge & Memory', sub: 'Docs, data, retrieval', index: '01' },
-  { x: 40, y: 266, width: 240, height: 78, tone: 'green', label: 'Developer Surface', sub: 'Build & extend', index: '02' },
-  { x: 440, y: 56, width: 240, height: 78, tone: 'gold', label: 'Model Access', sub: 'Hosted models, APIs', barSide: 'top' },
-  { x: 440, y: 266, width: 240, height: 78, tone: 'coral', label: 'Workflow & Agents', sub: 'Automated work', barSide: 'top' },
+  { x: 40, y: 56, width: 240, height: 78, tone: 'blue', label: 'TritonAI Harness', sub: 'Desktop workspace', index: '01' },
+  { x: 40, y: 266, width: 240, height: 78, tone: 'green', label: 'Applications', sub: 'TritonGPT, custom apps', index: '02' },
+  { x: 440, y: 56, width: 240, height: 78, tone: 'gold', label: 'UC-hosted models', sub: 'Campus infrastructure', barSide: 'top' },
+  { x: 440, y: 266, width: 240, height: 78, tone: 'coral', label: 'Cloud models', sub: 'Approved providers', barSide: 'top' },
 ];
 
 // Core chip spans x 290..430 (cx 360, width 140), y 170..230 (cy 200, height 60).
@@ -28,12 +28,12 @@ export default function TritonAISystemMap({ className }: { className?: string })
   return (
     <SystemMap
       title="TritonAI program architecture"
-      desc="Knowledge and memory, a developer surface, model access, and workflow agents all connect to one shared, governed TritonAI core."
+      desc="Harness and applications such as TritonGPT connect through the TritonAI Gateway to UC-hosted and approved cloud models."
       width={720}
       height={400}
       nodes={NODES}
       edges={EDGES}
-      core={{ cx: 360, cy: 200, tone: 'blue', label: 'TritonAI core', width: 140 }}
+      core={{ cx: 360, cy: 200, tone: 'blue', label: 'Gateway', width: 140 }}
       figureClassName={className}
     />
   );

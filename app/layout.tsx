@@ -50,7 +50,7 @@ const siteSchema = {
           "@id": `${siteUrl}/tritongpt#webpage`,
           "url": `${siteUrl}/tritongpt`,
           "name": "TritonAI",
-          "description": "Shared AI infrastructure in higher education, including TritonGPT, developer APIs, embedded assistants, and agent-ready workflows."
+          "description": "UC San Diego’s TritonAI program includes the Harness desktop pilot, the Gateway for approved model access, TritonGPT, embedded assistants and campus training."
         },
         {
           "@type": "WebPage",
@@ -124,7 +124,7 @@ const siteSchema = {
       "alternateName": "TritonAI Program at UC San Diego",
       "url": `${siteUrl}/tritongpt`,
       "description":
-        "UC San Diego's shared AI infrastructure and practice ecosystem, including TritonGPT, developer APIs, embedded assistants, governance, and agent-ready workflows.",
+        "UC San Diego’s TritonAI program includes the Harness desktop pilot, the Gateway for approved model access, TritonGPT, embedded assistants and campus training.",
       "parentOrganization": {
         "@type": "EducationalOrganization",
         "name": "University of California San Diego",

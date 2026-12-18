@@ -69,43 +69,33 @@ export const metadata: Metadata = {
   },
 };
 
-// Feature current TritonAI work; campus services mature along one path: Ask -> Embed -> Automate.
 const featuredWork = [
   {
-    id: 'tritongpt',
-    step: '1',
-    stepLabel: 'Ask',
-    principle: 'Start in TritonGPT — chat, documents, approved models.',
-    tone: 'blue',
-    status: 'Production',
-    title: 'TritonGPT',
-    summary: 'AI assistants for students, faculty, and staff to work with documents, ask campus questions, and get help with everyday tasks.',
+    id: 'tritonai-harness',
+    stepLabel: 'Desktop',
+    status: 'Pilot',
+    title: 'TritonAI Harness',
+    summary: 'Choose a folder, compare drafts or summarize a spreadsheet. Check the result against the source files before keeping the changes.',
     href: '/tritongpt',
-    linkLabel: 'Explore TritonGPT',
+    linkLabel: 'Try the workshop example',
   },
   {
     id: 'tritonai-api',
-    step: '2',
-    stepLabel: 'Embed',
-    principle: 'Add approved AI to a system campus teams already use.',
-    tone: 'gold',
+    stepLabel: 'API',
     status: 'Production',
-    title: 'TritonAI API Gateway',
-    summary: 'One API connects campus applications and workflows to approved UC-hosted and cloud models, with shared access and usage controls.',
-    href: 'https://tritonai.ucsd.edu/developer-apis/index.html',
-    linkLabel: 'Explore the API program',
+    title: 'TritonAI Gateway',
+    summary: 'The Harness and campus applications use the Gateway to reach UC-hosted and approved cloud models. Each project has its own access and spending limits.',
+    href: 'https://tritonai.ucsd.edu/developer-apis/index.html#api-gateway',
+    linkLabel: 'Explore the Gateway',
   },
   {
-    id: 'tritonai-harness',
-    step: '3',
-    stepLabel: 'Automate',
-    principle: 'Automate what repeats, with a person reviewing the result.',
-    tone: 'green',
-    status: 'Supported',
-    title: 'TritonAI Harness',
-    summary: 'A desktop agent workspace for working with files, code, and connected campus services under human supervision.',
-    href: 'https://tritonai.ucsd.edu/developer-apis/harness.html',
-    linkLabel: 'Explore TritonAI Harness',
+    id: 'tritongpt',
+    stepLabel: 'Chat',
+    status: 'Production',
+    title: 'TritonGPT',
+    summary: 'Sign in with a campus account to ask questions, work with documents or open an assistant built for a specific university task.',
+    href: 'https://tritonai.ucsd.edu/tritongpt/index.html',
+    linkLabel: 'Explore TritonGPT',
   },
 ];
 
@@ -350,7 +340,7 @@ export default function Home() {
     "alternateName": "TritonAI Program at UC San Diego",
     "url": "https://brettcpollak.com/tritongpt",
     "description":
-      "UC San Diego's institutional AI program, including TritonGPT, developer APIs, and tools for supervised agent workflows. Available to students, faculty, and staff.",
+      "UC San Diego’s AI program includes the TritonAI Harness desktop pilot, the Gateway for model access and TritonGPT for campus chat.",
     "foundingDate": "2024",
     "parentOrganization": {
       "@type": "EducationalOrganization",
@@ -472,8 +462,7 @@ export default function Home() {
             </a>
           </div>
           <p className="mt-3 max-w-2xl text-base leading-7 text-body">
-            My work in AI centers on helping build and support TritonAI with colleagues across campus.
-            New tools have to fit the way people actually work, with support that lasts beyond the pilot.
+            I work with colleagues across campus to build and support TritonAI. The Harness brings AI into the files people work with every day. The Gateway gives us a common way to connect those tools to approved models.
           </p>
 
           <ol className="mt-8 grid border-t-2 border-ink md:grid-cols-3">

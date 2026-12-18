@@ -5,6 +5,7 @@ import Link from 'next/link';
 import CountUp from '@/components/motion/CountUp';
 import Reveal from '@/components/motion/Reveal';
 import DemoPlayer, { type Demo } from '@/components/tritongpt/DemoPlayer';
+import WorkshopExample from '@/components/tritongpt/WorkshopExample';
 import TritonAISystemMap from '@/components/tritongpt/TritonAISystemMap';
 import { tritonAiMetrics } from '@/lib/tritonAiMetrics';
 
@@ -80,21 +81,13 @@ const INSTANCES: { name: string; place: string; note: string; tone: Tone; home?:
   { name: 'FredGPT', place: 'Fairleigh Dickinson University', note: 'Research-oriented instance', tone: 'ink' },
 ];
 
-const OFFERINGS: { title: string; body: string; href: string; icon: keyof typeof ICON_PATHS; tone: Tone; meta?: string }[] = [
+const OFFERINGS: { title: string; body: string; href: string; icon: keyof typeof ICON_PATHS; tone: Tone }[] = [
   {
-    title: 'TritonGPT Platform',
+    title: 'TritonGPT',
     body: 'Secure campus AI hosted at SDSC, with assistants built around specific university work.',
     href: 'https://tritonai.ucsd.edu/tritongpt/index.html',
     icon: 'platform',
     tone: 'blue',
-  },
-  {
-    title: 'TritonAI Harness',
-    body: "UC San Diego's supported agent workspace for Mac and Windows, plus an iPhone companion app in early beta. It works with local files, code, Microsoft 365, Google Workspace, GitHub, and more, under supervised approval modes.",
-    href: 'https://tritonai.ucsd.edu/developer-apis/harness.html',
-    icon: 'bolt',
-    tone: 'gold',
-    meta: `${tritonAiMetrics.harness.tokensBillions}${tritonAiMetrics.harness.tokensSuffix} tokens · ${tritonAiMetrics.harness.mergedPullRequests} merged PRs · ${tritonAiMetrics.harness.aiReviews.toLocaleString()} AI reviews`,
   },
   {
     title: 'Embedded Website Support',
@@ -111,14 +104,7 @@ const OFFERINGS: { title: string; body: string; href: string; icon: keyof typeof
     tone: 'coral',
   },
   {
-    title: 'Developer APIs',
-    body: 'One Gateway key to approved cloud and UC-hosted models, from the Harness, Claude Code, Codex, n8n, or your own code.',
-    href: 'https://tritonai.ucsd.edu/developer-apis/index.html',
-    icon: 'code',
-    tone: 'blue',
-  },
-  {
-    title: 'UCSD Skills Library',
+    title: 'TritonAI Skills Library',
     body: 'Reviewed, reusable skills and connectors, so teams adapt tested work instead of rebuilding every integration.',
     href: 'https://tritonai.ucsd.edu/skills/index.html',
     icon: 'skills',
@@ -133,7 +119,7 @@ const OFFERINGS: { title: string; body: string; href: string; icon: keyof typeof
   },
   {
     title: 'Approved AI Tools Guidance',
-    body: 'Which AI tools can be used with university data, and for what. UC announced a systemwide OpenAI agreement on November 19; campus ChatGPT Edu access is still being planned.',
+    body: 'Check which tools UC San Diego supports, how to request access and what data you can use.',
     href: 'https://tritonai.ucsd.edu/tools/index.html',
     icon: 'shield',
     tone: 'coral',
@@ -300,7 +286,7 @@ const PRINCIPLES: { title: string; body: string; icon: keyof typeof ICON_PATHS; 
   { title: 'Solve specific pain points', body: 'The strongest use cases come back every week: contracts, search, scheduling, accessibility, transcripts, teaching.', icon: 'clipboard', tone: 'green' },
   { title: 'Meet people in the workflow', body: 'TritonAI shows up in Blink, public websites, Canvas, the campus mobile app, and departmental systems.', icon: 'grid', tone: 'coral' },
   { title: 'Stay model-agnostic', body: 'Swapping the model underneath does not mean rebuilding the service, and no single vendor can strand the campus.', icon: 'swap', tone: 'blue' },
-  { title: 'Prepare for agency', body: 'Skills, APIs, scoped connectors, and monitoring are the pieces being built now so supervised agents can be safe.', icon: 'sparkles', tone: 'gold' },
+  { title: 'Keep people in control', body: 'Start in Supervised mode. Check source files and proposed changes before you accept the work.', icon: 'sparkles', tone: 'gold' },
 ];
 
 const MILESTONES: { when: string; title: string; body: string }[] = [
@@ -310,14 +296,13 @@ const MILESTONES: { when: string; title: string; body: string }[] = [
   { when: 'Q2 2025', title: 'Students', body: '45K students onboarded, with My Documents.' },
   { when: 'Q3 2025', title: 'Blink widget', body: 'An assistant with no login, and model choice.' },
   { when: 'Q4 2025', title: 'AI search', body: 'Blink AI overview and Deep Research.' },
-  { when: '2026', title: 'Agents', body: 'Workflows in production and the Harness access path.' },
+  { when: '2026', title: 'Harness and Gateway', body: 'Desktop pilot, student Gateway access through RAIN and a separate Dictation pilot.' },
 ];
 
 const ROADMAP: { title: string; status: 'Pilot' | 'In development' | 'Exploring'; body: string }[] = [
   { title: 'Instructional AI expansion', status: 'Pilot', body: 'Canvas tutors live for courses that request one; self-service course activation is in development.' },
-  { title: 'Multi-institution expansion', status: 'In development', body: 'Partner instances inherit the same hosting, model choice, trust, and observability controls.' },
-  { title: 'Governed builder path', status: 'In development', body: 'Harness access and install are public; shared team and project memory is still in design.' },
-  { title: 'Supported rollout', status: 'In development', body: 'Discovery Series, certificate streams, and office hours as Harness onboarding widens.' },
+  { title: 'Harness and Dictation', status: 'Pilot', body: 'Campus teams can try the desktop Harness and install Dictation for use across apps.' },
+  { title: 'Shared project memory', status: 'In development', body: 'Personal memory is available in the Harness. The team is designing how people could share project knowledge and control who can reuse it.' },
   { title: 'Academic advising agent', status: 'In development', body: 'A scoped prototype for tier-one advising questions and triage.' },
   { title: 'Governed agency at campus scale', status: 'Exploring', body: 'Before an agent can change a system: allowed scope, tests, audit logs, approval points, and a rollback owner.' },
 ];
@@ -340,6 +325,21 @@ function Bar({ percent, tone, label, value }: { percent: number; tone: Tone; lab
   );
 }
 
+function BackgroundSection({ title, children }: { title: string; children: React.ReactNode }) {
+  return (
+    <details className="group/section border-t border-line">
+      <summary className="mx-auto flex max-w-7xl cursor-pointer list-none items-center justify-between gap-6 px-6 py-5 text-lg font-medium text-ink hover:text-signal-blue md:text-xl [&::-webkit-details-marker]:hidden">
+        {title}
+        <svg aria-hidden="true" viewBox="0 0 20 20" className="h-5 w-5 shrink-0 text-signal-blue" fill="none" stroke="currentColor" strokeWidth="1.6">
+          <path d="M2 10h16" />
+          <path d="M10 2v16" className="group-open/section:hidden" />
+        </svg>
+      </summary>
+      {children}
+    </details>
+  );
+}
+
 function SectionIntro({ label, title, children, dark = false }: { label: string; title: string; children?: React.ReactNode; dark?: boolean }) {
   return (
     <div className="mb-10 max-w-3xl">
@@ -355,141 +355,142 @@ function SectionIntro({ label, title, children, dark = false }: { label: string;
 /* ------------------------------------------------------------------ */
 
 export default function TritonGPTContent() {
-  const { gateway } = tritonAiMetrics;
-  const heroStats = [
-    { value: 73000, format: (n: number) => Math.round(n).toLocaleString(), suffix: '+', label: 'Students, faculty, and staff served', tone: 'blue' as Tone },
-    { value: gateway.tokensBillions, format: (n: number) => n.toFixed(1), suffix: gateway.tokensSuffix, label: `Tokens through the gateway, ${gateway.tokensPeriodLabel}`, tone: 'gold' as Tone },
-    { value: gateway.requestsMillions, format: (n: number) => n.toFixed(1), suffix: gateway.requestsSuffix, label: 'API requests completed', tone: 'green' as Tone },
-    { value: gateway.selfHostedPercent, format: (n: number) => n.toFixed(1), suffix: gateway.selfHostedSuffix, label: 'Served by self-hosted models', tone: 'coral' as Tone },
-  ];
+  const { gateway, harness } = tritonAiMetrics;
 
   return (
     <main className="min-h-screen bg-paper text-ink" id="main-content" tabIndex={-1}>
-      {/* ---------------- Hero ---------------- */}
-      <section className="paper-grid overflow-hidden border-b border-line">
-        <div className="mx-auto max-w-7xl px-6 pb-14 pt-16 md:pb-20 md:pt-24">
-          <div className="grid items-center gap-12 lg:grid-cols-[0.85fr_1.15fr]">
-            <div>
-              <p className="rule-label mb-6">Program overview · Updated December 2026</p>
-              <h1 className="text-5xl font-medium leading-none text-ink md:text-7xl">TritonAI</h1>
-              <p className="mt-7 text-2xl leading-9 text-body md:text-3xl md:leading-10">
-                AI tools, training, and support for UC San Diego, from everyday chat to supervised campus workflows.
-              </p>
-              <p className="mt-6 max-w-xl text-base leading-7 text-body">
-                TritonAI runs TritonGPT, reviews which AI tools can be used with university data, trains people to use them well,
-                and helps teams build their own. Every supported service has a named owner.
-              </p>
-              <ul className="mt-7 flex flex-wrap gap-2" aria-label="Platform facts">
-                {['Default model runs at SDSC', 'Approved up to P3 data', `${ASSISTANT_COUNT} task-built assistants`].map((fact) => (
-                  <li key={fact} className="border border-line bg-paper-strong px-3 py-1.5 text-sm font-semibold text-ink">
-                    {fact}
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            <div className="relative lg:pl-4">
-              <div className="overflow-hidden rounded-md border border-line bg-white shadow-[14px_14px_0_rgba(201,119,18,0.22)]">
-                <div className="flex items-center gap-1.5 border-b border-line bg-[#eef0eb] px-4 py-2.5" aria-hidden="true">
-                  <span className="h-2.5 w-2.5 rounded-full bg-signal-coral/70" />
-                  <span className="h-2.5 w-2.5 rounded-full bg-signal-gold/70" />
-                  <span className="h-2.5 w-2.5 rounded-full bg-signal-green/70" />
-                  <span className="ml-3 truncate rounded-sm bg-white px-3 py-0.5 font-mono text-[0.68rem] text-muted">TritonGPT · UC San Diego Assistant</span>
-                </div>
-                <Image
-                  src="/tritongpt-uc-san-diego-assistant.png"
-                  alt="TritonGPT with the UC San Diego Assistant open and a list of campus assistants in the sidebar"
-                  width={1200}
-                  height={860}
-                  priority
-                  sizes="(min-width: 1024px) 680px, 100vw"
-                  className="h-auto w-full"
-                />
-              </div>
-              <div className="absolute -bottom-6 left-0 hidden max-w-[15rem] border border-line bg-paper-strong p-4 shadow-lg sm:block lg:-left-6">
-                <p className="font-mono text-[0.65rem] uppercase tracking-[0.14em] text-signal-gold-ink">Since release 4.6.6</p>
-                <p className="mt-1.5 text-sm font-semibold leading-5 text-ink">The default model is an open model on UC San Diego hardware</p>
-              </div>
+      <section className="border-b border-line bg-paper">
+        <div className="mx-auto grid max-w-7xl items-center gap-10 px-6 py-10 md:py-16 lg:grid-cols-[1fr_1.04fr] lg:gap-14">
+          <div>
+            <p className="mb-5 flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.12em] text-signal-blue">
+              UC San Diego <span className="h-0.5 w-7 bg-signal-gold" /> December 2026
+            </p>
+            <h1 className="text-[clamp(2.6rem,5.2vw,4.6rem)] font-normal leading-[1.03] tracking-[-0.04em] text-[#142b38]">
+              TritonAI Harness <span className="text-signal-blue">and Gateway</span>
+            </h1>
+            <p className="mt-5 text-lg leading-7 text-body lg:text-xl lg:leading-8">
+              At UC San Diego, we built the Harness to help people work with files on their computers. The Gateway connects the Harness and other applications to approved AI models.
+            </p>
+            <p className="mt-4 text-base leading-7 text-body">
+              Try asking the Harness to average the ratings in our <a className="text-signal-blue underline underline-offset-4" href="https://tritonai.ucsd.edu/training/harness/">training spreadsheet</a>. Then ask it to show its math. Did it count the four people who skipped the question?
+            </p>
+            <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-1 sm:gap-x-6">
+              <a className="inline-flex min-h-11 items-center rounded-md bg-signal-blue px-5 py-3 text-[15px] font-semibold text-white hover:bg-ink" href="https://tritonai.ucsd.edu/developer-apis/harness.html">Explore Harness ↗</a>
+              <a className="inline-flex min-h-11 items-center text-[15px] font-semibold text-signal-blue underline-offset-4 hover:underline"
+                href="https://tritonai.ucsd.edu/developer-apis/index.html#api-gateway">Explore Gateway ↗</a>
             </div>
           </div>
-        </div>
-
-        <div className="border-t border-line bg-paper-strong/80">
-          <dl className="mx-auto grid max-w-7xl grid-cols-2 px-6 lg:grid-cols-4">
-            {heroStats.map((stat, index) => (
-              <div
-                key={stat.label}
-                className={`flex flex-col py-7 pr-4 ${index % 2 === 1 ? 'pl-4 border-l border-line lg:pl-6' : ''} ${index === 2 ? 'border-t border-line lg:border-t-0 lg:border-l lg:pl-6' : ''} ${index === 3 ? 'border-t border-line lg:border-t-0' : ''}`}
-              >
-                <dt className="order-2 mt-2 text-sm leading-5 text-body">{stat.label}</dt>
-                <dd className="order-1">
-                  <CountUp
-                    value={stat.value}
-                    suffix={stat.suffix}
-                    format={stat.format}
-                    className={`block text-3xl font-semibold leading-none md:text-5xl ${TONES[stat.tone].text}`}
-                  />
-                </dd>
-              </div>
-            ))}
-          </dl>
+          <WorkshopExample />
         </div>
       </section>
 
-      {/* ---------------- Reach ---------------- */}
-      <section className="mx-auto max-w-7xl px-6 py-20">
-        <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
-          <div>
-            <p className="rule-label mb-4">One platform, five institutions</p>
-            <h2 className="text-3xl font-medium leading-tight text-ink md:text-5xl">Built for UC San Diego, now shared.</h2>
-            <p className="mt-5 text-lg leading-8 text-body">
-              TritonGPT is the shared platform at the center of TritonAI. People sign in with their campus account, pick a
-              model, work with their own documents, and open assistants built for campus tasks. Peer institutions now license
-              the same platform under their own names.
-            </p>
-            <ul className="mt-6 flex flex-wrap gap-2" aria-label="New in TritonGPT 4.6.6">
-              {['Voice Mode', 'In-chat coding sandbox', 'Adjustable reasoning effort'].map((feature) => (
-                <li key={feature} className="inline-flex items-center gap-2 bg-wash-blue px-3 py-1.5 text-sm text-ink">
-                  <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-signal-blue" />
-                  {feature}
-                </li>
-              ))}
-            </ul>
-            <p className="mt-5 text-sm leading-6 text-muted">
-              Approved for information up to Protection Level 3 within an approved service. P4 data is not approved.
-            </p>
-          </div>
+      <section aria-label="Campus usage" className="border-b border-line bg-paper-strong">
+        <div className="mx-auto grid max-w-7xl px-6 lg:grid-cols-[2fr_3fr]">
+          {[
+            {
+              name: 'Harness', ...harness,
+              values: [[harness.activeInstallations.toLocaleString('en-US'), 'Active installations'], [harness.requests.toLocaleString('en-US'), 'Requests sent']],
+              note: 'One person can use more than one installation.',
+            },
+            {
+              name: 'Gateway', ...gateway,
+              values: [[`${gateway.tokensBillions}B`, 'Tokens processed'], [`${gateway.requestsMillions}M`, 'API requests logged'], [`${gateway.selfHostedAndInternalPercent}%`, 'Tokens on self-hosted and internal routes']],
+              note: 'Request totals include failed calls. One Harness request can make several Gateway calls.',
+            },
+          ].map(group => (
+            <div key={group.name} className="py-7 first:border-b first:border-line lg:first:border-b-0 lg:first:border-r lg:first:pr-8 lg:last:pl-8">
+              <a href={group.source} className="inline-flex flex-wrap items-baseline gap-x-3 text-sm text-signal-blue underline-offset-4 hover:underline">
+                <strong>{group.name} usage ↗</strong><span className="text-muted">{group.period}</span>
+              </a>
+              <dl className={`mt-5 grid gap-4 ${group.name === 'Gateway' ? 'grid-cols-2 sm:grid-cols-3' : 'grid-cols-2'}`}>
+                {group.values.map(([value, label]) => (
+                  <div key={label} className="flex flex-col">
+                    <dt className="mt-1 text-sm leading-5 text-body">{label}</dt>
+                    <dd className="order-first text-3xl font-medium tracking-tight text-[#142b38] sm:text-4xl">{value}</dd>
+                  </div>
+                ))}
+              </dl>
+              <p className="mt-3 text-[13px] leading-5 text-muted">{group.note}</p>
+            </div>
+          ))}
+        </div>
+      </section>
 
-          <Reveal>
-            <ol className="grid gap-3 sm:grid-cols-2" aria-label="Institutions running the platform">
-              {INSTANCES.map((instance) => (
-                <li
-                  key={instance.name}
-                  className={`lift border border-line border-t-4 bg-paper-strong p-5 ${TONES[instance.tone].border} ${instance.home ? 'sm:col-span-2 sm:flex sm:items-center sm:gap-5' : ''}`}
-                >
-                  <span
-                    aria-hidden="true"
-                    className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-full font-serif text-2xl font-medium ${TONES[instance.tone].wash} ${TONES[instance.tone].text}`}
-                  >
-                    {instance.name.charAt(0)}
-                  </span>
-                  <span className="mt-3 block sm:mt-0">
-                    <span className="block text-lg font-semibold text-ink">{instance.name}</span>
-                    <span className="block text-sm text-body">{instance.place}</span>
-                    <span className={`mt-1 block font-mono text-[0.66rem] uppercase tracking-[0.12em] ${TONES[instance.tone].text}`}>{instance.note}</span>
-                  </span>
-                </li>
-              ))}
-            </ol>
-          </Reveal>
+      <section aria-labelledby="launches" className="mx-auto max-w-7xl px-6 py-14">
+        <h2 id="launches" className="text-4xl tracking-tight md:text-5xl">What’s new in TritonAI</h2>
+        <div className="mt-7 grid gap-7 border-t-2 border-ink pt-7 md:grid-cols-3">
+          {[
+            {
+              label: 'Desktop pilot · Dec 10', name: 'Harness 0.4.3',
+              body: 'The stable Mac and Windows release adds a choice of Default for everyday work or Heavy for coding with UC-hosted models. You can sign in to Microsoft 365 in your browser and dictate a message inside the Harness.',
+              href: 'https://tritonai.ucsd.edu/developer-apis/harness-release-notes.html', link: 'Read the release notes',
+            },
+            {
+              label: 'Early pilot · Dec 12', name: 'TritonAI Dictation',
+              body: 'Install this separate app through the Harness. Hold a key to dictate into an email, document or form. The Gateway sends speech to a UC-hosted model with cloud fallback turned off.',
+              href: 'https://tritonai.ucsd.edu/dictation/', link: 'See Dictation in action',
+            },
+            {
+              label: 'iPhone beta · Nov 25', name: 'Harness Chat',
+              body: 'Start a task at your desk and pick it up on your phone. Your computer runs the task with the tools you connected there. A small group of UC San Diego staff is testing the app.',
+              href: 'https://tritonai.ucsd.edu/harness-chat/', link: 'Explore the beta',
+            },
+          ].map(item => (
+            <article key={item.name} className="flex flex-col">
+              <p className="font-mono text-xs uppercase tracking-wider text-signal-blue">{item.label}</p>
+              <h3 className="mt-3 font-[family-name:var(--font-display)] text-[1.75rem] leading-tight">{item.name}</h3>
+              <p className="mt-2 flex-1 text-[15px] leading-6 text-body">{item.body}</p>
+              <a className="mt-4 font-semibold text-signal-blue underline-offset-4 hover:underline" href={item.href}>{item.link} ↗</a>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="border-y border-line bg-wash-blue">
+        <div className="mx-auto max-w-7xl px-6 py-14">
+          <h2 className="text-4xl tracking-tight md:text-5xl">Getting started with the Gateway</h2>
+          <p className="mt-4 max-w-3xl text-lg leading-8 text-body">
+            Faculty, staff and researchers can <a className="font-medium text-signal-blue underline underline-offset-4" href="https://tritonai.ucsd.edu/developer-apis/start.html#request-access">request a Gateway key</a>.
+            For student projects, <a className="font-medium text-signal-blue underline underline-offset-4" href="https://tritonai.ucsd.edu/developer-apis/start.html#student-access">apply through RAIN</a> for the campus-hosted model pilot.
+          </p>
+          <div className="my-7 grid gap-5 md:grid-cols-2">
+            <div className="rounded-lg border border-line bg-paper-strong p-6">
+              <h3 className="text-xl font-semibold">Work on your computer</h3>
+              <p className="mt-3 leading-7 text-body">
+                Install the Harness on an Apple silicon Mac or Windows PC. Open the practice folder in Supervised mode.
+                Ask for the workshop summary and check the spreadsheet before accepting changes.
+              </p>
+              <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-signal-blue">
+                <a className="hover:underline" href="https://tritonai.ucsd.edu/developer-apis/start.html#harness">Install Harness ↗</a>
+                <a className="hover:underline" href="https://tritonai.ucsd.edu/training/harness/">Try the practice kit ↗</a>
+                <a className="hover:underline" href="https://tritonai.ucsd.edu/skills/index.html">Browse skills ↗</a>
+              </div>
+            </div>
+            <div className="rounded-lg border border-line bg-paper-strong p-6">
+              <h3 className="text-xl font-semibold">Connect an application</h3>
+              <p className="mt-3 leading-7 text-body">
+                Call the Gateway from your code without installing the Harness. For example, an intake app could ask
+                KnowLine to score possible categories for a request, then let a staff member confirm where it belongs.
+              </p>
+              <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-signal-blue">
+                <a className="hover:underline" href="https://tritonai.ucsd.edu/developer-apis/index.html#model-catalog">Compare models ↗</a>
+                <a className="hover:underline" href="https://tritonai.ucsd.edu/developer-apis/start.html#other-clients">Direct API setup ↗</a>
+                <a className="hover:underline" href="https://tritonai.ucsd.edu/developer-apis/start.html#n8n">Request separate n8n access ↗</a>
+              </div>
+            </div>
+          </div>
+          <p className="max-w-4xl text-[15px] leading-6 text-body">
+            Your approval sets the models, limits and billing for your key. Standard access covers P1 through P3 in approved campus setups.
+            P4 requires specific approval for the workflow. <a className="font-semibold text-signal-blue underline-offset-4 hover:underline" href="https://tritonai.ucsd.edu/developer-apis/start.html">Check data and billing requirements ↗</a>
+          </p>
         </div>
       </section>
 
       {/* ---------------- Architecture ---------------- */}
       <section className="border-y border-line bg-paper-strong py-20">
         <div className="mx-auto max-w-7xl px-6">
-          <SectionIntro label="How it fits together" title="One governed core, four ways in.">
-            Every service draws on the same approved model access, campus data, and shared components.
+          <SectionIntro label="TritonAI Gateway" title="How campus tools reach a model">
+            A developer can change the model behind a tool without asking everyone to switch applications. We still have to check whether the new model does the job well. The workshop ratings are one example of a result we can test.
           </SectionIntro>
           <div className="grid gap-8 lg:grid-cols-[1.35fr_0.65fr] lg:items-center">
             <div className="border border-line bg-white/70 p-4 shadow-[8px_8px_0_rgba(31,90,138,0.08)]">
@@ -497,10 +498,10 @@ export default function TritonGPTContent() {
             </div>
             <ol className="grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
               {[
-                ['01', 'Access', 'TritonGPT and embedded assistants for questions and documents.', 'blue'],
-                ['02', 'Build', 'Developer APIs, the Harness, and reusable skills.', 'green'],
-                ['03', 'Connect', 'Approved sources and scoped connectors, limited to the task.', 'gold'],
-                ['04', 'Operate', 'Hosting, observability, review gates, and named owners.', 'coral'],
+                ['01', 'Desktop', 'Harness works in the project folder you choose.', 'blue'],
+                ['02', 'Applications', 'TritonGPT and custom applications call the Gateway.', 'green'],
+                ['03', 'Campus models', 'UC San Diego hosts open models at SDSC.', 'gold'],
+                ['04', 'Cloud models', 'Approved cloud access depends on the project and its budget.', 'coral'],
               ].map(([number, title, body, tone]) => (
                 <li key={title} className={`border-l-4 bg-paper px-5 py-4 ${TONES[tone as Tone].left}`}>
                   <p className={`font-mono text-xs ${TONES[tone as Tone].text}`}>{number}</p>
@@ -510,51 +511,6 @@ export default function TritonGPTContent() {
               ))}
             </ol>
           </div>
-        </div>
-      </section>
-
-      {/* ---------------- Offerings ---------------- */}
-      <section className="mx-auto max-w-7xl px-6 py-20">
-        <SectionIntro label="Program parts" title="What TritonAI includes">
-          Most teams start by chatting, then add AI to a system they already run, then automate the parts that repeat.
-        </SectionIntro>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {OFFERINGS.map((offering) => {
-            const tone = TONES[offering.tone];
-            return (
-              <a
-                key={offering.title}
-                href={offering.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="lift group flex flex-col border border-line bg-paper-strong p-6 transition-colors hover:bg-white"
-              >
-                <span className={`flex h-11 w-11 items-center justify-center ${tone.wash} ${tone.text}`}>
-                  <Icon name={offering.icon} className="h-6 w-6" />
-                </span>
-                <h3 className="mt-5 text-lg font-semibold text-ink">{offering.title}</h3>
-                <p className="mt-2 flex-1 text-sm leading-6 text-body">{offering.body}</p>
-                {offering.meta && (
-                  <p className={`mt-4 font-mono text-[0.66rem] uppercase leading-5 tracking-[0.1em] ${tone.text}`}>{offering.meta}</p>
-                )}
-                <span className={`mt-4 inline-flex items-center gap-1.5 text-sm font-semibold ${tone.text}`}>
-                  Learn more
-                  <span aria-hidden="true" className="transition-transform group-hover:translate-x-0.5">↗</span>
-                  <span className="sr-only"> (opens in a new tab)</span>
-                </span>
-              </a>
-            );
-          })}
-        </div>
-      </section>
-
-      {/* ---------------- Demos ---------------- */}
-      <section className="bg-ink py-20 text-white">
-        <div className="mx-auto max-w-7xl px-6">
-          <SectionIntro label="Recorded work" title="See it working" dark>
-            Short recordings from the TritonAI portfolio, built on TritonGPT and connected to everyday university work.
-          </SectionIntro>
-          <DemoPlayer demos={DEMOS} />
         </div>
       </section>
 
@@ -640,366 +596,384 @@ export default function TritonGPTContent() {
         </p>
       </section>
 
-      {/* ---------------- Portfolio ---------------- */}
-      <section className="border-y border-line bg-[#eef2ea] py-20">
-        <div className="mx-auto max-w-7xl px-6">
-          <SectionIntro label="Portfolio" title="Supervised workflows across campus">
-            Each service solves a different problem, but they share the same accountability points.
-          </SectionIntro>
+      <div className="mx-auto max-w-7xl px-6 pb-6">
+        <h2 className="text-3xl tracking-tight md:text-4xl">More about the campus program</h2>
+      </div>
+      <BackgroundSection title="Hosting, costs and support">
+        {/* ---------------- Build ---------------- */}
+        <section className="border-y border-line bg-paper-strong py-10">
+          <div className="mx-auto max-w-7xl px-6">
+            <SectionIntro label="Hosting and costs" title="When a project becomes a service">
+              A department that builds an application owns its support. The platform team runs the Gateway.
+              Passport Visitor Management and Class Planner are two applications running on campus hosting.
+            </SectionIntro>
 
-          <ol className="mb-12 grid gap-2 sm:grid-cols-5" aria-label="Anatomy of a supervised workflow">
-            {[
-              ['Campus need', 'A bounded problem with an owner'],
-              ['Approved inputs', 'Data cleared for the task'],
-              ['AI-supported work', 'Models, skills, automation'],
-              ['Human review', 'A person checks what matters'],
-              ['Evidence', 'Quality and exceptions'],
-            ].map(([title, body], index) => (
-              <li key={title} className="relative bg-paper-strong px-4 py-4">
-                <span className={`flex h-7 w-7 items-center justify-center rounded-full font-mono text-xs font-semibold text-white ${index === 3 ? 'bg-signal-gold' : 'bg-signal-blue'}`}>
-                  {index + 1}
-                </span>
-                <span className="mt-3 block text-sm font-semibold text-ink">{title}</span>
-                <span className="mt-0.5 block text-xs leading-5 text-body">{body}</span>
-                {index < 4 && (
-                  <span aria-hidden="true" className="absolute -right-2 top-1/2 z-10 hidden h-4 w-4 -translate-y-1/2 rotate-45 border-r-2 border-t-2 border-signal-blue/50 bg-[#eef2ea] sm:block" />
-                )}
-              </li>
-            ))}
-          </ol>
-
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {SHOWCASE.map((item) => {
-              const card = (
-                <>
-                  <div className="relative overflow-hidden border-b border-line bg-white">
-                    <Image
-                      src={item.image}
-                      alt={item.alt}
-                      width={item.width}
-                      height={item.height}
-                      sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw"
-                      className="aspect-[16/10] h-auto w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.02]"
-                    />
-                  </div>
-                  <div className="flex flex-1 flex-col p-5">
-                    <StatusPill status={item.status} className="self-start" />
-                    <h3 className="mt-3 text-lg font-semibold text-ink">{item.name}</h3>
-                    <p className="mt-1.5 flex-1 text-sm leading-6 text-body">{item.desc}</p>
-                    {item.href && (
-                      <span className="mt-3 text-sm font-semibold text-signal-blue">Read the case study →</span>
-                    )}
-                  </div>
-                </>
-              );
-              return item.href ? (
-                <Link key={item.name} href={item.href} className="lift group flex flex-col overflow-hidden border border-line bg-paper-strong">
-                  {card}
-                </Link>
-              ) : (
-                <div key={item.name} className="group flex flex-col overflow-hidden border border-line bg-paper-strong">
-                  {card}
-                </div>
-              );
-            })}
-          </div>
-
-          <div className="mt-10">
-            <h3 className="text-xl font-semibold text-ink">Also in the portfolio</h3>
-            <ul className="mt-4 grid gap-px border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
-              {MORE_WORKFLOWS.map((workflow) => (
-                <li key={workflow.name} className="bg-paper-strong p-5">
-                  <StatusPill status={workflow.status} />
-                  <p className="mt-3 font-semibold text-ink">{workflow.name}</p>
-                  <p className="mt-1 text-sm leading-6 text-body">{workflow.desc}</p>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      {/* ---------------- Assistants ---------------- */}
-      <section className="mx-auto max-w-7xl px-6 py-20">
-        <SectionIntro label="Assistant index" title={`${ASSISTANT_COUNT} TritonGPT assistants, by the work`}>
-          Each is built around a kind of campus work where grounded context matters. Opening one does not grant access to new
-          data, and the person responsible still reviews the result.
-        </SectionIntro>
-        <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-5">
-          {ASSISTANT_GROUPS.map((group) => {
-            const tone = TONES[group.tone];
-            return (
-              <div key={group.category} className={`border border-line border-t-4 bg-paper-strong p-5 ${tone.border}`}>
-                <div className="flex items-center gap-3">
-                  <span className={`flex h-9 w-9 items-center justify-center ${tone.wash} ${tone.text}`}>
-                    <Icon name={group.icon} />
-                  </span>
-                  <h3 className="text-base font-semibold leading-5 text-ink">{group.category}</h3>
-                </div>
-                <ul className="mt-4 space-y-3">
-                  {group.assistants.map(([name, desc]) => (
-                    <li key={name} className="text-sm leading-5">
-                      <span className="block font-semibold text-ink">{name}</span>
-                      <span className="block text-xs leading-5 text-body">{desc}</span>
+            {/* Hosting staircase */}
+            <div className="mb-14">
+              <h3 className="text-2xl font-semibold text-ink">Add hosting and support as more people rely on it</h3>
+              <p className="mt-2 max-w-3xl leading-7 text-body">
+                When a team starts relying on a tool, decide who will monitor it and who will respond when it fails.
+              </p>
+              <Reveal>
+                <ol className="mt-8 grid gap-4 md:grid-cols-4 md:items-end">
+                  {[
+                    { name: 'Prototype', hosting: 'Your own workspace', body: 'Testing an idea alone with data you are approved to use.', height: 'md:h-4', tone: 'bg-signal-blue/40' },
+                    { name: 'Team workflow', hosting: 'Department app or n8n', body: 'A recurring job for a known group with a business owner.', height: 'md:h-8', tone: 'bg-signal-blue/60' },
+                    { name: 'Campus service', hosting: 'TritonAI or ITS-managed', body: 'Other units depend on it; a named team monitors it.', height: 'md:h-12', tone: 'bg-signal-blue/80' },
+                    { name: 'Enterprise service', hosting: 'Enterprise platform', body: 'Campus-wide, with formal ownership and continuity.', height: 'md:h-16', tone: 'bg-signal-blue' },
+                  ].map((rung, index) => (
+                    <li key={rung.name} className="flex flex-col">
+                      <div className="border border-line bg-paper p-5">
+                        <p className="font-mono text-xs text-signal-blue">Rung {index + 1}</p>
+                        <p className="mt-1 font-semibold text-ink">{rung.name}</p>
+                        <p className="mt-1 font-mono text-[0.66rem] uppercase tracking-[0.1em] text-signal-gold-ink">{rung.hosting}</p>
+                        <p className="mt-2 text-sm leading-6 text-body">{rung.body}</p>
+                      </div>
+                      <div aria-hidden="true" className={`h-2 w-full ${rung.tone} ${rung.height}`} />
                     </li>
                   ))}
-                </ul>
-              </div>
-            );
-          })}
-        </div>
-      </section>
+                </ol>
+              </Reveal>
+            </div>
 
-      {/* ---------------- Build ---------------- */}
-      <section className="border-y border-line bg-paper-strong py-20">
-        <div className="mx-auto max-w-7xl px-6">
-          <SectionIntro label="Developer API program" title="From a personal experiment to a campus service.">
-            The TritonAI LLM Gateway gives every campus builder one key to approved cloud and UC-hosted models, under UC
-            enterprise agreements and approved for data up to P3.
-          </SectionIntro>
-
-          {/* Governed route */}
-          <figure className="mb-14 border border-line bg-paper p-5 md:p-7" aria-describedby="governed-route-caption">
-            <div className="grid items-stretch gap-4 md:grid-cols-[1fr_auto_1fr_auto_1.15fr] md:gap-0">
-              <div className="flex items-center justify-center border border-line bg-wash-blue p-5 text-center">
-                <div>
-                  <p className="text-sm font-semibold text-ink">Campus need</p>
-                  <p className="mt-1 text-xs leading-5 text-body">A question, a workflow, a document task</p>
-                </div>
-              </div>
-              <span aria-hidden="true" className="self-center justify-self-center rotate-90 font-mono text-sm text-muted md:rotate-0 md:px-2">&rarr;</span>
-              <div className="flex items-center justify-center border border-signal-blue/50 border-l-[5px] border-l-signal-blue bg-wash-blue p-5 text-center">
-                <div>
-                  <p className="font-serif text-xl font-medium text-signal-blue">TritonAI Gateway</p>
-                  <p className="mt-1 font-mono text-[0.68rem] uppercase tracking-[0.12em] text-body">identity · routing · policy</p>
-                </div>
-              </div>
-              <span aria-hidden="true" className="self-center justify-self-center rotate-90 font-mono text-sm text-muted md:rotate-0 md:px-2">&rarr;</span>
-              <div className="flex flex-col justify-center gap-2.5">
+            {/* Cost model */}
+            <div>
+              <h3 className="text-2xl font-semibold text-ink">How model usage is billed</h3>
+              <p className="mt-2 max-w-3xl leading-7 text-body">
+                The approval for each key sets its routes, limits, and billing, so cost and usage show up in one place.
+              </p>
+              <div className="mt-6 grid border-y border-line sm:grid-cols-2 lg:grid-cols-4">
                 {[
-                  { title: 'Approved models', note: 'UC-hosted or approved cloud, chosen for the task', tone: 'border-l-signal-blue bg-wash-blue' },
-                  { title: 'Approved knowledge', note: 'Grounded at request time, not trained into weights', tone: 'border-l-signal-gold bg-wash-gold' },
-                  { title: 'Approved tools', note: 'Bounded capabilities a person can check', tone: 'border-l-signal-green bg-wash-green' },
-                ].map((stage) => (
-                  <div key={stage.title} className={`border-l-4 px-4 py-3 ${stage.tone}`}>
-                    <p className="text-sm font-semibold text-ink">{stage.title}</p>
-                    <p className="mt-0.5 text-xs leading-5 text-body">{stage.note}</p>
+                  { title: 'Campus work', body: 'UC-hosted models carry no recharge for campus administrative work. Monthly caps apply.' },
+                  { title: 'Cloud models', body: 'Billed to a departmental chartstring from the first token, with a named budget owner and spend limit.' },
+                  { title: 'Grant research', body: 'UC-hosted and cloud use are charged to the grant or approved project chartstring.' },
+                  { title: 'Other campuses', body: 'Other UC campuses connect through an intercampus recharge agreement.' },
+                ].map((item, index) => (
+                  <div key={item.title} className="border-b border-line p-6 sm:[&:nth-child(odd)]:border-r sm:[&:nth-child(n+3)]:border-b-0 lg:border-b-0 lg:border-r lg:last:border-r-0">
+                    <p className="font-mono text-xs text-signal-gold-ink">0{index + 1}</p>
+                    <p className="mt-3 font-semibold text-ink">{item.title}</p>
+                    <p className="mt-2 text-sm leading-6 text-body">{item.body}</p>
                   </div>
                 ))}
               </div>
+              <a
+                href="https://tritonai.ucsd.edu/developer-apis/index.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-8 inline-flex items-center gap-2 font-semibold text-signal-blue transition-colors hover:text-ink"
+              >
+                See campus hosting options and costs
+                <span aria-hidden="true">↗</span>
+                <span className="sr-only"> (opens in a new tab)</span>
+              </a>
             </div>
-            <figcaption id="governed-route-caption" className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-line pt-4">
-              <span className="font-mono text-[0.62rem] uppercase tracking-[0.14em] text-body">Human review · ownership · evidence</span>
-              <span className="inline-flex flex-wrap items-center gap-1.5">
-                {[
-                  { label: 'Evaluation', dot: 'bg-signal-coral' },
-                  { label: 'Accessibility', dot: 'bg-signal-green' },
-                  { label: 'Monitoring', dot: 'bg-signal-blue' },
-                ].map((pill) => (
-                  <span key={pill.label} className="inline-flex items-center gap-1.5 border border-line bg-white px-2.5 py-1 text-xs font-semibold text-ink">
-                    <span aria-hidden="true" className={`inline-block h-1.5 w-1.5 rounded-full ${pill.dot}`} />
-                    {pill.label}
-                  </span>
-                ))}
-              </span>
-              <span className="font-mono text-[0.62rem] uppercase tracking-[0.14em] text-body md:ml-auto">Controls surround the full service</span>
-            </figcaption>
-          </figure>
-
-          {/* Build paths */}
-          <div className="mb-14">
-            <h3 className="text-2xl font-semibold text-ink">Three ways to build, one key</h3>
-            <p className="mt-2 max-w-3xl leading-7 text-body">
-              Every path reaches approved models on AWS, Microsoft Azure, and Google Cloud Vertex AI, plus open models hosted at
-              the San Diego Supercomputer Center.
-            </p>
-            <div className="mt-6 grid gap-4 md:grid-cols-3">
-              {[
-                { name: 'Work with an agent', who: 'Staff, analysts, developers', icon: 'bolt' as const, tone: 'gold' as Tone, body: 'The TritonAI Harness works with local files, spreadsheets, code, and Microsoft 365. Supervised mode pauses changes for approval while people learn.' },
-                { name: 'Automate a process', who: 'Teams with a known process', icon: 'flow' as const, tone: 'green' as Tone, body: 'Campus-hosted n8n runs defined steps from a schedule, webhook, email, or file, and pauses for a person before anything consequential.' },
-                { name: 'Build an app or pipeline', who: 'Developers and research labs', icon: 'code' as const, tone: 'blue' as Tone, body: 'Use the client libraries you already know, start from the Skills Library, and ship on a supported campus hosting path.' },
-              ].map((path) => (
-                <div key={path.name} className="border border-line bg-paper p-6">
-                  <span className={`flex h-10 w-10 items-center justify-center ${TONES[path.tone].wash} ${TONES[path.tone].text}`}>
-                    <Icon name={path.icon} />
-                  </span>
-                  <p className="mt-4 font-mono text-xs text-signal-gold-ink">{path.who}</p>
-                  <h4 className="mt-1 text-lg font-semibold text-ink">{path.name}</h4>
-                  <p className="mt-2 text-sm leading-6 text-body">{path.body}</p>
-                </div>
-              ))}
-            </div>
-            <p className="mt-5 max-w-4xl text-sm leading-6 text-body">
-              <span className="font-semibold text-ink">Clients:</span> the TritonAI Harness is the primary supported client;
-              Claude Code and Codex are supported alternatives; Hermes, OpenCode, and other compatible clients can connect with
-              the same endpoint and key.
-            </p>
           </div>
+        </section>
+      </BackgroundSection>
+      <BackgroundSection title="TritonGPT and partner campuses">
+        {/* ---------------- Reach ---------------- */}
+        <section className="mx-auto max-w-7xl px-6 py-10">
+          <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
+            <div>
+              <p className="rule-label mb-4">One platform, five institutions</p>
+              <h2 className="text-3xl font-medium leading-tight text-ink md:text-5xl">Built for UC San Diego, now shared.</h2>
+              <p className="mt-5 text-lg leading-8 text-body">
+                TritonGPT is our campus chat application. It uses the Gateway too. People sign in with their campus account,
+                choose a model and work with documents or campus assistants. Four partner institutions offer their own
+                versions on the shared platform.
+              </p>
+              <ul className="mt-6 flex flex-wrap gap-2" aria-label="TritonGPT features">
+                {['Voice Mode', 'In-chat coding sandbox', 'Adjustable reasoning effort'].map((feature) => (
+                  <li key={feature} className="inline-flex items-center gap-2 bg-wash-blue px-3 py-1.5 text-sm text-ink">
+                    <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-signal-blue" />
+                    {feature}
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-5 text-sm leading-6 text-muted">
+                TritonGPT supports information up to Protection Level 3 in approved services. Do not enter P4 data in TritonGPT.
+              </p>
+            </div>
 
-          {/* Hosting staircase */}
-          <div className="mb-14">
-            <h3 className="text-2xl font-semibold text-ink">Add hosting and support as more people rely on it</h3>
-            <p className="mt-2 max-w-3xl leading-7 text-body">
-              Something useful is not yet a service. A project climbs a rung when its audience grows, it touches more data, or
-              failure starts to cost something. The department owns the application; the platform team runs the Gateway.
-            </p>
             <Reveal>
-              <ol className="mt-8 grid gap-4 md:grid-cols-4 md:items-end">
-                {[
-                  { name: 'Prototype', hosting: 'Your own workspace', body: 'Testing an idea alone with data you are approved to use.', height: 'md:h-4', tone: 'bg-signal-blue/40' },
-                  { name: 'Team workflow', hosting: 'Department app or n8n', body: 'A recurring job for a known group with a business owner.', height: 'md:h-8', tone: 'bg-signal-blue/60' },
-                  { name: 'Campus service', hosting: 'TritonAI or ITS-managed', body: 'Other units depend on it; a named team monitors it.', height: 'md:h-12', tone: 'bg-signal-blue/80' },
-                  { name: 'Enterprise service', hosting: 'Enterprise platform', body: 'Campus-wide, with formal ownership and continuity.', height: 'md:h-16', tone: 'bg-signal-blue' },
-                ].map((rung, index) => (
-                  <li key={rung.name} className="flex flex-col">
-                    <div className="border border-line bg-paper p-5">
-                      <p className="font-mono text-xs text-signal-blue">Rung {index + 1}</p>
-                      <p className="mt-1 font-semibold text-ink">{rung.name}</p>
-                      <p className="mt-1 font-mono text-[0.66rem] uppercase tracking-[0.1em] text-signal-gold-ink">{rung.hosting}</p>
-                      <p className="mt-2 text-sm leading-6 text-body">{rung.body}</p>
-                    </div>
-                    <div aria-hidden="true" className={`h-2 w-full ${rung.tone} ${rung.height}`} />
+              <ol className="grid gap-3 sm:grid-cols-2" aria-label="Institutions running the platform">
+                {INSTANCES.map((instance) => (
+                  <li
+                    key={instance.name}
+                    className={`lift border border-line border-t-4 bg-paper-strong p-5 ${TONES[instance.tone].border} ${instance.home ? 'sm:col-span-2 sm:flex sm:items-center sm:gap-5' : ''}`}
+                  >
+                    <span
+                      aria-hidden="true"
+                      className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-full font-serif text-2xl font-medium ${TONES[instance.tone].wash} ${TONES[instance.tone].text}`}
+                    >
+                      {instance.name.charAt(0)}
+                    </span>
+                    <span className="mt-3 block sm:mt-0">
+                      <span className="block text-lg font-semibold text-ink">{instance.name}</span>
+                      <span className="block text-sm text-body">{instance.place}</span>
+                      <span className={`mt-1 block font-mono text-[0.66rem] uppercase tracking-[0.12em] ${TONES[instance.tone].text}`}>{instance.note}</span>
+                    </span>
                   </li>
                 ))}
               </ol>
             </Reveal>
           </div>
+        </section>
+        {/* ---------------- Offerings ---------------- */}
+        <section className="mx-auto max-w-7xl px-6 py-10">
+          <SectionIntro label="Campus resources" title="Other ways to use TritonAI">
+            Start a conversation in TritonGPT, add an assistant to a course or find a skill to reuse in the Harness.
+          </SectionIntro>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {OFFERINGS.map((offering) => {
+              const tone = TONES[offering.tone];
+              return (
+                <a
+                  key={offering.title}
+                  href={offering.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="lift group flex flex-col border border-line bg-paper-strong p-6 transition-colors hover:bg-white"
+                >
+                  <span className={`flex h-11 w-11 items-center justify-center ${tone.wash} ${tone.text}`}>
+                    <Icon name={offering.icon} className="h-6 w-6" />
+                  </span>
+                  <h3 className="mt-5 text-lg font-semibold text-ink">{offering.title}</h3>
+                  <p className="mt-2 flex-1 text-sm leading-6 text-body">{offering.body}</p>
+                  <span className={`mt-4 inline-flex items-center gap-1.5 text-sm font-semibold ${tone.text}`}>
+                    Learn more
+                    <span aria-hidden="true" className="transition-transform group-hover:translate-x-0.5">↗</span>
+                    <span className="sr-only"> (opens in a new tab)</span>
+                  </span>
+                </a>
+              );
+            })}
+          </div>
+        </section>
+      </BackgroundSection>
+      <BackgroundSection title="Campus assistants and recorded demos">
+        {/* ---------------- Assistants ---------------- */}
+        <section className="mx-auto max-w-7xl px-6 py-10">
+          <SectionIntro label="Assistant index" title={`${ASSISTANT_COUNT} TritonGPT assistants, by the work`}>
+            Each is built around a kind of campus work where grounded context matters. Opening one does not grant access to new
+            data, and the person responsible still reviews the result.
+          </SectionIntro>
+          <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-5">
+            {ASSISTANT_GROUPS.map((group) => {
+              const tone = TONES[group.tone];
+              return (
+                <div key={group.category} className={`border border-line border-t-4 bg-paper-strong p-5 ${tone.border}`}>
+                  <div className="flex items-center gap-3">
+                    <span className={`flex h-9 w-9 items-center justify-center ${tone.wash} ${tone.text}`}>
+                      <Icon name={group.icon} />
+                    </span>
+                    <h3 className="text-base font-semibold leading-5 text-ink">{group.category}</h3>
+                  </div>
+                  <ul className="mt-4 space-y-3">
+                    {group.assistants.map(([name, desc]) => (
+                      <li key={name} className="text-sm leading-5">
+                        <span className="block font-semibold text-ink">{name}</span>
+                        <span className="block text-xs leading-5 text-body">{desc}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+        {/* ---------------- Demos ---------------- */}
+        <section className="bg-ink py-10 text-white">
+          <div className="mx-auto max-w-7xl px-6">
+            <SectionIntro label="Recorded work" title="TritonGPT demos" dark>
+              Short recordings from the TritonAI portfolio, built on TritonGPT and connected to everyday university work.
+            </SectionIntro>
+            <DemoPlayer demos={DEMOS} />
+          </div>
+        </section>
+      </BackgroundSection>
+      <BackgroundSection title="Examples of supervised workflows">
+        {/* ---------------- Portfolio ---------------- */}
+        <section className="border-y border-line bg-[#eef2ea] py-10">
+          <div className="mx-auto max-w-7xl px-6">
+            <SectionIntro label="Portfolio" title="Supervised workflows across campus">
+              Each service solves a different problem, but they share the same accountability points.
+            </SectionIntro>
 
-          {/* Cost model */}
-          <div>
-            <h3 className="text-2xl font-semibold text-ink">What a key costs</h3>
-            <p className="mt-2 max-w-3xl leading-7 text-body">
-              The approval for each key sets its routes, limits, and billing, so cost and usage show up in one place.
-            </p>
-            <div className="mt-6 grid border-y border-line sm:grid-cols-2 lg:grid-cols-4">
+            <ol className="mb-12 grid gap-2 sm:grid-cols-5" aria-label="Anatomy of a supervised workflow">
               {[
-                { title: 'Campus work', body: 'UC-hosted models carry no recharge for campus administrative work. Monthly caps apply.' },
-                { title: 'Cloud models', body: 'Billed to a departmental chartstring from the first token, with a named budget owner and spend limit.' },
-                { title: 'Grant research', body: 'UC-hosted and cloud use are charged to the grant or approved project chartstring.' },
-                { title: 'Other campuses', body: 'Other UC campuses connect through an intercampus recharge agreement.' },
-              ].map((item, index) => (
-                <div key={item.title} className="border-b border-line p-6 sm:[&:nth-child(odd)]:border-r sm:[&:nth-child(n+3)]:border-b-0 lg:border-b-0 lg:border-r lg:last:border-r-0">
-                  <p className="font-mono text-xs text-signal-gold-ink">0{index + 1}</p>
-                  <p className="mt-3 font-semibold text-ink">{item.title}</p>
-                  <p className="mt-2 text-sm leading-6 text-body">{item.body}</p>
+                ['Campus need', 'A bounded problem with an owner'],
+                ['Approved inputs', 'Data cleared for the task'],
+                ['AI-supported work', 'Models, skills, automation'],
+                ['Human review', 'A person checks what matters'],
+                ['Evidence', 'Quality and exceptions'],
+              ].map(([title, body], index) => (
+                <li key={title} className="relative bg-paper-strong px-4 py-4">
+                  <span className={`flex h-7 w-7 items-center justify-center rounded-full font-mono text-xs font-semibold text-white ${index === 3 ? 'bg-signal-gold' : 'bg-signal-blue'}`}>
+                    {index + 1}
+                  </span>
+                  <span className="mt-3 block text-sm font-semibold text-ink">{title}</span>
+                  <span className="mt-0.5 block text-xs leading-5 text-body">{body}</span>
+                  {index < 4 && (
+                    <span aria-hidden="true" className="absolute -right-2 top-1/2 z-10 hidden h-4 w-4 -translate-y-1/2 rotate-45 border-r-2 border-t-2 border-signal-blue/50 bg-[#eef2ea] sm:block" />
+                  )}
+                </li>
+              ))}
+            </ol>
+
+            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {SHOWCASE.map((item) => {
+                const card = (
+                  <>
+                    <div className="relative overflow-hidden border-b border-line bg-white">
+                      <Image
+                        src={item.image}
+                        alt={item.alt}
+                        width={item.width}
+                        height={item.height}
+                        sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw"
+                        className="aspect-[16/10] h-auto w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.02]"
+                      />
+                    </div>
+                    <div className="flex flex-1 flex-col p-5">
+                      <StatusPill status={item.status} className="self-start" />
+                      <h3 className="mt-3 text-lg font-semibold text-ink">{item.name}</h3>
+                      <p className="mt-1.5 flex-1 text-sm leading-6 text-body">{item.desc}</p>
+                      {item.href && (
+                        <span className="mt-3 text-sm font-semibold text-signal-blue">Read the case study →</span>
+                      )}
+                    </div>
+                  </>
+                );
+                return item.href ? (
+                  <Link key={item.name} href={item.href} className="lift group flex flex-col overflow-hidden border border-line bg-paper-strong">
+                    {card}
+                  </Link>
+                ) : (
+                  <div key={item.name} className="group flex flex-col overflow-hidden border border-line bg-paper-strong">
+                    {card}
+                  </div>
+                );
+              })}
+            </div>
+
+            <div className="mt-10">
+              <h3 className="text-xl font-semibold text-ink">Also in the portfolio</h3>
+              <ul className="mt-4 grid gap-px border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
+                {MORE_WORKFLOWS.map((workflow) => (
+                  <li key={workflow.name} className="bg-paper-strong p-5">
+                    <StatusPill status={workflow.status} />
+                    <p className="mt-3 font-semibold text-ink">{workflow.name}</p>
+                    <p className="mt-1 text-sm leading-6 text-body">{workflow.desc}</p>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </section>
+      </BackgroundSection>
+      <BackgroundSection title="Operating principles and roadmap">
+        {/* ---------------- Principles ---------------- */}
+        <section className="mx-auto max-w-7xl px-6 py-10">
+          <SectionIntro label="Operating principles" title="How TritonAI is taking shape" />
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {PRINCIPLES.map((principle) => {
+              const tone = TONES[principle.tone];
+              return (
+                <div key={principle.title} className="border border-line bg-paper-strong p-6">
+                  <span className={`flex h-10 w-10 items-center justify-center rounded-full ${tone.wash} ${tone.text}`}>
+                    <Icon name={principle.icon} />
+                  </span>
+                  <h3 className="mt-4 text-lg font-semibold text-ink">{principle.title}</h3>
+                  <p className="mt-2 text-sm leading-6 text-body">{principle.body}</p>
+                </div>
+              );
+            })}
+          </div>
+
+          <div className="mt-16">
+            <h3 className="text-2xl font-semibold text-ink">How an idea becomes a service</h3>
+            <ol className="mt-6 grid gap-3 md:grid-cols-4">
+              {[
+                ['Discover', 'Name the people, workflow, approved data, owner, and the result that should improve.'],
+                ['Pilot', 'Test in a bounded environment with realistic examples and close human review.'],
+                ['Prove', 'Measure reach, efficiency, quality, and trust until the evidence supports wider use.'],
+                ['Operate', 'Approved hosting, accessibility, monitoring, support, and an escalation path.'],
+              ].map(([title, body], index) => (
+                <li key={title} className="relative border border-line bg-paper-strong p-5">
+                  <span className="font-mono text-3xl font-semibold text-signal-blue/30">0{index + 1}</span>
+                  <p className="mt-1 text-lg font-semibold text-ink">{title}</p>
+                  <p className="mt-2 text-sm leading-6 text-body">{body}</p>
+                  {index < 3 && (
+                    <span aria-hidden="true" className="absolute -right-3 top-8 z-10 hidden font-mono text-lg text-signal-blue md:block">→</span>
+                  )}
+                </li>
+              ))}
+            </ol>
+            <div aria-hidden="true" className="mx-[12%] hidden h-7 rounded-b-2xl border-2 border-t-0 border-dashed border-signal-gold/70 md:block" />
+            <p className="mt-3 text-center font-mono text-xs uppercase tracking-[0.12em] text-signal-gold-ink">
+              ↺ Operating evidence feeds back into discovery, so an owner can improve, narrow, or retire a service
+            </p>
+          </div>
+        </section>
+        {/* ---------------- Roadmap ---------------- */}
+        <section className="border-y border-line bg-paper-strong py-10">
+          <div className="mx-auto max-w-7xl px-6">
+            <SectionIntro label="Roadmap" title="From a 2023 beta to supervised agents">
+              TritonGPT started with a staff beta. Teams can now use campus models in the Harness or connect their own applications through the Gateway.
+            </SectionIntro>
+
+            <Reveal>
+              <ol className="grid md:grid-cols-7" aria-label="Shipped milestones">
+                {MILESTONES.map((milestone, index) => {
+                  const last = index === MILESTONES.length - 1;
+                  return (
+                    <li key={milestone.when} className="relative border-l-2 border-signal-blue/40 pb-7 pl-6 md:border-l-0 md:border-t-2 md:pb-0 md:pl-0 md:pr-4 md:pt-6">
+                      <span
+                        aria-hidden="true"
+                        className={`absolute -left-[7px] top-1 h-3 w-3 rounded-full md:-top-[7px] md:left-0 ${last ? 'bg-signal-gold ring-4 ring-wash-gold' : 'bg-signal-blue'}`}
+                      />
+                      <p className={`font-mono text-xs ${last ? 'text-signal-gold-ink' : 'text-signal-blue'}`}>{milestone.when}</p>
+                      <p className="mt-1 font-semibold text-ink">{milestone.title}</p>
+                      <p className="mt-1 text-sm leading-6 text-body">{milestone.body}</p>
+                    </li>
+                  );
+                })}
+              </ol>
+            </Reveal>
+
+            <h3 className="mt-16 text-2xl font-semibold text-ink">Now and next</h3>
+            <div className="mt-6 grid gap-6 lg:grid-cols-3">
+              {(['Pilot', 'In development', 'Exploring'] as const).map((status) => (
+                <div key={status} className="border border-line bg-paper p-5">
+                  <StatusPill status={status} />
+                  <ul className="mt-4 space-y-4">
+                    {ROADMAP.filter((item) => item.status === status).map((item) => (
+                      <li key={item.title} className="border-t border-line pt-4">
+                        <p className="font-semibold text-ink">{item.title}</p>
+                        <p className="mt-1 text-sm leading-6 text-body">{item.body}</p>
+                      </li>
+                    ))}
+                  </ul>
                 </div>
               ))}
             </div>
             <a
-              href="https://tritonai.ucsd.edu/developer-apis/index.html"
+              href="https://tritonai.ucsd.edu/about/roadmap.html"
               target="_blank"
               rel="noopener noreferrer"
               className="mt-8 inline-flex items-center gap-2 font-semibold text-signal-blue transition-colors hover:text-ink"
             >
-              Build with TritonAI: access, hosting, and ownership
+              See the full public roadmap
               <span aria-hidden="true">↗</span>
               <span className="sr-only"> (opens in a new tab)</span>
             </a>
           </div>
-        </div>
-      </section>
-
-      {/* ---------------- Principles ---------------- */}
-      <section className="mx-auto max-w-7xl px-6 py-20">
-        <SectionIntro label="Operating principles" title="How TritonAI is taking shape" />
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {PRINCIPLES.map((principle) => {
-            const tone = TONES[principle.tone];
-            return (
-              <div key={principle.title} className="border border-line bg-paper-strong p-6">
-                <span className={`flex h-10 w-10 items-center justify-center rounded-full ${tone.wash} ${tone.text}`}>
-                  <Icon name={principle.icon} />
-                </span>
-                <h3 className="mt-4 text-lg font-semibold text-ink">{principle.title}</h3>
-                <p className="mt-2 text-sm leading-6 text-body">{principle.body}</p>
-              </div>
-            );
-          })}
-        </div>
-
-        <div className="mt-16">
-          <h3 className="text-2xl font-semibold text-ink">How an idea becomes a service</h3>
-          <ol className="mt-6 grid gap-3 md:grid-cols-4">
-            {[
-              ['Discover', 'Name the people, workflow, approved data, owner, and the result that should improve.'],
-              ['Pilot', 'Test in a bounded environment with realistic examples and close human review.'],
-              ['Prove', 'Measure reach, efficiency, quality, and trust until the evidence supports wider use.'],
-              ['Operate', 'Approved hosting, accessibility, monitoring, support, and an escalation path.'],
-            ].map(([title, body], index) => (
-              <li key={title} className="relative border border-line bg-paper-strong p-5">
-                <span className="font-mono text-3xl font-semibold text-signal-blue/30">0{index + 1}</span>
-                <p className="mt-1 text-lg font-semibold text-ink">{title}</p>
-                <p className="mt-2 text-sm leading-6 text-body">{body}</p>
-                {index < 3 && (
-                  <span aria-hidden="true" className="absolute -right-3 top-8 z-10 hidden font-mono text-lg text-signal-blue md:block">→</span>
-                )}
-              </li>
-            ))}
-          </ol>
-          <div aria-hidden="true" className="mx-[12%] hidden h-7 rounded-b-2xl border-2 border-t-0 border-dashed border-signal-gold/70 md:block" />
-          <p className="mt-3 text-center font-mono text-xs uppercase tracking-[0.12em] text-signal-gold-ink">
-            ↺ Operating evidence feeds back into discovery, so an owner can improve, narrow, or retire a service
-          </p>
-        </div>
-      </section>
-
-      {/* ---------------- Roadmap ---------------- */}
-      <section className="border-y border-line bg-paper-strong py-20">
-        <div className="mx-auto max-w-7xl px-6">
-          <SectionIntro label="Roadmap" title="From a 2023 beta to supervised agents">
-            The public roadmap runs from the first chatbot beta to the 2026 governed builder path.
-          </SectionIntro>
-
-          <Reveal>
-            <ol className="grid md:grid-cols-7" aria-label="Shipped milestones">
-              {MILESTONES.map((milestone, index) => {
-                const last = index === MILESTONES.length - 1;
-                return (
-                  <li key={milestone.when} className="relative border-l-2 border-signal-blue/40 pb-7 pl-6 md:border-l-0 md:border-t-2 md:pb-0 md:pl-0 md:pr-4 md:pt-6">
-                    <span
-                      aria-hidden="true"
-                      className={`absolute -left-[7px] top-1 h-3 w-3 rounded-full md:-top-[7px] md:left-0 ${last ? 'bg-signal-gold ring-4 ring-wash-gold' : 'bg-signal-blue'}`}
-                    />
-                    <p className={`font-mono text-xs ${last ? 'text-signal-gold-ink' : 'text-signal-blue'}`}>{milestone.when}</p>
-                    <p className="mt-1 font-semibold text-ink">{milestone.title}</p>
-                    <p className="mt-1 text-sm leading-6 text-body">{milestone.body}</p>
-                  </li>
-                );
-              })}
-            </ol>
-          </Reveal>
-
-          <h3 className="mt-16 text-2xl font-semibold text-ink">Now and next</h3>
-          <div className="mt-6 grid gap-6 lg:grid-cols-3">
-            {(['Pilot', 'In development', 'Exploring'] as const).map((status) => (
-              <div key={status} className="border border-line bg-paper p-5">
-                <StatusPill status={status} />
-                <ul className="mt-4 space-y-4">
-                  {ROADMAP.filter((item) => item.status === status).map((item) => (
-                    <li key={item.title} className="border-t border-line pt-4">
-                      <p className="font-semibold text-ink">{item.title}</p>
-                      <p className="mt-1 text-sm leading-6 text-body">{item.body}</p>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-          <a
-            href="https://tritonai.ucsd.edu/about/roadmap.html"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-8 inline-flex items-center gap-2 font-semibold text-signal-blue transition-colors hover:text-ink"
-          >
-            See the full public roadmap
-            <span aria-hidden="true">↗</span>
-            <span className="sr-only"> (opens in a new tab)</span>
-          </a>
-        </div>
-      </section>
+        </section>
+      </BackgroundSection>
 
       {/* ---------------- Recognition ---------------- */}
-      <section className="mx-auto max-w-7xl px-6 py-16">
+      <section className="mx-auto max-w-7xl px-6 py-12">
         <p className="rule-label mb-6">External recognition</p>
         <div className="grid gap-4 md:grid-cols-3">
           {[
@@ -1036,9 +1010,9 @@ export default function TritonGPTContent() {
             <p className="rule-label mb-4 text-on-dark">Program lesson</p>
             <h2 className="text-3xl font-medium leading-tight md:text-5xl">What we&apos;re learning through TritonAI</h2>
             <p className="mt-6 text-xl leading-9 text-on-dark">
-              Shared infrastructure makes institutional AI easier to support. Models will keep changing. What keeps a service
-              running is approved integrations, clean sources, reusable skills, honest evaluation, and a named owner, plus
-              partnership with the people doing the work.
+              The four blank ratings in the workshop example are a small version of a question I care about. Can the person
+              doing the work check the answer? The Gateway gives us a common way to reach the models. The Harness
+              puts the draft next to the files someone needs to check it.
             </p>
           </div>
           <div className="border-l-4 border-signal-gold bg-white/5 p-6">

@@ -28,9 +28,9 @@ export const SITE_URL = "https://brettcpollak.com";
 export const staticPageDates: Record<string, string> = {
   ...Object.fromEntries(projectWalkthroughs.map(project => [`/products/${project.slug}`, "2026-09-07"])),
   "/": "2026-12-17",  // Project link and Steel City Public Crew
-  "/work": "2026-11-20",  // TritonAI case study updated through 2026
+  "/work": "2026-12-17",  // November Gateway usage report
   "/about": "2026-12-13",  // Peer platform list now names UC ANR alongside BearGPT, SCOUT, FredGPT
-  "/tritongpt": "2026-11-26",  // Visual redesign: screenshots, demo player, results charts, roadmap timeline
+  "/tritongpt": "2026-12-17",  // Harness and Gateway, workshop exercise and usage figures
   "/speaking": "2026-11-20",  // refreshed bio, 2026 topics, May 2026 UC AI Council featured session
   "/products": "2026-12-17",  // Steel City Gameday public and private chat
   "/products/resolution-companion": "2026-11-29",  // version 1.7.0 live on the App Store

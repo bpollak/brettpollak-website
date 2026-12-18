@@ -20,7 +20,7 @@ export default function DemoPlayer({ demos }: { demos: Demo[] }) {
   const demo = demos[active];
 
   return (
-    <div className="grid gap-6 lg:grid-cols-[0.8fr_1.6fr] lg:gap-10">
+    <div className="grid grid-cols-1 gap-6 lg:grid-cols-[0.8fr_1.6fr] lg:gap-10">
       <div
         role="group"
         aria-label="Choose a demo"
@@ -52,7 +52,7 @@ export default function DemoPlayer({ demos }: { demos: Demo[] }) {
         })}
       </div>
 
-      <div>
+      <div className="min-w-0">
         <div className="overflow-hidden rounded-md border border-white/15 bg-black shadow-2xl shadow-black/40">
           <div className="flex items-center gap-1.5 border-b border-white/10 bg-white/5 px-4 py-2.5" aria-hidden="true">
             <span className="h-2.5 w-2.5 rounded-full bg-white/25" />
@@ -66,7 +66,7 @@ export default function DemoPlayer({ demos }: { demos: Demo[] }) {
             muted
             playsInline
             controls
-            preload="metadata"
+            preload="none"
             poster={demo.poster}
             aria-label={`${demo.title} demo video`}
           >

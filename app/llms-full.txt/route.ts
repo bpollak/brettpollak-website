@@ -101,7 +101,7 @@ Best for professional background, career history, current UC San Diego role, are
 
 URL: ${SITE_URL}/tritongpt
 
-Best for TritonAI, TritonGPT, shared campus AI infrastructure, model access, developer APIs, embedded assistants, governance, training, adoption, and agent-ready workflows.
+UC San Diego’s TritonAI program includes the Harness desktop pilot, the Gateway for approved model access, TritonGPT, embedded assistants and campus training.
 
 ### AI Agent Architecture
 

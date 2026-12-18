@@ -28,7 +28,7 @@ For a longer machine-readable briefing, use:
   - Source-backed examples of campus web services, student analytics, and institutional AI.
 
 - TritonAI: https://brettcpollak.com/tritongpt
-  - Overview of UC San Diego's shared AI infrastructure and practice ecosystem, including TritonGPT, developer APIs, embedded assistants, governance, and agent-ready workflows.
+  - UC San Diego’s TritonAI program includes the Harness desktop pilot, the Gateway for approved model access, TritonGPT, embedded assistants and campus training.
 - AI Agent Architecture: https://brettcpollak.com/ai-agent-architecture
   - Notes on personal AI architecture, memory systems, workflow automation, and the role of institutional context in agentic systems.
 - Speaking: https://brettcpollak.com/speaking

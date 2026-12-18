@@ -1,3 +1,5 @@
+import { tritonAiMetrics } from './tritonAiMetrics';
+
 /**
  * Homepage "Working on now" — three horizontal modules: UC San Diego work,
  * personal builds, and media & speaking. Rows use the site's index-row
@@ -33,11 +35,11 @@ export type HomeUpdatesData = {
 };
 
 export const homeUpdates: HomeUpdatesData = {
-  lastUpdated: '2026-12-16',
+  lastUpdated: '2026-12-17',
   updates: [
     // ── UC San Diego work ─────────────────────────────────────────────
     {
-      date: '2026-12-16',
+      date: '2026-12-12',
       area: 'work',
       text: 'TritonAI Dictation pilot: hold one key and speak in any app',
       note: 'Mac and Windows speech-to-text installed through the TritonAI Harness, on UC-hosted speech models, with no transcript history.',
@@ -51,18 +53,11 @@ export const homeUpdates: HomeUpdatesData = {
       href: 'https://tritonai.ucsd.edu/developer-apis/harness-release-notes.html',
     },
     {
-      date: '2026-11-08',
+      date: '2026-12-02',
       area: 'work',
-      text: 'TritonAI Gateway crosses 598B tokens and 166M requests',
-      note: 'January–October 2026 campus usage, with 89.6% served on self-hosted university infrastructure.',
-      href: 'https://tritonai.ucsd.edu/developer-apis/index.html',
-    },
-    {
-      date: '2026-10-26',
-      area: 'work',
-      text: 'Harness 0.4.1: record a task, turn it into a reusable skill',
-      note: 'Demonstrate a task in your desktop apps and the agent works with you to turn the recorded steps into a skill you can reuse.',
-      href: 'https://tritonai.ucsd.edu/developer-apis/harness-release-notes.html',
+      text: `TritonAI Gateway processed ${tritonAiMetrics.gateway.tokensBillions}B tokens and logged ${tritonAiMetrics.gateway.requestsMillions}M requests`,
+      note: `${tritonAiMetrics.gateway.period}. Self-hosted and internal routes accounted for ${tritonAiMetrics.gateway.selfHostedAndInternalPercent}% of tokens.`,
+      href: tritonAiMetrics.gateway.source,
     },
 
     // ── Personal work ─────────────────────────────────────────────────
