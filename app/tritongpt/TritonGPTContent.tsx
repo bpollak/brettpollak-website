@@ -5,8 +5,8 @@ import Link from 'next/link';
 import CountUp from '@/components/motion/CountUp';
 import Reveal from '@/components/motion/Reveal';
 import DemoPlayer, { type Demo } from '@/components/tritongpt/DemoPlayer';
-import HarnessDemo from '@/components/tritongpt/HarnessDemo';
-import TritonAISystemMap from '@/components/tritongpt/TritonAISystemMap';
+import HarnessExample from '@/components/tritongpt/HarnessExample';
+import GatewayRoutes from '@/components/tritongpt/GatewayRoutes';
 import { tritonAiMetrics } from '@/lib/tritonAiMetrics';
 
 /* ------------------------------------------------------------------ */
@@ -374,7 +374,7 @@ export default function TritonGPTContent() {
               </p>
             </div>
             <p className="order-2 text-base leading-7 text-body lg:mt-4">
-              What should change before the next workshop? Watch the Harness compare 42 survey responses with meeting notes and draft a one-page brief.
+              “Turn this survey into an Excel dashboard.” In <a className="font-medium text-signal-blue underline underline-offset-4" href="https://tritonai.ucsd.edu/training/harness/">UC San Diego’s training example</a>, the Harness charts 42 responses. Attendees gave the content high marks, but the room scored just 2.97 out of 5.
             </p>
             <div className="order-3 flex flex-wrap items-center gap-x-4 gap-y-1 sm:gap-x-6 lg:mt-6">
               <a className="inline-flex min-h-11 items-center rounded-md bg-signal-blue px-5 py-3 text-[15px] font-semibold text-white hover:bg-ink" href="https://tritonai.ucsd.edu/developer-apis/harness.html">Explore Harness ↗</a>
@@ -382,7 +382,7 @@ export default function TritonGPTContent() {
                 href="https://tritonai.ucsd.edu/developer-apis/index.html#api-gateway">Explore Gateway ↗</a>
             </div>
           </div>
-          <HarnessDemo />
+          <HarnessExample />
         </div>
       </section>
 
@@ -423,22 +423,38 @@ export default function TritonGPTContent() {
         <div className="mt-7 grid gap-7 border-t-2 border-ink pt-7 md:grid-cols-3">
           {[
             {
-              label: 'Desktop pilot · Dec 10', name: 'Harness 0.4.3',
+              visual: 'plugins', label: 'Desktop pilot · Dec 10', name: 'Harness 0.4.3',
               body: 'The stable Mac and Windows release adds a choice of Default for everyday work or Heavy for coding with UC-hosted models. You can sign in to Microsoft 365 in your browser and dictate a message inside the Harness.',
               href: 'https://tritonai.ucsd.edu/developer-apis/harness-release-notes.html', link: 'Read the release notes',
             },
             {
-              label: 'Early pilot · Dec 12', name: 'TritonAI Dictation',
+              visual: 'voice', label: 'Early pilot · Dec 12', name: 'TritonAI Dictation',
               body: 'Install this separate app through the Harness. Hold a key to dictate into an email, document or form. The Gateway sends speech to a UC-hosted model with cloud fallback turned off.',
               href: 'https://tritonai.ucsd.edu/dictation/', link: 'See Dictation in action',
             },
             {
-              label: 'iPhone beta · Nov 25', name: 'Harness Chat',
+              visual: 'mobile', label: 'iPhone beta · Nov 25', name: 'Harness Chat',
               body: 'Start a task at your desk and pick it up on your phone. Your computer runs the task with the tools you connected there. A small group of UC San Diego staff is testing the app.',
               href: 'https://tritonai.ucsd.edu/harness-chat/', link: 'Explore the beta',
             },
           ].map(item => (
             <article key={item.name} className="flex flex-col">
+              <div className="relative mb-5 aspect-[1.8] overflow-hidden rounded-lg border border-line bg-[#dfedf4]">
+                {item.visual === 'plugins' ? (
+                  <Image src="/tritonai/harness-0.4.3-plugins.png" width={2120} height={1360} alt="Harness 0.4.3 plugin settings for GitHub, Google Workspace and Microsoft 365."
+                    className="absolute top-[-69%] left-[-43%] w-[151%] max-w-none" />
+                ) : item.visual === 'voice' ? (
+                  <Image src="/tritonai-dictation-social.webp" alt="TritonAI Dictation showing a recording and the resulting transcript." fill className="object-cover" />
+                ) : (
+                  <div className="flex h-full items-start justify-center gap-[4%] bg-gradient-to-r from-[#e1f2f6] to-[#fff2c8] pt-[4%]">
+                    {['pocket', 'draft'].map((screen, index) => (
+                      <div key={screen} className="relative w-[42%] overflow-hidden rounded-t-lg shadow-lg">
+                        <Image src={`/harness-chat-${screen}.jpg`} width={1242} height={2688} alt={index ? 'Harness Chat showing an email draft on an iPhone.' : 'Harness Chat home screen.'} className="mt-[-38%] w-full" />
+                      </div>
+                    ))}
+                  </div>
+                )}
+              </div>
               <p className="font-mono text-xs uppercase tracking-wider text-signal-blue">{item.label}</p>
               <h3 className="mt-3 font-[family-name:var(--font-display)] text-[1.75rem] leading-tight">{item.name}</h3>
               <p className="mt-2 flex-1 text-[15px] leading-6 text-body">{item.body}</p>
@@ -460,7 +476,7 @@ export default function TritonGPTContent() {
               <h3 className="text-xl font-semibold">Work on your computer</h3>
               <p className="mt-3 leading-7 text-body">
                 Install the Harness on an Apple silicon Mac or Windows PC. Download the sample files from the training page.
-                Open the folder in the Harness and ask it to compare the survey with the meeting notes. Which suggestions did the team agree to act on?
+                Open the folder in the Harness and ask it to turn the survey into an Excel dashboard. Check how it handled the four people who skipped the room rating.
               </p>
               <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-signal-blue">
                 <a className="hover:underline" href="https://tritonai.ucsd.edu/developer-apis/start.html#harness">Install Harness ↗</a>
@@ -488,38 +504,26 @@ export default function TritonGPTContent() {
         </div>
       </section>
 
-      {/* ---------------- Architecture ---------------- */}
-      <section className="border-y border-line bg-paper-strong py-20">
-        <div className="mx-auto max-w-7xl px-6">
-          <SectionIntro label="TritonAI Gateway" title="How campus tools reach a model">
-            A developer can change the model behind a tool without asking everyone to switch applications. We still have to check whether the new model does the job well. For example, does it tell the difference between a suggestion and a decision in the meeting notes?
-          </SectionIntro>
-          <div className="grid gap-8 lg:grid-cols-[1.35fr_0.65fr] lg:items-center">
-            <div className="border border-line bg-white/70 p-4 shadow-[8px_8px_0_rgba(31,90,138,0.08)]">
-              <TritonAISystemMap />
-            </div>
-            <ol className="grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
-              {[
-                ['01', 'Desktop', 'Harness works in the project folder you choose.', 'blue'],
-                ['02', 'Applications', 'TritonGPT and custom applications call the Gateway.', 'green'],
-                ['03', 'Campus models', 'UC San Diego hosts open models at SDSC.', 'gold'],
-                ['04', 'Cloud models', 'Approved cloud access depends on the project and its budget.', 'coral'],
-              ].map(([number, title, body, tone]) => (
-                <li key={title} className={`border-l-4 bg-paper px-5 py-4 ${TONES[tone as Tone].left}`}>
-                  <p className={`font-mono text-xs ${TONES[tone as Tone].text}`}>{number}</p>
-                  <p className="mt-1 font-semibold text-ink">{title}</p>
-                  <p className="mt-1 text-sm leading-6 text-body">{body}</p>
-                </li>
-              ))}
-            </ol>
+      <section className="border-y border-line bg-paper-strong py-14">
+        <div className="mx-auto grid max-w-7xl items-center gap-8 px-6 lg:grid-cols-[0.84fr_1.16fr] lg:gap-14">
+          <div>
+            <p className="rule-label mb-4">TritonAI Gateway</p>
+            <h2 className="text-3xl leading-tight tracking-tight md:text-5xl">How campus apps reach an AI model</h2>
+            <p className="mt-5 text-lg leading-8 text-body">
+              The Harness, TritonGPT and custom apps all use the Gateway. A developer can switch models while the people using the app keep working in the same place.
+            </p>
+            <p className="mt-4 leading-7 text-body">
+              UC San Diego hosts open models at the San Diego Supercomputer Center. A project’s approvals and budget determine which cloud models it can use.
+            </p>
           </div>
+          <GatewayRoutes />
         </div>
       </section>
 
       {/* ---------------- Results ---------------- */}
       <section className="mx-auto max-w-7xl px-6 py-20">
         <SectionIntro label="Measured signals" title="What changed for the people doing the work">
-          Counting users is not enough. Each service is judged on reach, efficiency, quality, and trust.
+          Campus teams measured how long tasks took, checked results against existing records and asked students about their experience.
         </SectionIntro>
         <Reveal>
           <div className="grid gap-4 md:grid-cols-2">
@@ -578,20 +582,18 @@ export default function TritonGPTContent() {
             </div>
           </div>
         </Reveal>
-        <div className="mt-4 flex flex-col gap-5 border border-line bg-paper-strong p-6 md:flex-row md:items-center md:p-7">
-          <div className="md:w-64 md:flex-none">
+        <div className="mt-4 grid items-center gap-5 overflow-hidden border border-line bg-paper-strong md:grid-cols-2">
+          <div className="px-6 pt-6 md:p-7">
             <p className="font-mono text-xs uppercase tracking-[0.12em] text-signal-blue">Website assistant</p>
-            <p className="mt-2 text-4xl font-semibold text-ink"><CountUp value={16} /> <span className="text-xl font-medium text-body">campus sites</span></p>
+            <p className="mt-3 text-4xl font-semibold text-ink md:text-5xl"><CountUp value={16} /> <span className="text-xl font-medium text-body">campus sites</span></p>
+            <p className="mt-4 max-w-md leading-7 text-body">
+              On Blink, staff can ask about travel reimbursement without leaving the page where they found the policy.
+            </p>
+            <a className="mt-4 inline-block font-semibold text-signal-blue underline-offset-4 hover:underline" href="https://blink.ucsd.edu/travel/index.html">Try Ask TritonGPT on Blink ↗</a>
           </div>
-          <ul className="grid flex-1 grid-cols-8 gap-1.5 sm:gap-2" aria-hidden="true">
-            {Array.from({ length: 16 }, (_, index) => (
-              <li key={index} className="aspect-[4/3] border border-line bg-white p-1">
-                <span className="block h-1 w-full bg-signal-blue/60" />
-                <span className="mt-1 block h-0.5 w-2/3 bg-line" />
-                <span className="ml-auto mt-1.5 block h-2 w-2 rounded-full bg-signal-gold" />
-              </li>
-            ))}
-          </ul>
+          <Image src="/tritonai/blink-travel-assistant.jpg" width={2130} height={1208}
+            className="w-full border-t border-line md:border-t-0 md:border-l"
+            alt="UC San Diego Assistant open alongside Blink’s Travel and Entertainment page." />
         </div>
         <p className="mt-4 text-sm leading-6 text-body">
           Each result covers only the service and measurement period shown. None of them is a campus-wide average.
@@ -1012,7 +1014,7 @@ export default function TritonGPTContent() {
             <p className="rule-label mb-4 text-on-dark">Program lesson</p>
             <h2 className="text-3xl font-medium leading-tight md:text-5xl">What we&apos;re learning through TritonAI</h2>
             <p className="mt-6 text-xl leading-9 text-on-dark">
-              In the workshop example, the team agreed to add 15 minutes of practice. They talked about moving to a bigger room but never decided. That’s the kind of detail I want to check before sharing an AI summary.
+              The chart told us the room scored poorly. The comments told us ten people were cold. That’s why I want the original responses close at hand when I’m looking at an AI-generated chart.
             </p>
           </div>
           <div className="border-l-4 border-signal-gold bg-white/5 p-6">
