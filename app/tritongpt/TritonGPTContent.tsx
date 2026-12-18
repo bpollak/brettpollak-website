@@ -5,7 +5,7 @@ import Link from 'next/link';
 import CountUp from '@/components/motion/CountUp';
 import Reveal from '@/components/motion/Reveal';
 import DemoPlayer, { type Demo } from '@/components/tritongpt/DemoPlayer';
-import HarnessExample from '@/components/tritongpt/HarnessExample';
+import HarnessEcosystem from '@/components/tritongpt/HarnessEcosystem';
 import GatewayRoutes from '@/components/tritongpt/GatewayRoutes';
 import { tritonAiMetrics } from '@/lib/tritonAiMetrics';
 
@@ -370,11 +370,11 @@ export default function TritonGPTContent() {
                 TritonAI Harness <span className="text-signal-blue">and Gateway</span>
               </h1>
               <p className="mt-4 text-base leading-6 text-body sm:text-lg sm:leading-7 lg:mt-5 lg:text-xl lg:leading-8">
-                The Harness is a desktop app that works with files you choose. The Gateway connects it and other campus apps to AI models approved by UC San Diego.
+                Ask the Harness to find the latest onboarding guide. It can search Outlook and Google Drive together, compare versions and flag conflicting instructions with links to the originals.
               </p>
             </div>
             <p className="order-2 text-base leading-7 text-body lg:mt-4">
-              “Turn this survey into an Excel dashboard.” In <a className="font-medium text-signal-blue underline underline-offset-4" href="https://tritonai.ucsd.edu/training/harness/">UC San Diego’s training example</a>, the Harness charts 42 responses. Attendees gave the content high marks, but the room scored just 2.97 out of 5.
+              You choose the files and plugins the desktop app can use. Skills give the Harness reusable instructions, like how to check a document for accessibility. The Gateway connects the Harness to UC San Diego’s approved AI models.
             </p>
             <div className="order-3 flex flex-wrap items-center gap-x-4 gap-y-1 sm:gap-x-6 lg:mt-6">
               <a className="inline-flex min-h-11 items-center rounded-md bg-signal-blue px-5 py-3 text-[15px] font-semibold text-white hover:bg-ink" href="https://tritonai.ucsd.edu/developer-apis/harness.html">Explore Harness ↗</a>
@@ -382,7 +382,7 @@ export default function TritonGPTContent() {
                 href="https://tritonai.ucsd.edu/developer-apis/index.html#api-gateway">Explore Gateway ↗</a>
             </div>
           </div>
-          <HarnessExample />
+          <HarnessEcosystem />
         </div>
       </section>
 
@@ -1014,7 +1014,7 @@ export default function TritonGPTContent() {
             <p className="rule-label mb-4 text-on-dark">Program lesson</p>
             <h2 className="text-3xl font-medium leading-tight md:text-5xl">What we&apos;re learning through TritonAI</h2>
             <p className="mt-6 text-xl leading-9 text-on-dark">
-              The chart told us the room scored poorly. The comments told us ten people were cold. That’s why I want the original responses close at hand when I’m looking at an AI-generated chart.
+              If the Harness puts a decision on my meeting agenda, I want a link to the email where we made it. That way I can check whether we actually agreed or someone just floated an idea.
             </p>
           </div>
           <div className="border-l-4 border-signal-gold bg-white/5 p-6">

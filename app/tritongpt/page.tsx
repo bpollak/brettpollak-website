@@ -2,14 +2,14 @@ import TritonGPTContent from './TritonGPTContent';
 import type { Metadata } from "next";
 
 const title = 'TritonAI Harness and Gateway at UC San Diego';
-const description = 'See a survey dashboard built with the TritonAI Harness. See how UC San Diego apps use the Gateway to reach approved AI models.';
+const description = 'Explore the plugins and skills that connect TritonAI Harness to campus work, and see how UC San Diego apps reach approved AI models through the Gateway.';
 const url = 'https://brettcpollak.com/tritongpt';
 
 const images = [{
   url: '/tritonai-harness-gateway.png',
   width: 1200,
   height: 630,
-  alt: 'TritonAI Harness and Gateway at UC San Diego with an example Excel dashboard based on 42 survey responses',
+  alt: 'TritonAI Harness connects to eight plugins, including Microsoft 365, Google Workspace, GitHub and Jira.',
 }];
 
 export const metadata: Metadata = {
