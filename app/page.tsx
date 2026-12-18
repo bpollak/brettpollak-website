@@ -77,7 +77,7 @@ const featuredWork = [
     title: 'TritonAI Harness',
     summary: 'Choose a folder, compare drafts or summarize a spreadsheet. Check the result against the source files before keeping the changes.',
     href: '/tritongpt',
-    linkLabel: 'Try the workshop example',
+    linkLabel: 'See the Harness in action',
   },
   {
     id: 'tritonai-api',

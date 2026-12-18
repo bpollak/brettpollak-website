@@ -5,7 +5,7 @@ import Link from 'next/link';
 import CountUp from '@/components/motion/CountUp';
 import Reveal from '@/components/motion/Reveal';
 import DemoPlayer, { type Demo } from '@/components/tritongpt/DemoPlayer';
-import WorkshopExample from '@/components/tritongpt/WorkshopExample';
+import HarnessDemo from '@/components/tritongpt/HarnessDemo';
 import TritonAISystemMap from '@/components/tritongpt/TritonAISystemMap';
 import { tritonAiMetrics } from '@/lib/tritonAiMetrics';
 
@@ -360,27 +360,29 @@ export default function TritonGPTContent() {
   return (
     <main className="min-h-screen bg-paper text-ink" id="main-content" tabIndex={-1}>
       <section className="border-b border-line bg-paper">
-        <div className="mx-auto grid max-w-7xl items-center gap-10 px-6 py-10 md:py-16 lg:grid-cols-[1fr_1.04fr] lg:gap-14">
-          <div>
-            <p className="mb-5 flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.12em] text-signal-blue">
-              UC San Diego <span className="h-0.5 w-7 bg-signal-gold" /> December 2026
+        <div className="mx-auto grid max-w-7xl items-center gap-6 px-6 py-7 md:py-12 lg:py-16 lg:grid-cols-[0.84fr_1.16fr] lg:gap-9 xl:gap-12">
+          <div className="contents lg:block">
+            <div>
+              <p className="mb-5 flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.12em] text-signal-blue">
+                UC San Diego <span className="h-0.5 w-7 bg-signal-gold" /> December 2026
+              </p>
+              <h1 className="text-[clamp(2.13rem,10.7vw,2.8rem)] lg:text-[clamp(2.8rem,4.9vw,4rem)] font-normal leading-[1.03] tracking-[-0.04em] text-[#142b38]">
+                TritonAI Harness <span className="text-signal-blue">and Gateway</span>
+              </h1>
+              <p className="mt-4 text-base leading-6 text-body sm:text-lg sm:leading-7 lg:mt-5 lg:text-xl lg:leading-8">
+                The Harness is a desktop app that works with files you choose. The Gateway connects it and other campus apps to AI models approved by UC San Diego.
+              </p>
+            </div>
+            <p className="order-2 text-base leading-7 text-body lg:mt-4">
+              What should change before the next workshop? Watch the Harness compare 42 survey responses with meeting notes and draft a one-page brief.
             </p>
-            <h1 className="text-[clamp(2.6rem,5.2vw,4.6rem)] font-normal leading-[1.03] tracking-[-0.04em] text-[#142b38]">
-              TritonAI Harness <span className="text-signal-blue">and Gateway</span>
-            </h1>
-            <p className="mt-5 text-lg leading-7 text-body lg:text-xl lg:leading-8">
-              At UC San Diego, we built the Harness to help people work with files on their computers. The Gateway connects the Harness and other applications to approved AI models.
-            </p>
-            <p className="mt-4 text-base leading-7 text-body">
-              Try asking the Harness to average the ratings in our <a className="text-signal-blue underline underline-offset-4" href="https://tritonai.ucsd.edu/training/harness/">training spreadsheet</a>. Then ask it to show its math. Did it count the four people who skipped the question?
-            </p>
-            <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-1 sm:gap-x-6">
+            <div className="order-3 flex flex-wrap items-center gap-x-4 gap-y-1 sm:gap-x-6 lg:mt-6">
               <a className="inline-flex min-h-11 items-center rounded-md bg-signal-blue px-5 py-3 text-[15px] font-semibold text-white hover:bg-ink" href="https://tritonai.ucsd.edu/developer-apis/harness.html">Explore Harness ↗</a>
               <a className="inline-flex min-h-11 items-center text-[15px] font-semibold text-signal-blue underline-offset-4 hover:underline"
                 href="https://tritonai.ucsd.edu/developer-apis/index.html#api-gateway">Explore Gateway ↗</a>
             </div>
           </div>
-          <WorkshopExample />
+          <HarnessDemo />
         </div>
       </section>
 
@@ -457,12 +459,12 @@ export default function TritonGPTContent() {
             <div className="rounded-lg border border-line bg-paper-strong p-6">
               <h3 className="text-xl font-semibold">Work on your computer</h3>
               <p className="mt-3 leading-7 text-body">
-                Install the Harness on an Apple silicon Mac or Windows PC. Open the practice folder in Supervised mode.
-                Ask for the workshop summary and check the spreadsheet before accepting changes.
+                Install the Harness on an Apple silicon Mac or Windows PC. Download the sample files from the training page.
+                Open the folder in the Harness and ask it to compare the survey with the meeting notes. Which suggestions did the team agree to act on?
               </p>
               <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-signal-blue">
                 <a className="hover:underline" href="https://tritonai.ucsd.edu/developer-apis/start.html#harness">Install Harness ↗</a>
-                <a className="hover:underline" href="https://tritonai.ucsd.edu/training/harness/">Try the practice kit ↗</a>
+                <a className="hover:underline" href="https://tritonai.ucsd.edu/training/harness/">Find the sample files ↗</a>
                 <a className="hover:underline" href="https://tritonai.ucsd.edu/skills/index.html">Browse skills ↗</a>
               </div>
             </div>
@@ -490,7 +492,7 @@ export default function TritonGPTContent() {
       <section className="border-y border-line bg-paper-strong py-20">
         <div className="mx-auto max-w-7xl px-6">
           <SectionIntro label="TritonAI Gateway" title="How campus tools reach a model">
-            A developer can change the model behind a tool without asking everyone to switch applications. We still have to check whether the new model does the job well. The workshop ratings are one example of a result we can test.
+            A developer can change the model behind a tool without asking everyone to switch applications. We still have to check whether the new model does the job well. For example, does it tell the difference between a suggestion and a decision in the meeting notes?
           </SectionIntro>
           <div className="grid gap-8 lg:grid-cols-[1.35fr_0.65fr] lg:items-center">
             <div className="border border-line bg-white/70 p-4 shadow-[8px_8px_0_rgba(31,90,138,0.08)]">
@@ -1010,9 +1012,7 @@ export default function TritonGPTContent() {
             <p className="rule-label mb-4 text-on-dark">Program lesson</p>
             <h2 className="text-3xl font-medium leading-tight md:text-5xl">What we&apos;re learning through TritonAI</h2>
             <p className="mt-6 text-xl leading-9 text-on-dark">
-              The four blank ratings in the workshop example are a small version of a question I care about. Can the person
-              doing the work check the answer? The Gateway gives us a common way to reach the models. The Harness
-              puts the draft next to the files someone needs to check it.
+              In the workshop example, the team agreed to add 15 minutes of practice. They talked about moving to a bigger room but never decided. That’s the kind of detail I want to check before sharing an AI summary.
             </p>
           </div>
           <div className="border-l-4 border-signal-gold bg-white/5 p-6">
