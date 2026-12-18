@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
+import localFont from 'next/font/local';
+import styles from './home.module.css';
 import { currentNow } from '@/lib/nowData';
 import { updatesByArea } from '@/lib/homeUpdatesData';
 import { mediaItems } from '@/lib/mediaData';
@@ -166,7 +168,7 @@ const featuredApps = [
   {
     title: 'Steel City Gameday',
     category: 'Game-day app',
-    description: 'Turns football group texts into live game picks: private Crews, timed Flash Picks, and season-long receipts.',
+    description: 'Chat with Steelers fans in Steel City Public Crew or start a private Crew with friends. Make picks during the game and keep score all season.',
     latest: 'Version 1.0.13 now live in the App Store — Crew chat keeps your place when you scroll back and reply, ties display correctly in large Crews, and stale live scores show a refresh prompt.',
     image: '/steel-city-gameday.png',
     imageAlt: 'Steel City Gameday with a private Crew room and live Flash Pick',
@@ -258,10 +260,17 @@ function parseNewsletterItems(raw: string): { headline: string; summary: string;
 
 const latestNewsletterItems = parseNewsletterItems(latestNewsletterEdition.raw).slice(0, 3);
 
+const headlineItalic = localFont({
+  src: './fonts/newsreader-italic.woff2',
+  weight: '400',
+  style: 'italic',
+  display: 'swap',
+});
+
 function formatNowDate(iso: string): string {
   const d = new Date(iso + 'T12:00:00Z');
   return d.toLocaleDateString('en-US', {
-    month: 'long',
+    month: 'short',
     day: 'numeric',
     year: 'numeric',
     timeZone: 'UTC',
@@ -351,7 +360,7 @@ export default function Home() {
   };
 
   return (
-    <main className="min-h-screen bg-paper text-ink" id="main-content" tabIndex={-1}>
+    <main className={`${styles.home} min-h-screen bg-paper text-ink`} id="main-content" tabIndex={-1}>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
@@ -361,41 +370,50 @@ export default function Home() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(tritonAISchema) }}
       />
 
-      {/* HERO */}
-      <section className="border-b border-line">
-        <div className="mx-auto grid max-w-7xl items-center gap-9 px-6 py-10 md:py-16 lg:grid-cols-[1.25fr_0.75fr] lg:gap-16 lg:py-20">
+      <section className={`${styles.intro} border-b border-line`}>
+        <div className="mx-auto grid max-w-7xl items-center gap-7 px-6 py-6 sm:py-10 md:grid-cols-[1.25fr_0.75fr] md:gap-10 md:py-14 lg:gap-16 lg:py-16">
           <div>
-            <p className="font-mono text-xs font-semibold uppercase tracking-[0.12em] text-signal-blue sm:text-[13px]">
-              Executive Director, IT Services · UC San Diego
+            <p className={styles.role}>
+              Executive Director, IT Services <span>UC San Diego</span>
             </p>
-            <h1 className="mt-5 max-w-3xl text-4xl font-normal leading-[1.06] text-ink sm:text-5xl xl:text-6xl">
-              Technology leadership at UC San Diego, and the apps I build outside it.
+            <h1 className={styles.headline}>
+              Technology leadership at <span className="whitespace-nowrap">UC San Diego</span>, and{' '}
+              <span className={`${headlineItalic.className} text-signal-blue`}>the apps I build outside it.</span>
             </h1>
-            <p className="mt-6 max-w-2xl text-lg leading-8 text-body md:text-xl md:leading-9">
+            <p className="mt-5 max-w-[37rem] text-[17px] leading-relaxed text-body sm:text-lg lg:text-xl lg:leading-[1.65]">
               By day I&rsquo;m the Executive Director of IT Services at UC San
               Diego, where my teams support infrastructure, data, campus services,
               and AI. Nights and weekends I design and ship my own products.
             </p>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/products" className="button-primary">See projects</Link>
-              <Link href="/ai-digest" className="button-secondary bg-paper-strong">Read the digest</Link>
+            <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-3 sm:gap-x-6 lg:mt-8 lg:gap-x-8">
+              <Link href="/products" className="button-primary group gap-3">
+                See projects
+                <svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.6" className="transition-transform group-hover:translate-x-0.5 max-[370px]:hidden">
+                  <path d="M2 10h16m-7-7 7 7-7 7" />
+                </svg>
+              </Link>
+              <Link href="/ai-digest" className="inline-flex min-h-11 items-center gap-2 text-[15px] font-semibold text-signal-blue underline-offset-4 hover:underline">
+                <svg aria-hidden="true" className="max-[350px]:hidden" viewBox="0 0 22 20" width="20" height="19" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round">
+                  <path d="M11 5Q7 2 1.5 3v13q5.5-1 9.5 2 4-3 9.5-2V3Q15 2 11 5Zm0 0v13" />
+                </svg>
+                Read the digest
+              </Link>
             </div>
-            <p className="mt-8 text-sm text-body">
-              <Link href="/speaking" className="hover:text-ink">
-                Recent talks: <span className="font-semibold text-ink">EDUCAUSE · NACUBO · ASU+GSV · UC AI Council</span>
+            <p className="mt-7 max-w-[37rem] border-t border-line pt-5 text-sm leading-6 text-body lg:mt-9">
+              <Link href="/speaking" className="group">
+                Recent talks <span className="block font-semibold text-ink group-hover:text-signal-blue sm:ml-1.5 sm:inline">EDUCAUSE · NACUBO · ASU+GSV · <span className="whitespace-nowrap">UC AI Council</span></span>
               </Link>
             </p>
           </div>
-          {/* On phones the portrait leads (shorter crop) so the first screen isn't all text. */}
-          <figure className="order-first lg:order-none">
-            <div className="relative aspect-[4/3] overflow-hidden rounded-sm bg-wash-blue lg:aspect-[4/5]">
+          <figure className="order-first md:order-none">
+            <div className={styles.photo}>
               <Image src="/brettpollak-portrait-golden-hour.webp" alt="Brett Pollak on the UC San Diego campus" fill
                 className="object-cover object-[center_30%]" placeholder="blur" blurDataURL={heroBlurDataURL}
-                priority sizes="(min-width: 1024px) 440px, (min-width: 640px) 600px, 100vw" />
+                priority sizes="(min-width: 1280px) 438px, (min-width: 768px) 36vw, 100vw" />
             </div>
-            <figcaption className="mt-3 text-sm text-muted">
-              Current focus · updated {formatNowDate(currentNow.lastUpdated)} ·{' '}
-              <Link href="/now" className="font-semibold text-signal-blue underline underline-offset-4">see /now</Link>
+            <figcaption className="mt-3 flex flex-wrap items-baseline justify-between gap-x-2 gap-y-1 text-[13px] text-muted sm:text-sm">
+              <Link href="/now" className="font-semibold text-signal-blue underline-offset-4 hover:underline">Current focus <span aria-hidden="true">→</span></Link>
+              <time dateTime={currentNow.lastUpdated}>Updated {formatNowDate(currentNow.lastUpdated)}</time>
             </figcaption>
           </figure>
         </div>
@@ -406,7 +424,10 @@ export default function Home() {
         <section className="border-b border-line bg-wash-blue" aria-labelledby="podcast-heading">
           <div className="mx-auto grid max-w-7xl gap-8 px-6 py-10 md:py-12 lg:grid-cols-[1.25fr_0.75fr] lg:items-center lg:gap-16">
             <div>
-              <p className="font-mono text-xs font-semibold uppercase tracking-[0.1em] text-signal-blue">
+              <p className="flex items-center gap-3 font-mono text-xs font-semibold uppercase tracking-[0.1em] text-signal-blue">
+                <svg aria-hidden="true" width="36" height="26" viewBox="0 0 36 26" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" className="shrink-0">
+                  <path d="M2 11v4m4-8v12m4-16v20m4-14v8m4-12v16m4-19v22m4-16v10m4-12v14m4-9v4" />
+                </svg>
                 New podcast · {featuredEpisode.show}
               </p>
               <h2 id="podcast-heading" className="mt-3 text-2xl font-normal leading-tight md:text-[2rem]">
@@ -524,7 +545,7 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-6 py-14 md:py-[4.5rem]">
           <div className="flex flex-wrap items-baseline justify-between gap-x-5 gap-y-2">
             <h2 id="featured-apps-heading" className="text-3xl font-normal md:text-[2.5rem]">Apps I&apos;ve built</h2>
-            <Link href="/products" className="text-[15px] font-semibold text-signal-blue underline-offset-4 hover:underline">All 24 projects →</Link>
+            <Link href="/products" className="text-[15px] font-semibold text-signal-blue underline-offset-4 hover:underline">All projects →</Link>
           </div>
           <p className="mt-3 max-w-2xl text-base leading-7 text-body">
             Nights and weekends I build independent mobile apps, campus prototypes, and automated personal agent systems.
@@ -533,7 +554,7 @@ export default function Home() {
             {featuredApps.map(app => {
               const release = splitReleaseNote(app.latest);
               return (
-                <article key={app.title} className="flex flex-col overflow-hidden rounded-md border border-line bg-paper-strong">
+                <article key={app.title} className={`${styles.appCard} flex flex-col overflow-hidden rounded-lg border border-line bg-paper-strong`}>
                   <div className="relative aspect-[1200/630] border-b border-line bg-white">
                     <Image src={app.image} alt={app.imageAlt} fill
                       className="object-cover" sizes="(min-width: 1280px) 290px, (min-width: 768px) 50vw, 100vw" />

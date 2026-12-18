@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import CoastMark from './CoastMark';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 
@@ -73,15 +74,13 @@ export default function Header() {
   );
 
   return (
-    <header ref={headerRef} className="sticky top-0 z-50 border-b border-line bg-[#f7f9f5]/95 backdrop-blur-xl">
-      <nav aria-label="Main" className="mx-auto max-w-7xl px-4 sm:px-6">
+    <header ref={headerRef} className="sticky top-0 z-50 border-b border-line bg-paper/95 backdrop-blur-xl">
+      <nav aria-label="Main" className="mx-auto max-w-7xl px-6">
         <a href="#main-content" className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-ink focus:px-4 focus:py-2 focus:text-white">Skip to main content</a>
         <div className="flex h-16 items-center justify-between gap-4 sm:h-[4.75rem]">
-          <Link href="/" onClick={close} className="inline-flex shrink-0 items-center gap-2.5 whitespace-nowrap font-[family-name:var(--font-display)] text-xl font-medium text-ink sm:text-2xl">
-            <span aria-hidden="true" className="flex h-6 w-[5px] flex-col overflow-hidden rounded-full">
-              <span className="flex-1 bg-signal-blue" /><span className="flex-1 bg-signal-blue/60" /><span className="flex-1 bg-signal-blue/30" />
-            </span>
-            Brett Pollak
+          <Link href="/" onClick={close} className="inline-flex shrink-0 items-center gap-2.5 whitespace-nowrap font-[family-name:var(--font-display)] text-[1.5rem] font-medium tracking-[-0.035em] text-ink sm:text-[1.8rem]">
+            <CoastMark />
+            <span className="pt-1">Brett Pollak</span>
           </Link>
           <div className="hidden items-center gap-1 lg:flex">
             {primaryLinks.map(navLink)}
@@ -95,9 +94,14 @@ export default function Header() {
               </div>}
             </div>
             {secondaryLinks.map(navLink)}
-            <Link href="/contact" onClick={close} aria-current={active('/contact') ? 'page' : undefined} className="ml-3 inline-flex min-h-11 items-center rounded-sm bg-signal-blue px-[18px] text-[15px] font-semibold text-white transition-colors hover:bg-ink">Contact</Link>
+            <Link href="/contact" onClick={close} aria-current={active('/contact') ? 'page' : undefined} className="ml-3 inline-flex min-h-11 items-center gap-2 rounded-md border border-signal-blue/50 px-[18px] text-[15px] font-semibold text-signal-blue transition-colors hover:bg-signal-blue hover:text-white">
+              Contact
+              <svg aria-hidden="true" viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="1.6">
+                <path d="M2.5 13.5 13 3M4 3h9v9" />
+              </svg>
+            </Link>
           </div>
-          <button ref={mobileButton} type="button" className="inline-flex min-h-11 items-center gap-2 rounded-sm border border-line bg-paper-strong px-3 text-sm font-semibold lg:hidden" aria-expanded={mobileOpen} aria-controls="mobile-navigation" onClick={() => setMobileOpen(!mobileOpen)}>
+          <button ref={mobileButton} type="button" className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-signal-blue lg:hidden" aria-expanded={mobileOpen} aria-controls="mobile-navigation" onClick={() => setMobileOpen(!mobileOpen)}>
             {mobileOpen ? 'Close' : 'Menu'} <span aria-hidden="true">{mobileOpen ? '×' : '☰'}</span>
           </button>
         </div>

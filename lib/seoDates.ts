@@ -27,12 +27,12 @@ export const SITE_URL = "https://brettcpollak.com";
  */
 export const staticPageDates: Record<string, string> = {
   ...Object.fromEntries(projectWalkthroughs.map(project => [`/products/${project.slug}`, "2026-09-07"])),
-  "/": "2026-12-16",  // homepage cards: SCG 1.0.13, HRC season complete; Working on now includes Dictation
+  "/": "2026-12-17",  // Project link and Steel City Public Crew
   "/work": "2026-11-20",  // TritonAI case study updated through 2026
   "/about": "2026-12-13",  // Peer platform list now names UC ANR alongside BearGPT, SCOUT, FredGPT
   "/tritongpt": "2026-11-26",  // Visual redesign: screenshots, demo player, results charts, roadmap timeline
   "/speaking": "2026-11-20",  // refreshed bio, 2026 topics, May 2026 UC AI Council featured session
-  "/products": "2026-12-16",  // App version refresh: SCG 1.0.13, Harness Chat v1.6 promoted, HRC off-season
+  "/products": "2026-12-17",  // Steel City Gameday public and private chat
   "/products/resolution-companion": "2026-11-29",  // version 1.7.0 live on the App Store
   "/products/tritonai-harness-chat": "2026-12-16",  // v1.6: search, project filtering, file previews; promoted to campus-tools
   "/products/pocket-relay": "2026-12-13",  // Pocket Relay 1.3.0: rebuilt chat, voice mode, encrypted relay
@@ -46,7 +46,7 @@ export const staticPageDates: Record<string, string> = {
   "/sent-using-tritonai": "2026-10-02",
   "/contact": "2026-11-24",  // Pocket Relay in app feedback topic
   "/products/horse-racing-companion": "2026-12-16",  // 2026 season complete: 54 of 113 (47.8%) Bing Crosby, 45 of 103 (43.7%) summer
-  "/products/steel-city-gameday": "2026-12-16",  // v1.0.13
+  "/products/steel-city-gameday": "2026-12-17",  // Clarify how to join public and private Crews
   "/products/tritonai-dictation": "2026-12-16",  // new walkthrough: desktop pilot for Mac and Windows
   "/products/uc-san-diego-next": "2026-12-16",  // new walkthrough: student-experience prototype
 };

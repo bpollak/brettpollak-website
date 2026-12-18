@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import CoastMark from './CoastMark';
 
 type FooterLink = { href: string; label: string; external?: boolean };
 type FooterGroup = { heading: string; links: FooterLink[] };
@@ -41,8 +42,9 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-6 py-16">
         <div className="grid md:grid-cols-3 gap-12 mb-12">
           <div className="md:col-span-1">
-            <div className="text-2xl font-semibold text-ink mb-4 font-[family-name:var(--font-display)]">
-              Brett Pollak
+            <div className="mb-4 flex items-center gap-2.5 text-2xl font-medium tracking-[-0.035em] text-ink font-[family-name:var(--font-display)]">
+              <CoastMark />
+              <span className="pt-1">Brett Pollak</span>
             </div>
             <p className="text-body leading-relaxed mb-6">
               Technology leadership at UC San Diego, and the apps I build outside it.

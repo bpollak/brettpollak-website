@@ -129,10 +129,10 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
     "group": "app-store",
     "category": "Sports group experience",
     "status": "Live on the App Store · v1.0.13",
-    "description": "An iPhone app for Steelers fans: private invite-only Crews plus an optional public Crew for fan chat, with game-day picks, timed live polls, and season-long standings. Version 1.0.13 keeps your place in Crew chat when you scroll back and reply.",
+    "description": "Join Steel City Public Crew to chat with other Steelers fans on your iPhone, or start a private Crew with friends. Make picks before kickoff and during the game, then see where you stand for the season. Version 1.0.13 keeps your place in Crew chat when you scroll back and reply.",
     "purpose": "Watching the game apart is normal now, but group texts lose the season. Steel City Gameday turns the people you watch with into a Crew and gives every game a scored record that lasts all year.",
     "features": [
-      "Private Crews by invite, plus an optional public Crew for fan chat",
+      "Steel City Public Crew for all fans and private Crews by invitation",
       "Pregame picks, editable until kickoff and private until they lock",
       "Timed Flash Picks while the game is live",
       "Season standings, receipts, and quarter races",
@@ -140,8 +140,8 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
     ],
     "steps": [
       [
-        "Start a Crew",
-        "Create a private Crew for family, college friends, or whoever you watch with. Members join by invite link only."
+        "Join or start a Crew",
+        "Sign in and join Steel City Public Crew without an invitation. You can also start a private Crew and invite the people you watch with."
       ],
       [
         "Make picks before and during the game",
@@ -152,7 +152,7 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
         "Correct answers earn points, every game leaves a receipt, and Crew standings carry the season. The Wire keeps Steelers news alongside."
       ]
     ],
-    "boundary": "Steel City Gameday is live on the App Store as of September 10, 2026, built for the 2026 NFL season. Crews are private and join by invite only. Picks are for entertainment; there is no wagering, entry fee, or prize of monetary value. Crew chat is free; scored picks and standings are free for the first five played games, then a one-time 2026 Season Pass.",
+    "boundary": "Steel City Gameday is available on the App Store. Chat is free in both public and private Crews. Only private Crews require an invitation. Scored picks, results and standings are free for the first five games you play. After that, you can buy the 2026 Season Pass once for the rest of the season. Picks are for fun, with no wagering, entry fees or cash prizes.",
     "publicUrl": "https://steelcitygameday.com/",
     "publicLabel": "Visit the app's website",
     "creditUrl": "https://apps.apple.com/us/app/steel-city-gameday/id6806732803",

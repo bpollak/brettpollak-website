@@ -29,7 +29,7 @@ export type NowSnapshot = {
 };
 
 export const currentNow: NowSnapshot = {
-  lastUpdated: "2026-12-13",
+  lastUpdated: "2026-12-17",
   location: "San Diego, California",
   intro:
     "A short record of where my attention is going, at UC San Diego and on the apps I build. Updated when something material changes.",
@@ -57,7 +57,7 @@ export const currentNow: NowSnapshot = {
     {
       label: "The apps I build",
       body:
-        "Resolution Companion 1.7 is live. Its coach now names two or three steps toward a goal so you can pick a first one. Harness Chat 1.5 is on the App Store. Settings shows the month's TritonAI spend against budget, and a notification can show a short title that only that phone can read. A voice-immersion language app is in TestFlight. A fantasy football app is back in TestFlight after its builds expired. Pocket Relay, a small client for a desktop coding agent, is live.",
+        "Resolution Companion 1.7 is live. Its coach now names two or three steps toward a goal so you can pick a first one. With Harness Chat 1.6, I can search conversations, filter by project and preview files on my phone. A voice-immersion language app is in TestFlight. A fantasy football app is back in TestFlight after its builds expired. Pocket Relay, a small client for a desktop coding agent, is live.",
     },
   ],
 };
