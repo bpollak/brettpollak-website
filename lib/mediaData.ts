@@ -124,10 +124,10 @@ export const mediaItems: MediaItem[] = [
 {
     publication: 'TechTalk Summits',
     title: 'From AI Pilots to Enterprise Platforms: Building Secure, Governed AI at Scale',
-    // techtalksummits.com expired and is now a parked GoDaddy domain, so this
-    // points at the organizer's own LinkedIn announcement of the June 4, 2026
-    // San Diego Technology Executive Summit. Swap back if they relaunch a site.
-    url: 'https://www.linkedin.com/posts/tech-talk-summits_sandiegotech-californiatech-socaltech-activity-7466142470750334976-9CwX',
+    // techtalksummits.com is live again (rechecked 2026-12-20) and carries the
+    // session page for the June 4, 2026 San Diego Technology Executive Summit,
+    // so this points at the organizer's own listing again.
+    url: 'https://www.techtalksummits.com/event/exclusive/cxo-roundtable-series/technology-executive-dinner-san-diego-ca',
     date: '2026-06-04',
     category: 'speaking'
   },
