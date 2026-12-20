@@ -690,6 +690,10 @@ export default function TritonGPTContent() {
                 choose a model and work with documents or campus assistants. Four partner institutions offer their own
                 versions on the shared platform.
               </p>
+              <p className="mt-4 leading-7 text-body">
+                The default is Inkling 2 Mini, a UC-hosted model. People can switch to another approved model for any conversation.{' '}
+                <a className="font-medium text-signal-blue underline underline-offset-4" href="https://tritonai.ucsd.edu/tritongpt/release-notes/index.html">See TritonGPT feature updates</a>.
+              </p>
               <ul className="mt-6 flex flex-wrap gap-2" aria-label="TritonGPT features">
                 {['Voice Mode', 'In-chat coding sandbox', 'Adjustable reasoning effort'].map((feature) => (
                   <li key={feature} className="inline-flex items-center gap-2 bg-wash-blue px-3 py-1.5 text-sm text-ink">
