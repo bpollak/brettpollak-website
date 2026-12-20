@@ -78,7 +78,7 @@ export default function Footer() {
           {FOOTER_GROUPS.map((group) => (
             <nav key={group.heading} aria-label={group.heading}>
               <p className="rule-label mb-4">{group.heading}</p>
-              <ul className="space-y-3">
+              <ul className="space-y-2">
                 {group.links.map((link) => (
                   <li key={link.href}>
                     {link.external ? (
@@ -86,7 +86,7 @@ export default function Footer() {
                         href={link.href}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-body hover:text-[#1f5a8a] transition-colors inline-flex items-center gap-1"
+                        className="text-body hover:text-[#1f5a8a] transition-colors inline-flex min-h-7 items-center gap-1"
                       >
                         {link.label}
                         <svg aria-hidden="true" className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -94,7 +94,7 @@ export default function Footer() {
                         </svg>
                       </a>
                     ) : (
-                      <Link href={link.href} className="text-body hover:text-[#1f5a8a] transition-colors">
+                      <Link href={link.href} className="inline-flex min-h-7 items-center text-body hover:text-[#1f5a8a] transition-colors">
                         {link.label}
                       </Link>
                     )}

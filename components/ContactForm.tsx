@@ -26,7 +26,7 @@ export default function ContactForm() {
   return <ContactFormFields key={initialSubject} initialSubject={initialSubject} />;
 }
 
-function ContactFormFields({ initialSubject }: { initialSubject: string }) {
+export function ContactFormFields({ initialSubject }: { initialSubject: string }) {
   const [formData, setFormData] = useState({
     name: '',
     email: '',

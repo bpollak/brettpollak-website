@@ -57,7 +57,7 @@ export default async function TagPage({ params }: { params: Promise<{ tag: strin
           <article key={edition.isoDate} className="editorial-panel p-6 md:p-8">
             <div className="flex flex-wrap items-baseline justify-between gap-3">
               <h2 className="text-2xl font-medium">
-                <Link href={`/ai-digest/${edition.isoDate}`} className="text-signal-blue underline underline-offset-4">{editionDate(edition.isoDate)}</Link>
+                <Link href={`/ai-digest/${edition.isoDate}`} prefetch={false} className="text-signal-blue underline underline-offset-4">{editionDate(edition.isoDate)}</Link>
               </h2>
               <p className="text-sm text-muted">Headlines: {edition.headlines.length}</p>
             </div>
@@ -70,7 +70,7 @@ export default async function TagPage({ params }: { params: Promise<{ tag: strin
                 <ul className="mt-3 list-disc space-y-2 pl-5 text-body">{edition.headlines.slice(3).map(headline => <li key={headline}>{headline}</li>)}</ul>
               </details>
             )}
-            <Link href={`/ai-digest/${edition.isoDate}`} className="button-secondary mt-5">Read edition<span className="sr-only"> for {editionDate(edition.isoDate)}</span></Link>
+            <Link href={`/ai-digest/${edition.isoDate}`} prefetch={false} className="button-secondary mt-5">Read edition<span className="sr-only"> for {editionDate(edition.isoDate)}</span></Link>
           </article>
         ))}
       </div>

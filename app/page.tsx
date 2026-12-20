@@ -28,8 +28,10 @@ function iconForUrl(url: string): string | null {
 }
 
 export const metadata: Metadata = {
+  // Kept under ~60 characters so search results show it whole; the full
+  // tagline still leads the page as the H1 and the social-card titles below.
   title: {
-    absolute: 'Brett Pollak | Technology leadership at UC San Diego, and the apps I build outside it',
+    absolute: 'Brett Pollak | Technology leadership at UC San Diego',
   },
   alternates: {
     canonical: 'https://brettcpollak.com/',
@@ -402,7 +404,7 @@ export default function Home() {
                 priority sizes="(min-width: 1280px) 438px, (min-width: 768px) 36vw, 100vw" />
             </div>
             <figcaption className="mt-3 flex flex-wrap items-baseline justify-between gap-x-2 gap-y-1 text-[13px] text-muted sm:text-sm">
-              <Link href="/now" className="font-semibold text-signal-blue underline-offset-4 hover:underline">Current focus <span aria-hidden="true">→</span></Link>
+              <Link href="/now" className="inline-block py-0.5 font-semibold text-signal-blue underline-offset-4 hover:underline">Current focus <span aria-hidden="true">→</span></Link>
               <time dateTime={currentNow.lastUpdated}>Updated {formatNowDate(currentNow.lastUpdated)}</time>
             </figcaption>
           </figure>
@@ -457,7 +459,7 @@ export default function Home() {
           <div className="flex flex-wrap items-baseline justify-between gap-x-5 gap-y-2">
             <h2 id="tritonai-heading" className="text-3xl font-normal md:text-[2.5rem]">TritonAI at UC San Diego</h2>
             <a href="https://tritonai.ucsd.edu" target="_blank" rel="noopener noreferrer"
-              className="text-[15px] font-semibold text-signal-blue underline-offset-4 hover:underline">
+              className="inline-block py-0.5 text-[15px] font-semibold text-signal-blue underline-offset-4 hover:underline">
               tritonai.ucsd.edu ↗
             </a>
           </div>
@@ -494,14 +496,14 @@ export default function Home() {
 
           {/* Featured experiment: TritonAI Harness Chat (components/HarnessChatSpotlight) */}
           <div className="mt-12">
-            <HarnessChatSpotlight headingLevel="h3" />
+            <HarnessChatSpotlight headingLevel="h3" compactOnMobile />
           </div>
 
           {/* Campus dispatches, from lib/homeUpdatesData */}
           <div className="mt-12">
             <div className="flex flex-wrap items-baseline justify-between gap-4 border-b border-ink pb-3">
               <h3 className="font-mono text-xs font-semibold uppercase tracking-[0.1em] text-ink">Recent campus dispatches</h3>
-              <Link href="/now" className="text-sm font-semibold text-signal-blue underline underline-offset-4">Full current focus →</Link>
+              <Link href="/now" className="inline-block py-0.5 text-sm font-semibold text-signal-blue underline underline-offset-4">Full current focus →</Link>
             </div>
             <ul className="divide-y divide-line border-b border-line">
               {updatesByArea('work').slice(0, 3).map(update => (
@@ -534,7 +536,7 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-6 py-14 md:py-[4.5rem]">
           <div className="flex flex-wrap items-baseline justify-between gap-x-5 gap-y-2">
             <h2 id="featured-apps-heading" className="text-3xl font-normal md:text-[2.5rem]">Apps I&apos;ve built</h2>
-            <Link href="/products" className="text-[15px] font-semibold text-signal-blue underline-offset-4 hover:underline">All projects →</Link>
+            <Link href="/products" className="inline-block py-0.5 text-[15px] font-semibold text-signal-blue underline-offset-4 hover:underline">All projects →</Link>
           </div>
           <p className="mt-3 max-w-2xl text-base leading-7 text-body">
             Nights and weekends I build independent mobile apps, campus prototypes, and automated personal agent systems.
@@ -562,7 +564,7 @@ export default function Home() {
                       <a href={app.appStoreUrl} target="_blank" rel="noopener noreferrer" className="button-primary">
                         Get it on the App Store<span className="sr-only">: {app.title} (opens in a new tab)</span>
                       </a>
-                      <Link href={app.href} className="text-sm font-semibold text-signal-blue underline underline-offset-4">
+                      <Link href={app.href} className="inline-block py-0.5 text-sm font-semibold text-signal-blue underline underline-offset-4">
                         Case study<span className="sr-only">: {app.title}</span>
                       </Link>
                     </div>
@@ -585,7 +587,7 @@ export default function Home() {
             </p>
             <p className="mt-4 text-sm leading-6 text-body">
               Both are produced with an agent I built and run on-premises.{' '}
-              <Link href="/ai-agent-architecture" className="font-semibold text-signal-blue underline underline-offset-4">How it works →</Link>
+              <Link href="/ai-agent-architecture" className="inline-block py-0.5 font-semibold text-signal-blue underline underline-offset-4">How it works →</Link>
             </p>
           </div>
 
@@ -593,7 +595,7 @@ export default function Home() {
             <div className="flex flex-col">
               <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-b-2 border-ink pb-2.5">
                 <h3 className="font-mono text-xs font-semibold uppercase tracking-[0.1em] text-ink">
-                  <Link href="/ai-digest" className="hover:text-signal-blue">The AI Digest</Link>
+                  <Link href="/ai-digest" className="inline-block py-1.5 hover:text-signal-blue">The AI Digest</Link>
                 </h3>
                 <span className="text-xs text-muted">Daily · <span className="font-mono">{latestDigestEdition.isoDate}</span></span>
               </div>
@@ -607,10 +609,10 @@ export default function Home() {
                 ))}
               </ul>
               <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
-                <Link href={`/ai-digest/${latestDigestEdition.isoDate}`} className="text-signal-blue underline underline-offset-4">
+                <Link href={`/ai-digest/${latestDigestEdition.isoDate}`} className="inline-block py-0.5 text-signal-blue underline underline-offset-4">
                   Read the full edition<span className="sr-only"> of the AI Digest</span> →
                 </Link>
-                <Link href="/ai-digest" className="text-signal-blue underline underline-offset-4">
+                <Link href="/ai-digest" className="inline-block py-0.5 text-signal-blue underline underline-offset-4">
                   Past editions<span className="sr-only"> of the AI Digest</span>
                 </Link>
               </div>
@@ -622,7 +624,7 @@ export default function Home() {
             <div className="flex flex-col">
               <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-b-2 border-ink pb-2.5">
                 <h3 className="font-mono text-xs font-semibold uppercase tracking-[0.1em] text-ink">
-                  <Link href="/ucsd-ai-news" className="hover:text-signal-blue">UCSD AI Weekly</Link>
+                  <Link href="/ucsd-ai-news" className="inline-block py-1.5 hover:text-signal-blue">UCSD AI Weekly</Link>
                 </h3>
                 <span className="text-xs text-muted">Mondays · <span className="font-mono">{latestNewsletterEdition.isoDate}</span></span>
               </div>
@@ -636,16 +638,16 @@ export default function Home() {
                 ))}
               </ul>
               <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
-                <Link href={`/ucsd-ai-news/${latestNewsletterEdition.isoDate}`} className="text-signal-blue underline underline-offset-4">
+                <Link href={`/ucsd-ai-news/${latestNewsletterEdition.isoDate}`} className="inline-block py-0.5 text-signal-blue underline underline-offset-4">
                   Read the full edition<span className="sr-only"> of UC San Diego AI Weekly</span> →
                 </Link>
-                <Link href="/ucsd-ai-news" className="text-signal-blue underline underline-offset-4">
+                <Link href="/ucsd-ai-news" className="inline-block py-0.5 text-signal-blue underline underline-offset-4">
                   Past editions<span className="sr-only"> of UC San Diego AI Weekly</span>
                 </Link>
               </div>
               <p className="mt-8 text-sm leading-6 text-body">
                 Also published on{' '}
-                <a href="https://tritonai.ucsd.edu" target="_blank" rel="noopener noreferrer" className="font-semibold text-signal-blue underline underline-offset-4">tritonai.ucsd.edu ↗</a>
+                <a href="https://tritonai.ucsd.edu" target="_blank" rel="noopener noreferrer" className="inline-block py-0.5 font-semibold text-signal-blue underline underline-offset-4">tritonai.ucsd.edu ↗</a>
               </p>
             </div>
           </div>
@@ -687,7 +689,7 @@ export default function Home() {
           <div>
             <div className="mb-4 flex items-center justify-between">
               <p className="rule-label text-on-dark-muted">Writing &amp; Press</p>
-              <Link href="/media" className="text-sm font-semibold text-white underline underline-offset-4">All {mediaItems.length} appearances →</Link>
+              <Link href="/media" className="inline-block py-0.5 text-sm font-semibold text-white underline underline-offset-4">All {mediaItems.length} appearances →</Link>
             </div>
             <div className="divide-y divide-white/12 border-y border-white/12">
               {recentMedia.map((item) => {

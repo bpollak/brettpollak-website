@@ -10,7 +10,16 @@ export async function generateMetadata({ params }: { params: Promise<{ date: str
   const { date } = await params;
   const day = digestEditions.find(day => day.isoDate === date);
   if (!day) notFound();
-  return { title: `AI Digest · ${editionDate(date)}`, description: day.headlines.slice(0, 3).join('; '), alternates: { canonical: `https://brettcpollak.com/ai-digest/${date}` } };
+  const title = `AI Digest · ${editionDate(date)}`;
+  const description = day.headlines.slice(0, 3).join('; ');
+  const url = `https://brettcpollak.com/ai-digest/${date}`;
+  // Share previews use the digest's own card rather than the site-wide one.
+  const image = { url: '/ai-digest-og.png', width: 1200, height: 630, alt: 'AI Digest: the daily AI briefing for higher education technology' };
+  return {
+    title, description, alternates: { canonical: url },
+    openGraph: { title: `${title} | Brett Pollak`, description, url, siteName: 'Brett Pollak', type: 'article', publishedTime: date, images: [image] },
+    twitter: { card: 'summary_large_image', title: `${title} | Brett Pollak`, description, images: [image.url] },
+  };
 }
 export default async function DigestEdition({ params }: { params: Promise<{ date: string }> }) {
   const { date } = await params;

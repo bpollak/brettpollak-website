@@ -18,6 +18,15 @@ else publishes this site. Treat that as the fact to reason from.
 - **`npm run postbuild`** runs `scripts/emit-directory-aliases.mjs`, which writes
   each page to `<route>/index.html` as well as the flat `<route>.html` Next
   emits, so trailing-slash URLs do not 404 on Pages. Keep it wired to `build`.
+- **`npm run prebuild`** runs `scripts/generate-image-variants.mjs`. Pages has
+  no request-time image optimizer, so this writes resized WebP variants to
+  `public/img-opt/` (gitignored build output) and `lib/imageLoader.ts` maps every
+  `next/image` srcset width to one of them. Originals in `public/` are never
+  modified. `lib/imageVariantManifest.json` is committed so lint and typecheck
+  pass without a build; the build rewrites it, so adding an image needs no manual
+  step. Give each new `<Image>` a `sizes` prop, and never `w-auto` without an
+  explicit width — with a srcset the browser sizes the image from `sizes`, not
+  from the file.
 - **`public/404.html`** — Pages serves `out/404.html` for unmatched paths, so
   `app/not-found.tsx` must keep exporting to that exact filename.
 - **`public/.nojekyll`** must stay: without it Pages runs the content through
@@ -64,6 +73,12 @@ array and let the page derive everything.
   monogram tile, so skipping it never breaks the page.
 
 ### Other generated/archive pages
+
+`/ai-digest` shows the latest week of editions in full (`RECENT_EDITION_COUNT`
+in `app/ai-digest/page.tsx`) and groups everything older by month in collapsed
+sections, so the index stays a fixed length as the archive grows. Edition links
+in long lists use `prefetch={false}`; keep that, or scrolling the page fetches
+every edition.
 
 - `/ai-digest` ← `lib/weeklyAiDigestData.ts`
 - `/ucsd-ai-news` ← `lib/ucsdAiNewsletterData.ts`

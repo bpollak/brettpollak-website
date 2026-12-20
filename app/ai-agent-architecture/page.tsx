@@ -431,7 +431,7 @@ export default function AiAgentArchitecturePage() {
           </p>
         </div>
 
-        <div className="overflow-x-auto my-8 rounded-2xl border border-line bg-white/90 shadow-sm">
+        <div role="region" aria-label="Comparison table, scrolls sideways on small screens" tabIndex={0} className="scroll-region overflow-x-auto my-8 rounded-2xl border border-line bg-white/90 shadow-sm">
           <table className="min-w-full text-sm">
             <thead>
               <tr className="bg-paper border-b border-line">

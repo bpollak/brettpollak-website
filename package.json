@@ -12,6 +12,8 @@
     "clean": "node scripts/clean-generated.mjs",
     "deploy:status": "node scripts/deploy-status.mjs --fetch",
     "deploy:prompt": "node scripts/deploy-prompt.mjs",
+    "images": "node scripts/run-with-supported-node.mjs scripts/generate-image-variants.mjs",
+    "prebuild": "node scripts/run-with-supported-node.mjs scripts/generate-image-variants.mjs",
     "build": "node scripts/run-with-supported-node.mjs node_modules/next/dist/bin/next build --webpack",
     "postbuild": "node scripts/run-with-supported-node.mjs scripts/emit-directory-aliases.mjs",
     "start": "next start",
@@ -23,7 +25,7 @@
   },
   "dependencies": {
     "firebase": "^12.9.0",
-    "next": "16.1.1",
+    "next": "16.5.3",
     "react": "19.2.3",
     "react-dom": "19.2.3"
   },
@@ -33,8 +35,8 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.1.1",
-    "sharp": "^0.34.5",
+    "eslint-config-next": "16.5.3",
+    "sharp": "^0.35.6",
     "tailwindcss": "^4",
     "typescript": "5.9.3"
   }

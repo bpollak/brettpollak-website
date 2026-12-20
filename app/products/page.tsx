@@ -348,7 +348,7 @@ function ProductCard({ product, priority }: { product: Product; priority: boolea
       {"imageCaption" in product && product.imageCaption && <p className="mt-2 text-xs leading-5 text-muted">{product.imageCaption}</p>}
       <p className="mt-3 text-sm leading-6 text-muted">{product.features.join(' · ')}</p>
       <div className="mt-auto flex flex-wrap items-center gap-x-5 gap-y-2 pt-4 text-sm font-semibold">
-        <ProductLink product={product} className="text-signal-blue underline underline-offset-4">
+        <ProductLink product={product} className="inline-block py-0.5 text-signal-blue underline underline-offset-4">
           {product.cta} {isInternalProduct(product) ? '→' : '↗'}
         </ProductLink>
         {'secondaryHref' in product && product.secondaryHref ? (
@@ -412,7 +412,7 @@ function AppStoreCard({ product }: { product: Product }) {
         <p className="mt-1 text-xs text-muted">{product.status}</p>
         <p className="mt-2.5 text-[15px] leading-relaxed text-body">{product.description}</p>
         <div className="mt-auto pt-5">
-          <ProductLink product={product} className="text-sm font-semibold text-signal-blue underline underline-offset-4">{product.cta} →</ProductLink>
+          <ProductLink product={product} className="inline-block py-0.5 text-sm font-semibold text-signal-blue underline underline-offset-4">{product.cta} →</ProductLink>
         </div>
       </div>
     </article>

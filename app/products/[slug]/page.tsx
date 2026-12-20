@@ -39,10 +39,21 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
+/**
+ * Largest width an image may take without exceeding `maxHeight`, never above
+ * its own pixel width. Setting the width explicitly (rather than `w-auto` with
+ * a max-height) lets the browser reserve the box from the width/height
+ * attributes before the file arrives, so the page below does not jump.
+ */
+function fitWidth(width: number, height: number, maxHeight: number) {
+  return Math.min(width, Math.round((maxHeight * width) / height));
+}
+
 export default async function ProjectWalkthrough({ params }: Props) {
   const { slug } = await params;
   const project = projectWalkthroughs.find(item => item.slug === slug);
   if (!project) notFound();
+  const heroWidth = fitWidth(project.imageWidth, project.imageHeight, 640);
   const og = OG_IMAGES[slug] ?? OG_IMAGE_FALLBACK;
   // Structured data: the three shippable apps are CreativeWork case studies
   // referencing a SoftwareApplication; internal prototypes get plain
@@ -66,7 +77,7 @@ export default async function ProjectWalkthrough({ params }: Props) {
     <main id="main-content" tabIndex={-1} className="min-h-screen bg-paper text-ink">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <div className="mx-auto max-w-6xl px-6 py-12 md:py-20">
-        <Link href="/products" className="text-sm font-semibold text-signal-blue underline underline-offset-4">All projects</Link>
+        <Link href="/products" className="inline-block py-1 text-sm font-semibold text-signal-blue underline underline-offset-4">All projects</Link>
         <header className="mt-8 border-y border-line py-10">
           <p className="rule-label mb-5">{project.category}</p>
           <h1 className="max-w-4xl text-4xl font-medium leading-tight md:text-6xl">{project.title}</h1>
@@ -75,7 +86,7 @@ export default async function ProjectWalkthrough({ params }: Props) {
         </header>
         <figure className="border-b border-line py-10">
           <a href={project.image} target="_blank" rel="noopener noreferrer" aria-label={`Open full-size capture of ${project.title}`}>
-            <Image src={project.image} alt={project.imageAlt} width={project.imageWidth} height={project.imageHeight} className="mx-auto h-auto max-h-[640px] w-auto max-w-full border border-line object-contain" sizes="(min-width: 1024px) 1000px, 100vw" />
+            <Image src={project.image} alt={project.imageAlt} width={project.imageWidth} height={project.imageHeight} className="mx-auto h-auto border border-line" style={{ width: `min(100%, ${heroWidth}px)` }} sizes={`(min-width: 1152px) ${Math.min(heroWidth, 1104)}px, 100vw`} />
           </a>
           <figcaption className="mx-auto mt-4 max-w-3xl text-sm leading-6 text-body">{project.imageCaption}</figcaption>
         </figure>
@@ -86,7 +97,7 @@ export default async function ProjectWalkthrough({ params }: Props) {
               {project.gallery.map(shot => (
                 <figure key={shot.image} className="border border-line bg-paper-strong p-3">
                   <a href={shot.image} target="_blank" rel="noopener noreferrer" aria-label={`Open full-size ${shot.caption}`}>
-                    <Image src={shot.image} alt={shot.alt} width={shot.width} height={shot.height} className="mx-auto h-auto max-h-80 w-auto max-w-full object-contain" sizes="(min-width: 1024px) 25vw, (min-width: 640px) 45vw, 100vw" />
+                    <Image src={shot.image} alt={shot.alt} width={shot.width} height={shot.height} className="mx-auto h-auto" style={{ width: `min(100%, ${fitWidth(shot.width, shot.height, 320)}px)` }} sizes="160px" />
                   </a>
                   <figcaption className="mt-3 text-sm leading-6 text-body">{shot.caption}</figcaption>
                 </figure>
@@ -117,7 +128,7 @@ export default async function ProjectWalkthrough({ params }: Props) {
           <h2 id="status-heading" className="text-3xl font-medium">Project status and access</h2>
           <p className="mt-5 max-w-4xl leading-8 text-body">{project.boundary}</p>
           {project.publicUrl && <a href={project.publicUrl} target="_blank" rel="noopener noreferrer" className="mt-6 inline-block font-semibold text-signal-blue underline underline-offset-4">{project.publicLabel}<span className="sr-only"> (opens in a new tab)</span></a>}
-          {project.creditUrl && <p className="mt-5"><a href={project.creditUrl} target="_blank" rel="noopener noreferrer" className="font-semibold text-signal-blue underline underline-offset-4">{project.creditLabel}<span className="sr-only"> (opens in a new tab)</span></a></p>}
+          {project.creditUrl && <p className="mt-5"><a href={project.creditUrl} target="_blank" rel="noopener noreferrer" className="inline-block py-0.5 font-semibold text-signal-blue underline underline-offset-4">{project.creditLabel}<span className="sr-only"> (opens in a new tab)</span></a></p>}
         </section>
         <Link href="/products" className="mt-10 inline-block font-semibold text-signal-blue underline underline-offset-4">Explore all projects</Link>
       </div>

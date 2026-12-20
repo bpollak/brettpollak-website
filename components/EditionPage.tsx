@@ -20,7 +20,7 @@ export default function EditionPage({ kind, date, html, dates }: {
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
     <section className="page-hero">
       <div className="mx-auto max-w-4xl px-6 py-12">
-        <Link href={`/${kind}`} className="text-sm font-semibold text-signal-blue underline underline-offset-4">← All {title} editions</Link>
+        <Link href={`/${kind}`} className="inline-block py-1 text-sm font-semibold text-signal-blue underline underline-offset-4">← All {title} editions</Link>
         <p className="rule-label mt-8 mb-4">{title}</p>
         <h1 className="page-title">{editionDate(date)}</h1>
         <p className="mt-6 text-sm text-body">News and availability reflect this edition&apos;s publication date.</p>
