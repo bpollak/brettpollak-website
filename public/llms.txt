@@ -47,7 +47,7 @@ For a longer machine-readable briefing, use:
     - Pocket Relay: https://brettcpollak.com/products/pocket-relay
       - Free iPhone and iPad app for following and approving a Google Antigravity coding agent running on your own computer; version 1.3.0 live on the App Store (December 2026), works from anywhere through an end-to-end encrypted relay. Independent, not affiliated with Google. Case study with real session screens.
     - TritonAI Harness Chat: https://brettcpollak.com/products/tritonai-harness-chat
-      - iPhone app for UC San Diego employees: reach the TritonAI Harness on your Mac or PC from your phone. Version 1.6 live on the App Store.
+      - iPhone app for UC San Diego employees: reach the TritonAI Harness on your Mac or PC from your phone. Version 1.6.1 live on the App Store.
   - Cason Recruiting CRM (walkthrough): https://brettcpollak.com/products/cason-recruiting-crm
     - What a private, family-only college-recruiting workspace does (pipeline, coach and conversation logs, questionnaires, tasks), illustrated with sample data. The tool itself is invite-only.
   - Scholarship Agent (walkthrough): https://brettcpollak.com/products/cason-scholarship-agent

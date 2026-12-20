@@ -231,7 +231,7 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
     "title": "TritonAI Harness Chat",
     "group": "campus-tools",
     "category": "Mobile companion for UC San Diego staff",
-    "status": "Available on iOS · v1.6 · UC San Diego employees",
+    "status": "Available on iOS · v1.6.1 · UC San Diego employees",
     "description": "The phone side of the TritonAI Harness: UC San Diego employees ask a question or hand off a task on their iPhone, and the Harness on their Mac or PC does the work, with the answer in one running conversation. Version 1.6 adds search, project filtering, and file previews.",
     "purpose": "Staff do a lot of their work away from a desk: between meetings, on the way across campus, at the end of the day. The Harness already does real work on their computer with their files, calendar, and campus tools. The phone app gives them the same assistant on a second screen, without projects, threads, or model settings to learn.",
     "features": [
