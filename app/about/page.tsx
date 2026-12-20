@@ -69,7 +69,7 @@ const eras = [
     years: "2024 – now",
     org: "UC San Diego",
     role: "Executive Director, IT Services",
-    body: "Now infrastructure, data, and enterprise architecture, plus the AI program that grew out of a late-2023 pilot. TritonGPT runs campus-wide, mostly on university infrastructure, and the TritonAI Harness is the supported build path for campus developers. The shared platform now runs assistants for other UC locations and institutions, including UC Berkeley’s BearGPT, SCOUT at UC Merced, UC ANR, and Fairleigh Dickinson University. My current questions are adoption, governance, and how agent workflows fit campus operations.",
+    body: "Now infrastructure, data, and enterprise architecture, plus the AI program that grew out of a late-2023 pilot. TritonGPT runs campus-wide, mostly on university infrastructure, and the TritonAI Harness is the supported build path for campus developers. The shared platform now runs assistants for other UC locations and institutions, including UC Berkeley’s BearGPT, SCOUT at UC Merced, UC ANR, and Fairleigh Dickinson University. My current questions are capacity, governance, and how agent workflows fit campus operations.",
     tone: "coral" as const,
   },
 ];
@@ -209,10 +209,11 @@ export default function About() {
             <div className="border border-line bg-paper p-6">
               <h3 className="text-lg font-bold text-ink mb-4">Talks</h3>
               <p className="text-base leading-7 text-body">
-                ASU+GSV Summit 2026 on shared AI at scale, TechTalk Summits on
-                governed enterprise AI, NACUBO 2026 on the build, buy, or
-                shared-services decision, and an EDUCAUSE Member QuickTalk on
-                the next data decision for institutions.
+                ASU+GSV Summit 2026 on shared AI at scale, and again in April
+                2027. TechTalk Summits on governed enterprise AI, NACUBO 2026
+                on the build, buy, or shared-services decision, and an
+                EDUCAUSE Member QuickTalk on the next data decision for
+                institutions.
               </p>
               <Link href="/speaking" className="mt-4 inline-block text-sm font-semibold text-signal-blue underline underline-offset-4">
                 Speaking page
