@@ -70,7 +70,7 @@ export default function DemoPlayer({ demos }: { demos: Demo[] }) {
             poster={demo.poster}
             aria-label={`${demo.title} demo video`}
           >
-            <source src={demo.src} />
+            <source src={demo.src} type="video/mp4" />
             Your browser does not support the video tag.
           </video>
         </div>

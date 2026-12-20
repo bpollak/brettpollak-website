@@ -268,7 +268,7 @@ export default function CasonRecruitingCrmPage() {
           wide
         >
           <Frame label="Contacts">
-            <div className="overflow-x-auto">
+            <div role="region" aria-label="Contacts table, scrolls sideways on small screens" tabIndex={0} className="scroll-region overflow-x-auto">
               <table className="w-full min-w-[40rem] border-collapse text-left text-sm">
                 <thead>
                   <tr className="border-b border-line text-xs uppercase tracking-wide text-body">

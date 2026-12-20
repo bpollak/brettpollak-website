@@ -1,5 +1,5 @@
 import { Suspense } from 'react';
-import ContactForm from '@/components/ContactForm';
+import ContactForm, { ContactFormFields } from '@/components/ContactForm';
 
 export default function ContactContent() {
   return (
@@ -25,7 +25,10 @@ export default function ContactContent() {
             {/* Contact Form */}
             <div className="flex">
               <div className="flex-1">
-                <Suspense fallback={<p>Loading contact form…</p>}><ContactForm /></Suspense>
+                {/* The fallback is the form itself (no topic preselected), so the static
+                    HTML already holds its full height and nothing below it shifts
+                    when the query-string-aware version takes over. */}
+                <Suspense fallback={<ContactFormFields initialSubject="" />}><ContactForm /></Suspense>
               </div>
             </div>
 

@@ -27,6 +27,9 @@ jobs:
       - name: Lint and typecheck
         run: npm run check
 
+      - name: Unit tests
+        run: node --test tests/reading.test.mjs
+
       - name: Build
         run: npm run build
         env:

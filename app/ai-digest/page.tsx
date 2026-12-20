@@ -5,6 +5,7 @@ import { digestEditions, editionDate } from '@/lib/editions';
 import { weeklyAiDigestData } from '@/lib/weeklyAiDigestData';
 import { DIGEST_TAGS } from '@/lib/digestTags';
 import SubscribeForm from '@/components/ai-digest/SubscribeForm';
+import HashDetails from '@/components/HashDetails';
 
 export const metadata: Metadata = {
   title: 'AI Digest — Curated AI Developments',
@@ -37,6 +38,22 @@ export const metadata: Metadata = {
     images: ['/ai-digest-og.png'],
   },
 };
+
+// The index shows the latest week in full; everything older collapses
+// into a by-month archive so the page stays a fixed length however long the
+// archive grows. Every edition keeps its own dated page and stays linked here.
+const RECENT_EDITION_COUNT = 7;
+const recentEditions = digestEditions.slice(0, RECENT_EDITION_COUNT);
+const olderEditions = digestEditions.slice(RECENT_EDITION_COUNT);
+const archiveMonths = [...olderEditions.reduce((months, edition) => {
+  const key = edition.isoDate.slice(0, 7);
+  months.set(key, [...(months.get(key) ?? []), edition]);
+  return months;
+}, new Map<string, typeof olderEditions>())].map(([key, editions]) => ({
+  key,
+  label: new Date(`${key}-01T12:00:00Z`).toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' }),
+  editions,
+}));
 
 export default function AiDigestPage() {
   return <main className="page-shell" id="main-content" tabIndex={-1}>
@@ -76,22 +93,32 @@ export default function AiDigestPage() {
       <h2 className="mb-6 text-3xl font-medium">Browse by topic</h2>
       <div className="flex flex-wrap gap-2">
         {DIGEST_TAGS.map(tag => (
-          <Link key={tag.slug} href={`/ai-digest/tag/${tag.slug}`} className="rounded-full border border-line bg-white px-4 py-1.5 text-sm font-medium text-body transition-colors hover:border-signal-blue hover:text-ink">{tag.label}</Link>
+          <Link key={tag.slug} href={`/ai-digest/tag/${tag.slug}`} prefetch={false} className="rounded-full border border-line bg-white px-4 py-1.5 text-sm font-medium text-body transition-colors hover:border-signal-blue hover:text-ink">{tag.label}</Link>
         ))}
       </div>
     </section>
     <section className="mx-auto max-w-6xl px-6 py-10">
-      <h2 className="mb-6 text-3xl font-medium">Browse editions</h2>
-      <div className="space-y-5">{digestEditions.map(day => <article id={day.isoDate} key={day.isoDate} className="editorial-panel p-6 md:p-8">
+      <h2 className="mb-6 text-3xl font-medium">Recent editions</h2>
+      <div className="space-y-5">{recentEditions.map(day => <article id={day.isoDate} key={day.isoDate} className="editorial-panel scroll-mt-24 p-6 md:p-8">
         <div className="flex flex-wrap items-baseline justify-between gap-3">
-          <h3 className="text-2xl font-medium"><Link href={`/ai-digest/${day.isoDate}`} className="text-signal-blue underline underline-offset-4">{editionDate(day.isoDate)}</Link></h3>
+          <h3 className="text-2xl font-medium"><Link href={`/ai-digest/${day.isoDate}`} prefetch={false} className="text-signal-blue underline underline-offset-4">{editionDate(day.isoDate)}</Link></h3>
           <p className="text-sm text-muted">Headlines: {day.headlines.length}</p>
         </div>
         <ul className="mt-5 list-disc space-y-2 pl-5 text-body">{day.headlines.slice(0, 3).map(headline => <li key={headline} className="leading-7">{headline}</li>)}</ul>
-        {day.headlines.length > 3 && <details className="mt-4"><summary className="cursor-pointer text-sm font-semibold text-signal-blue">More headlines ({day.headlines.length - 3})</summary><ul className="mt-3 list-disc space-y-2 pl-5 text-body">{day.headlines.slice(3).map(headline => <li key={headline}>{headline}</li>)}</ul></details>}
-        <Link href={`/ai-digest/${day.isoDate}`} className="button-secondary mt-5">Read edition<span className="sr-only"> for {editionDate(day.isoDate)}</span></Link>
+        {day.headlines.length > 3 && <details className="mt-4"><summary className="cursor-pointer py-1 text-sm font-semibold text-signal-blue">More headlines ({day.headlines.length - 3})</summary><ul className="mt-3 list-disc space-y-2 pl-5 text-body">{day.headlines.slice(3).map(headline => <li key={headline}>{headline}</li>)}</ul></details>}
+        <Link href={`/ai-digest/${day.isoDate}`} prefetch={false} className="button-secondary mt-5">Read edition<span className="sr-only"> for {editionDate(day.isoDate)}</span></Link>
       </article>)}</div>
     </section>
+    {archiveMonths.length > 0 && <section id="archive" className="mx-auto max-w-6xl px-6 py-10">
+      <h2 className="mb-3 text-3xl font-medium">Earlier editions</h2>
+      <p className="mb-6 max-w-3xl leading-7 text-body">{olderEditions.length} earlier editions, grouped by month. Each date opens that morning&apos;s full briefing.</p>
+      <div className="space-y-3">{archiveMonths.map(month => <HashDetails key={month.key} id={`archive-${month.key}`} label={`${month.label} · ${month.editions.length} ${month.editions.length === 1 ? 'edition' : 'editions'}`}>
+        <ul className="divide-y divide-line">{month.editions.map(day => <li key={day.isoDate} id={day.isoDate} className="scroll-mt-24 py-3 first:pt-0 last:pb-0">
+          <Link href={`/ai-digest/${day.isoDate}`} prefetch={false} className="inline-block py-0.5 font-semibold text-signal-blue underline underline-offset-4">{editionDate(day.isoDate)}</Link>
+          {day.headlines[0] && <p className="mt-1 text-sm leading-6 text-body">{day.headlines[0]}{day.headlines.length > 1 ? ` · and ${day.headlines.length - 1} more` : ''}</p>}
+        </li>)}</ul>
+      </HashDetails>)}</div>
+    </section>}
     <section aria-label="Related" className="mx-auto max-w-6xl px-6 pb-16">
       <p className="rule-label mb-4">The campus side of this</p>
       <p className="leading-7 text-body">

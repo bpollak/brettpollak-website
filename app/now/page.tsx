@@ -4,13 +4,13 @@ import { currentNow } from '@/lib/nowData';
 export const metadata: Metadata = {
   title: 'Now',
   description:
-    "Current work and project notes from Brett Pollak. Refreshed weekly.",
+    "What Brett Pollak is working on now: TritonAI and campus technology at UC San Diego, independent app releases, and project notes. Refreshed weekly.",
   alternates: {
     canonical: 'https://brettcpollak.com/now',
   },
   openGraph: {
     title: 'Now | Brett Pollak',
-    description: "Current work and project notes from Brett Pollak. Refreshed weekly.",
+    description: "What Brett Pollak is working on now: TritonAI and campus technology at UC San Diego, independent app releases, and project notes. Refreshed weekly.",
     url: 'https://brettcpollak.com/now',
     siteName: 'Brett Pollak',
     type: 'article',
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Now | Brett Pollak',
-    description: "Current work and project notes from Brett Pollak. Refreshed weekly.",
+    description: "What Brett Pollak is working on now: TritonAI and campus technology at UC San Diego, independent app releases, and project notes. Refreshed weekly.",
     images: ['/now-og.png'],
   },
 };

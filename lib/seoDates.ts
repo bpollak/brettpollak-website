@@ -27,7 +27,7 @@ export const SITE_URL = "https://brettcpollak.com";
  */
 export const staticPageDates: Record<string, string> = {
   ...Object.fromEntries(projectWalkthroughs.map(project => [`/products/${project.slug}`, "2026-09-07"])),
-  "/": "2026-12-17",  // Project link and Steel City Public Crew
+  "/": "2026-12-20",  // Shorter search title; Harness Chat panel compact on phones
   "/work": "2026-12-17",  // November Gateway usage report
   "/about": "2026-12-13",  // Peer platform list now names UC ANR alongside BearGPT, SCOUT, FredGPT
   "/tritongpt": "2026-12-17",  // Harness and Gateway, workshop exercise and usage figures
@@ -44,7 +44,7 @@ export const staticPageDates: Record<string, string> = {
   "/linkedin": "2026-10-26",  // title
   "/tritonai-meeting-scheduler": "2026-10-04",
   "/sent-using-tritonai": "2026-10-02",
-  "/contact": "2026-11-24",  // Pocket Relay in app feedback topic
+  "/contact": "2026-12-20",  // Fuller search description
   "/products/horse-racing-companion": "2026-12-16",  // 2026 season complete: 54 of 113 (47.8%) Bing Crosby, 45 of 103 (43.7%) summer
   "/products/steel-city-gameday": "2026-12-17",  // Clarify how to join public and private Crews
   "/products/tritonai-dictation": "2026-12-16",  // new walkthrough: desktop pilot for Mac and Windows

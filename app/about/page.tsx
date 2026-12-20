@@ -186,7 +186,7 @@ export default function About() {
                 Forbes, CIO.com, EdTech Magazine, EDUCAUSE Review, and
                 CalMatters.
               </p>
-              <Link href="/media" className="mt-4 inline-block text-sm font-semibold text-signal-blue underline underline-offset-4">
+              <Link href="/media" className="mt-4 inline-block py-0.5 text-sm font-semibold text-signal-blue underline underline-offset-4">
                 Full media index
               </Link>
             </div>
@@ -198,10 +198,10 @@ export default function About() {
                 campus responsive redesign.
               </p>
               <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
-                <Link href="/ai-digest" className="text-sm font-semibold text-signal-blue underline underline-offset-4">
+                <Link href="/ai-digest" className="inline-block py-0.5 text-sm font-semibold text-signal-blue underline underline-offset-4">
                   Daily AI Digest
                 </Link>
-                <Link href="/media" className="text-sm font-semibold text-signal-blue underline underline-offset-4">
+                <Link href="/media" className="inline-block py-0.5 text-sm font-semibold text-signal-blue underline underline-offset-4">
                   Published articles
                 </Link>
               </div>
@@ -236,7 +236,7 @@ export default function About() {
             instinct as the day job, smaller blast radius: build it, ship it,
             keep it honest.
           </p>
-          <Link href="/products" className="mt-5 inline-block text-sm font-semibold text-signal-blue underline underline-offset-4">
+          <Link href="/products" className="mt-5 inline-block py-0.5 text-sm font-semibold text-signal-blue underline underline-offset-4">
             The project case studies
           </Link>
         </div>

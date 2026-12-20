@@ -16,7 +16,13 @@ const STEPS = [
   { title: 'You stay in charge', note: 'Approve steps when asked; drafts come back for you to send.' },
 ];
 
-export default function HarnessChatSpotlight({ headingLevel = 'h2' }: { headingLevel?: 'h2' | 'h3' }) {
+/**
+ * `compactOnMobile` drops the three-step list and the phone screens below the
+ * `sm` breakpoint. The homepage uses it: the same panel leads /products in
+ * full, one tap away, and on a phone the two blocks added about 700px ahead
+ * of the apps the hero promises.
+ */
+export default function HarnessChatSpotlight({ headingLevel = 'h2', compactOnMobile = false }: { headingLevel?: 'h2' | 'h3'; compactOnMobile?: boolean }) {
   const project = projectWalkthroughs.find(item => item.slug === SLUG);
   if (!project) return null;
   const Heading = headingLevel;
@@ -40,7 +46,7 @@ export default function HarnessChatSpotlight({ headingLevel = 'h2' }: { headingL
             back to your phone in one running conversation.
           </p>
 
-          <ol className="mt-7 grid gap-px overflow-hidden rounded-sm border border-white/15 bg-white/15 sm:grid-cols-3">
+          <ol className={`mt-7 gap-px overflow-hidden rounded-sm border border-white/15 bg-white/15 sm:grid sm:grid-cols-3 ${compactOnMobile ? 'hidden' : 'grid'}`}>
             {STEPS.map((step, index) => (
               <li key={step.title} className="bg-ink p-4">
                 <span className="font-mono text-xs text-signal-gold-lift">{String(index + 1).padStart(2, '0')}</span>
@@ -68,8 +74,9 @@ export default function HarnessChatSpotlight({ headingLevel = 'h2' }: { headingL
           </p>
         </div>
 
-        {/* Phone screens: a swipeable row on small screens, three across from sm up. */}
-        <ul className="-mx-6 flex snap-x snap-mandatory gap-4 overflow-x-auto px-6 pb-2 sm:mx-0 sm:grid sm:grid-cols-3 sm:overflow-visible sm:px-0 sm:pb-0"
+        {/* Phone screens: a swipeable row on small screens, three across from sm up.
+            Focusable so keyboard users can scroll the row with the arrow keys. */}
+        <ul tabIndex={0} className={`scroll-region -mx-6 snap-x snap-mandatory gap-4 overflow-x-auto px-6 pb-2 sm:mx-0 sm:grid sm:grid-cols-3 sm:overflow-visible sm:px-0 sm:pb-0 ${compactOnMobile ? 'hidden' : 'flex'}`}
           aria-label="TritonAI Harness Chat screens from the built-in demo">
           {screens.map((screen, index) => (
             <li key={screen.image} className={`w-[58%] shrink-0 snap-center sm:w-auto ${index === 1 ? 'sm:-translate-y-4' : 'sm:translate-y-3'}`}>

@@ -126,32 +126,36 @@ const OFFERINGS: { title: string; body: string; href: string; icon: keyof typeof
   },
 ];
 
+// Self-hosted in public/tritonai/demos (1600px H.264, no audio) so the page
+// does not depend on another deployment staying up.
 const DEMOS: Demo[] = [
   {
     title: 'UC San Diego Assistant',
     tag: 'Campus answers',
     description: 'Answers campus policy and service questions from curated department knowledge.',
-    src: 'https://tritongpt-deck.vercel.app/media/media1.mov',
-    poster: 'https://tritongpt-deck.vercel.app/media/image36.png',
+    src: '/tritonai/demos/ucsd-assistant.mp4',
+    poster: '/tritonai/demos/ucsd-assistant-poster.jpg',
   },
   {
     title: 'Contract Reviewer',
     tag: 'In production',
     description: 'Reviews NDAs and contracts from a monitored inbox and redlines them against UC terms and legal positions.',
-    src: 'https://tritongpt-deck.vercel.app/media/media7.mp4',
-    poster: 'https://tritongpt-deck.vercel.app/media/image47.png',
+    src: '/tritonai/demos/contract-reviewer.mp4',
+    poster: '/tritonai/demos/contract-reviewer-poster.jpg',
   },
   {
     title: 'Job Description Helper',
     tag: 'HR drafting',
     description: 'Helps HR and hiring managers draft clear, compliant job descriptions in minutes.',
-    src: 'https://tritongpt-deck.vercel.app/media/media4.mov',
+    src: '/tritonai/demos/job-description-helper.mp4',
+    poster: '/tritonai/demos/job-description-helper-poster.jpg',
   },
   {
     title: 'Fund Manager Coach',
     tag: 'Research finance',
     description: 'Guides fund managers on compliance, allowable expenses, and spending restrictions.',
-    src: 'https://tritongpt-deck.vercel.app/media/media3.mov',
+    src: '/tritonai/demos/fund-manager-coach.mp4',
+    poster: '/tritonai/demos/fund-manager-coach-poster.jpg',
   },
 ];
 
@@ -401,7 +405,7 @@ export default function TritonGPTContent() {
             },
           ].map(group => (
             <div key={group.name} className="py-7 first:border-b first:border-line lg:first:border-b-0 lg:first:border-r lg:first:pr-8 lg:last:pl-8">
-              <a href={group.source} className="inline-flex flex-wrap items-baseline gap-x-3 text-sm text-signal-blue underline-offset-4 hover:underline">
+              <a href={group.source} className="inline-flex min-h-6 flex-wrap items-center gap-x-3 text-sm text-signal-blue underline-offset-4 hover:underline">
                 <strong>{group.name} usage ↗</strong><span className="text-muted">{group.period}</span>
               </a>
               <dl className={`mt-5 grid gap-4 ${group.name === 'Gateway' ? 'grid-cols-2 sm:grid-cols-3' : 'grid-cols-2'}`}>
@@ -442,14 +446,14 @@ export default function TritonGPTContent() {
               <div className="relative mb-5 aspect-[1.8] overflow-hidden rounded-lg border border-line bg-[#dfedf4]">
                 {item.visual === 'plugins' ? (
                   <Image src="/tritonai/harness-0.4.3-plugins.png" width={2120} height={1360} alt="Harness 0.4.3 plugin settings for GitHub, Google Workspace and Microsoft 365."
-                    className="absolute top-[-69%] left-[-43%] w-[151%] max-w-none" />
+                    className="absolute top-[-69%] left-[-43%] w-[151%] max-w-none" sizes="(min-width: 768px) 600px, 150vw" />
                 ) : item.visual === 'voice' ? (
-                  <Image src="/tritonai-dictation-social.webp" alt="TritonAI Dictation showing a recording and the resulting transcript." fill className="object-cover" />
+                  <Image src="/tritonai-dictation-social.webp" alt="TritonAI Dictation showing a recording and the resulting transcript." fill className="object-cover" sizes="(min-width: 768px) 400px, 100vw" />
                 ) : (
                   <div className="flex h-full items-start justify-center gap-[4%] bg-gradient-to-r from-[#e1f2f6] to-[#fff2c8] pt-[4%]">
                     {['pocket', 'draft'].map((screen, index) => (
                       <div key={screen} className="relative w-[42%] overflow-hidden rounded-t-lg shadow-lg">
-                        <Image src={`/harness-chat-${screen}.jpg`} width={1242} height={2688} alt={index ? 'Harness Chat showing an email draft on an iPhone.' : 'Harness Chat home screen.'} className="mt-[-38%] w-full" />
+                        <Image src={`/harness-chat-${screen}.jpg`} width={1242} height={2688} alt={index ? 'Harness Chat showing an email draft on an iPhone.' : 'Harness Chat home screen.'} className="mt-[-38%] w-full" sizes="170px" />
                       </div>
                     ))}
                   </div>
@@ -458,7 +462,7 @@ export default function TritonGPTContent() {
               <p className="font-mono text-xs uppercase tracking-wider text-signal-blue">{item.label}</p>
               <h3 className="mt-3 font-[family-name:var(--font-display)] text-[1.75rem] leading-tight">{item.name}</h3>
               <p className="mt-2 flex-1 text-[15px] leading-6 text-body">{item.body}</p>
-              <a className="mt-4 font-semibold text-signal-blue underline-offset-4 hover:underline" href={item.href}>{item.link} ↗</a>
+              <a className="mt-4 inline-block self-start py-0.5 font-semibold text-signal-blue underline-offset-4 hover:underline" href={item.href}>{item.link} ↗</a>
             </article>
           ))}
         </div>
@@ -479,9 +483,9 @@ export default function TritonGPTContent() {
                 Open the folder in the Harness and ask it to turn the survey into an Excel dashboard. Check how it handled the four people who skipped the room rating.
               </p>
               <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-signal-blue">
-                <a className="hover:underline" href="https://tritonai.ucsd.edu/developer-apis/start.html#harness">Install Harness ↗</a>
-                <a className="hover:underline" href="https://tritonai.ucsd.edu/training/harness/">Find the sample files ↗</a>
-                <a className="hover:underline" href="https://tritonai.ucsd.edu/skills/index.html">Browse skills ↗</a>
+                <a className="inline-block py-0.5 hover:underline" href="https://tritonai.ucsd.edu/developer-apis/start.html#harness">Install Harness ↗</a>
+                <a className="inline-block py-0.5 hover:underline" href="https://tritonai.ucsd.edu/training/harness/">Find the sample files ↗</a>
+                <a className="inline-block py-0.5 hover:underline" href="https://tritonai.ucsd.edu/skills/index.html">Browse skills ↗</a>
               </div>
             </div>
             <div className="rounded-lg border border-line bg-paper-strong p-6">
@@ -591,7 +595,7 @@ export default function TritonGPTContent() {
             </p>
             <a className="mt-4 inline-block font-semibold text-signal-blue underline-offset-4 hover:underline" href="https://blink.ucsd.edu/travel/index.html">Try Ask TritonGPT on Blink ↗</a>
           </div>
-          <Image src="/tritonai/blink-travel-assistant.jpg" width={2130} height={1208}
+          <Image src="/tritonai/blink-travel-assistant.jpg" width={2130} height={1208} sizes="(min-width: 768px) 50vw, 100vw"
             className="w-full border-t border-line md:border-t-0 md:border-l"
             alt="UC San Diego Assistant open alongside Blink’s Travel and Entertainment page." />
         </div>

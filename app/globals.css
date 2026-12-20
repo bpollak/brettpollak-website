@@ -558,6 +558,14 @@ html {
   outline: 2px solid var(--signal-blue);
   outline-offset: 4px;
 }
+
+/* Sideways-scrolling regions take keyboard focus (arrow keys scroll them), so
+   they need the same visible focus treatment as links and buttons. */
+.scroll-region:focus-visible {
+  outline: 2px solid var(--signal-blue);
+  /* Inset: these sit inside overflow-hidden frames that would clip an outer ring. */
+  outline-offset: -2px;
+}
 :where(section[id], article[id], details[id], h2[id], h3[id]) {
   scroll-margin-top: 7rem;
 }
