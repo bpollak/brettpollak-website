@@ -681,5 +681,128 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
     "boundary": "UC San Diego Next is a prototype in TestFlight testing. It uses sample student records and transactions, not live student data. The companion web portal is available at the demo link. The voice assistant provides informational answers only. Live integration and release readiness are still in progress.",
     "publicUrl": "https://ucsd-student-experience.vercel.app/",
     "publicLabel": "Open the sample-data web demo"
+  },
+  {
+    "slug": "wolf-creek-ski-guide",
+    "image": "/wolf-creek-ski-guide-social.webp",
+    "imageAlt": "Wolf Creek Ski Guide social card: a skier in a red jacket turns through powder in the trees beneath the words Colorado / The San Juans, Wolf Creek.",
+    "imageCaption": "Social card from wolfcreekskiguide.com. The app screens below come from the app site's own preview captures, taken with sample conditions.",
+    "imageWidth": 1200,
+    "imageHeight": 630,
+    "title": "Wolf Creek Ski Guide",
+    "group": "personal-apps",
+    "category": "Ski-day guide",
+    "status": "In App Review · v1.0",
+    "description": "An independent iPhone and Apple Watch guide to Wolf Creek Ski Area in Colorado: check the drive over US 160, compare snow and grooming, preview four runs in 3D, and record your ski day. Version 1.0 is in App Review.",
+    "purpose": "Wolf Creek starts at the pass: whether the day happens depends on US 160, and once you are on the mountain the snow report, lifts, and grooming notices are spread across several places. This guide puts the drive, the mountain, and your own runs in one app that keeps working when service drops.",
+    "features": [
+      "Drive the pass: US 160 road reports, restrictions, and scheduled work from COtrip, with optional closure and chain alerts for either approach",
+      "Snow and weather: new snowfall, base and summit depths, a short forecast, and base, summit, and lift-line cameras",
+      "Terrain: lifts and groomed runs by difficulty, with lift colors only when a report named that lift in the last two hours",
+      "First Descent: preview four runs in 3D as a skier or snowboarder, offline",
+      "My Day: runs, vertical drop, and distance on iPhone and a paired Apple Watch, with GPS samples staying on the phone",
+      "Trip details: ticket estimates, Local Appreciation dates, food, lessons, rentals, Nordic trails, meeting spots, and your parking row",
+      "Offline maps and the latest report for areas with limited service"
+    ],
+    "steps": [
+      [
+        "Plan the drive",
+        "Choose Pagosa Springs or South Fork and set a time to be ready to ski. The planner checks your direction on US 160, shows COtrip road reports, restrictions, and scheduled work, and can alert you to closures and chain requirements."
+      ],
+      [
+        "Check the mountain",
+        "See new snowfall, base and summit depths, the forecast for the next few hours, and the cameras. Open an area to explore its lifts and filter groomed runs by difficulty."
+      ],
+      [
+        "Record your day",
+        "Start My Day to estimate runs, vertical drop, and distance. Progress shows on the Lock Screen or a paired Apple Watch, and you can save a meeting spot and your parking row before you split up."
+      ]
+    ],
+    "boundary": "Wolf Creek Ski Guide is an independent app and is not affiliated with Wolf Creek Ski Area or the Colorado Department of Transportation. Version 1.0 was submitted to the App Store for review on December 20, 2026 and is planned to be free in the U.S. only, with no account, subscription, or ads. Conditions change quickly: check report times, posted signs, and ski patrol instructions, and check the official road report before you drive. Guest reports are unverified, and the run previews are for orientation only.",
+    "publicUrl": "https://wolfcreekskiguide.com/",
+    "publicLabel": "Visit the app's website",
+    "gallery": [
+      {
+        "image": "/wolf-creek-ski-guide-drive.webp",
+        "alt": "Wolf Creek Ski Guide Getting there screen showing the pass observation, COtrip road surface from Pagosa Springs, and scheduled work",
+        "width": 600,
+        "height": 1306,
+        "caption": "Getting there: COtrip conditions for your side of US 160, with the pass observation and a morning briefing."
+      },
+      {
+        "image": "/wolf-creek-ski-guide-first-descent.webp",
+        "alt": "Wolf Creek Ski Guide First Descent 3D preview of the Looky Loo run from a snowboarder's view",
+        "width": 600,
+        "height": 1304,
+        "caption": "First Descent: preview four runs in 3D as a skier or snowboarder, offline."
+      },
+      {
+        "image": "/wolf-creek-ski-guide-powder.webp",
+        "alt": "Wolf Creek Ski Guide Powder Window showing forecast snow by time of day beside a winter weather advisory",
+        "width": 600,
+        "height": 1305,
+        "caption": "Powder Window: forecast snow by time of day and elevation, with weather by the hour."
+      },
+      {
+        "image": "/wolf-creek-ski-guide-watch.webp",
+        "alt": "Wolf Creek Ski Guide on Apple Watch showing six runs, 6,043 feet of vertical, and base conditions",
+        "width": 416,
+        "height": 496,
+        "caption": "Apple Watch: runs, vertical, and base conditions during the day, synced from the paired iPhone."
+      }
+    ]
+  },
+  {
+    "slug": "immerse",
+    "image": "/immerse-scene.webp",
+    "imageAlt": "Immerse live scene: an Order at the café conversation in Ciudad de México, with the spoken exchange in Spanish and the Live indicator.",
+    "imageCaption": "Immerse in the iOS simulator: an Order at the café scene in Mexico City, with the app's sample session.",
+    "imageWidth": 598,
+    "imageHeight": 1300,
+    "title": "Immerse",
+    "group": "personal-apps",
+    "category": "Language immersion",
+    "status": "TestFlight · v0.2.0",
+    "description": "A voice-immersion iPhone app for learning a language by living through it: live voice scenes in a foreign city — a café, a pharmacy, an apartment viewing — spoken in the target language, with corrections after the scene. In internal TestFlight.",
+    "purpose": "Language apps teach vocabulary; a trip asks for a conversation. Immerse drops you into the everyday scenes of a city and has you talk your way through them by voice, with a short recap of what worked and what to say better next time.",
+    "features": [
+      "Live voice scenes: order at the café, shop at the market, visit the pharmacy, dinner out, take a taxi, view an apartment, and more",
+      "Eight languages, each set in a city: Spanish in Mexico City, French in Lyon, Italian in Bologna, German in Berlin, Portuguese in São Paulo, Japanese in Osaka, Korean in Seoul, Mandarin in Taipei",
+      "A four-minute placement chat that finds your level",
+      "Scene recaps: what worked, what to say better next time, and the phrases you heard",
+      "English on request: ask aloud what was said and the character repeats it in English, then the target language",
+      "Guided sessions work by ear with minimal screen use, including with the screen locked"
+    ],
+    "steps": [
+      [
+        "Pick a city",
+        "Choose the language you are working on and the city it is set in, or take the placement chat first to find your level."
+      ],
+      [
+        "Talk your way through a scene",
+        "Start a scene and speak out loud. The character answers in the target language, and the scene ends on its own — or say that you want to stop."
+      ],
+      [
+        "Review after the scene",
+        "See what worked, what to say better next time, and the phrases you heard, then run the scene again."
+      ]
+    ],
+    "boundary": "Immerse is a personal app in internal TestFlight testing on iOS and is not on the App Store. Voice sessions use Google's Gemini Live model through a Cloudflare Worker that holds the API key and mints single-use session tokens. App Store readiness and on-device testing are still in progress.",
+    "gallery": [
+      {
+        "image": "/immerse-city.webp",
+        "alt": "Immerse city screen for Ciudad de México: the placement chat and scenes including Order at the café, Shop at the market, and At the pharmacy",
+        "width": 598,
+        "height": 1300,
+        "caption": "A city: the placement chat and scenes by CEFR level."
+      },
+      {
+        "image": "/immerse-feedback.webp",
+        "alt": "Immerse scene recap: what worked, say it better next time, phrases you heard, and a level up from A1 to A2",
+        "width": 598,
+        "height": 1300,
+        "caption": "After the scene: what worked, what to say better next time, and the phrases you heard."
+      }
+    ]
   }
 ];

@@ -137,7 +137,7 @@ Best for articles, interviews, awards, whitepapers, speaking records, and extern
 
 URL: ${SITE_URL}/products
 
-Best for web and mobile apps, including Resolution Companion, Horse Racing Companion, Steel City Gameday, Pocket Relay, Rock Hill Property Radar, TritonAI Token Budget Planner, PDF Accessibility Remediator, BioBib Formatter, AI Use Case Meeting, and Dissertation Formatting Agent. The budget planner uses a July 2026 baseline and presents planning estimates.
+Best for web and mobile apps, including Resolution Companion, Horse Racing Companion, Steel City Gameday, Pocket Relay, Wolf Creek Ski Guide, Immerse, Rock Hill Property Radar, TritonAI Token Budget Planner, PDF Accessibility Remediator, BioBib Formatter, AI Use Case Meeting, and Dissertation Formatting Agent. The budget planner uses a July 2026 baseline and presents planning estimates.
 
 ${projectWalkthroughs.map(project => `- ${project.title} (${SITE_URL}/products/${project.slug}): ${project.description} Status: ${project.status}. ${project.boundary}`).join("\n")}
 
@@ -187,6 +187,8 @@ Best for connecting with Brett Pollak about AI, digital services, institutional 
 - "Horse Racing Companion" or "horse racing picks app" -> the Horse Racing Companion case study (Products).
 - "Steel City Gameday" or "Steelers gameday app" -> the Steel City Gameday case study (Products).
 - "Pocket Relay" or "Antigravity iPhone app" -> the Pocket Relay case study (Products).
+- "Wolf Creek Ski Guide" or "Wolf Creek ski app" -> the Wolf Creek Ski Guide case study (Products).
+- "Immerse" or "language immersion iPhone app" -> the Immerse case study (Products).
 - "Current AI news for higher education" -> AI Digest, UC San Diego AI Weekly.
 - "AI newsletter for higher education leaders" -> AI Digest.
 

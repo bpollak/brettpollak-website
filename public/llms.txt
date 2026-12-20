@@ -116,3 +116,5 @@ The site is static HTML with public pages listed in the sitemap. Public content 
 - ReviewDraft: https://brettcpollak.com/products/reviewdraft — Local prototype · walkthrough
 - TritonAI Dictation: https://brettcpollak.com/products/tritonai-dictation — Desktop pilot · Mac and Windows. System-wide speech-to-text for campus work, distributed through the TritonAI Harness.
 - UC San Diego Next: https://brettcpollak.com/products/uc-san-diego-next — Prototype · TestFlight testing. Student-experience mobile app with a voice assistant and live campus data.
+- Wolf Creek Ski Guide: https://brettcpollak.com/products/wolf-creek-ski-guide — In App Review · v1.0. Independent iPhone and Apple Watch guide to Wolf Creek Ski Area, Colorado: US 160 driving conditions, snow and grooming, 3D run previews, and ski-day tracking.
+- Immerse: https://brettcpollak.com/products/immerse — TestFlight · v0.2.0. Voice-immersion iPhone language app: live role-play scenes in a city, spoken in the target language, with a recap after each scene.

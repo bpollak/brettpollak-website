@@ -32,7 +32,7 @@ export const staticPageDates: Record<string, string> = {
   "/about": "2026-12-13",  // Peer platform list now names UC ANR alongside BearGPT, SCOUT, FredGPT
   "/tritongpt": "2026-12-17",  // Harness and Gateway, workshop exercise and usage figures
   "/speaking": "2026-11-20",  // refreshed bio, 2026 topics, May 2026 UC AI Council featured session
-  "/products": "2026-12-17",  // Steel City Gameday public and private chat
+  "/products": "2026-12-20",  // Added Wolf Creek Ski Guide and Immerse walkthroughs
   "/products/resolution-companion": "2026-11-29",  // version 1.7.0 live on the App Store
   "/products/tritonai-harness-chat": "2026-12-16",  // v1.6: search, project filtering, file previews; promoted to campus-tools
   "/products/pocket-relay": "2026-12-13",  // Pocket Relay 1.3.0: rebuilt chat, voice mode, encrypted relay
@@ -49,6 +49,8 @@ export const staticPageDates: Record<string, string> = {
   "/products/steel-city-gameday": "2026-12-17",  // Clarify how to join public and private Crews
   "/products/tritonai-dictation": "2026-12-16",  // new walkthrough: desktop pilot for Mac and Windows
   "/products/uc-san-diego-next": "2026-12-16",  // new walkthrough: student-experience prototype
+  "/products/wolf-creek-ski-guide": "2026-12-20",  // new walkthrough: v1.0 in App Review
+  "/products/immerse": "2026-12-20",  // new walkthrough: internal TestFlight
 };
 
 /** First-published dates for long-form pages that carry Article JSON-LD. */

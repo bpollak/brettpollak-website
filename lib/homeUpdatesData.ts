@@ -35,7 +35,7 @@ export type HomeUpdatesData = {
 };
 
 export const homeUpdates: HomeUpdatesData = {
-  lastUpdated: '2026-12-17',
+  lastUpdated: '2026-12-20',
   updates: [
     // ── UC San Diego work ─────────────────────────────────────────────
     {
@@ -62,11 +62,11 @@ export const homeUpdates: HomeUpdatesData = {
 
     // ── Personal work ─────────────────────────────────────────────────
     {
-      date: '2026-11-24',
+      date: '2026-12-20',
       area: 'personal',
-      text: 'Pocket Relay 1.0 live on the App Store',
-      note: 'A free iPhone and iPad app for following your coding agent in Google Antigravity and approving its actions from anywhere.',
-      href: 'https://pocketrelay.app/',
+      text: 'Wolf Creek Ski Guide submitted to the App Store',
+      note: 'An independent iPhone and Apple Watch guide to Wolf Creek Ski Area, Colorado: US 160 driving conditions, snow and grooming, 3D run previews, and ski-day tracking.',
+      href: 'https://wolfcreekskiguide.com/',
     },
     {
       date: '2026-11-28',
