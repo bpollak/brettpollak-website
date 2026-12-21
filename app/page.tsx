@@ -141,7 +141,7 @@ const featuredApps = [
     title: 'Resolution Companion',
     category: 'Mobile app',
     description: 'An iOS app that turns a personal goal into short daily activities, with AI coaching and progress tracking.',
-    latest: 'Version 1.7.0 now available in the App Store — Coach names two or three steps toward your resolution, the steps you skip wait under Next steps in Journey, and your year story is free for everyone.',
+    latest: 'Version 1.7.1 now available in the App Store — daily check-ins and note edits save only what changed, Coach has more room for the conversation, and the Journey calendar keeps the month and arrows in view.',
     image: '/resolution-companion-social.webp',
     imageAlt: 'Resolution Companion: a real app screen showing a reading habit and its two-minute alternative, with the app name and tagline.',
     href: '/products/resolution-companion',

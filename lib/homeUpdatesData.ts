@@ -69,10 +69,10 @@ export const homeUpdates: HomeUpdatesData = {
       href: 'https://wolfcreekskiguide.com/',
     },
     {
-      date: '2026-11-28',
+      date: '2026-12-21',
       area: 'personal',
-      text: 'Resolution Companion 1.7.0: Coach names your next steps',
-      note: 'Coach now names two or three steps toward your resolution, with a cleaner plan review and improved reliability.',
+      text: 'Resolution Companion 1.7.1: quicker daily check-ins',
+      note: 'Check-ins and note edits now save only what changed, Coach has more room for the conversation, and the Journey calendar keeps the month and arrows in view.',
       href: 'https://resolutioncompanion.com/',
     },
     {
