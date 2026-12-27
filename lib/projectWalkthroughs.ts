@@ -222,6 +222,79 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
     ]
   },
   {
+    "slug": "simple-sudoku",
+    "image": "/simple-sudoku-social.webp",
+    "imageAlt": "Simple Sudoku social card: the app on an iPhone beside the line \"Sudoku, without ads.\" above a lake, hills, and pine trees at sunset.",
+    "imageCaption": "Social card from simplesudokuapp.com. The app screens below are the game and the 1.1 AI Coach beta in the Paper, Sage, and Midnight themes.",
+    "imageWidth": 1200,
+    "imageHeight": 630,
+    "title": "Simple Sudoku",
+    "group": "app-store",
+    "category": "Ad-free puzzle game",
+    "status": "Live on the U.S. App Store as “Simple Sudoku: Quiet Nine” · v1.0.0 · AI Coach in private 1.1 beta",
+    "description": "A free, ad-free iPhone Sudoku app: 10,000 puzzles on the device, from Easy to Expert, with hints that explain the logic, saved games, and three themes. Version 1.0.0 is live on the U.S. App Store, and an AI Coach is in private 1.1 beta.",
+    "purpose": "Sudoku is a coffee-break habit, and most free puzzle apps interrupt it with an ad, a subscription prompt, or a sign-in. Simple Sudoku keeps the board quiet: 10,000 puzzles stored on the phone, a hint that nudges without solving the square for you, and a saved place for every unfinished game. The app's footer says it plainly: made with love, for Gaby.",
+    "features": [
+      "10,000 verified puzzles stored on the phone, playable offline",
+      "Easy, Medium, Hard, and Expert, plus a daily puzzle and a calendar of past days",
+      "Saved games keeps every unfinished board, pencil notes included",
+      "Hint gives a nudge about where to look, and Show the logic explains the move",
+      "Pencil notes, fill-in-all candidates, checkpoints, and undo that brings notes back",
+      "Paper, Sage, or Midnight themes, with high contrast, a single-row keypad, and an optional timer",
+      "No ads, subscriptions, in-app purchases, or accounts — and no tracking or third-party analytics",
+      "AI Coach (1.1 private beta): a nudge, a question about a square, a notes check, or a technique, working offline"
+    ],
+    "steps": [
+      [
+        "Pick a puzzle",
+        "Choose Easy, Medium, Hard, or Expert, or tap Daily puzzle. Start another board whenever you like; each unfinished one waits in Saved games."
+      ],
+      [
+        "Work the board",
+        "Tap a square, then a number. Turn on Notes for pencil marks, save a checkpoint before trying an idea, or tap Hint for a nudge about where to look and the logic behind it."
+      ],
+      [
+        "Ask Coach (beta)",
+        "In the 1.1 beta, select a square and tap Coach to ask whether the 6 can go there, check your penciled notes, or learn a technique. Coach explains the move from the puzzle's own rules."
+      ]
+    ],
+    "boundary": "Simple Sudoku is free on the U.S. App Store as of December 26, 2026 and requires an iPhone on iOS 17 or later. It has no ads, subscriptions, in-app purchases, or accounts; puzzles, hints, and statistics work offline, and games and preferences stay on the device, with no tracking or third-party analytics. AI Coach is a version 1.1 private beta: guided lessons and basic questions work offline, Apple Intelligence on supported iPhones can help interpret typed questions, and the app does not save questions. Because there is no account or sync service, the developer cannot restore a deleted game.",
+    "publicUrl": "https://simplesudokuapp.com/",
+    "publicLabel": "Visit the app's website",
+    "creditUrl": "https://apps.apple.com/us/app/simple-sudoku-quiet-nine/id6852170523",
+    "creditLabel": "Download on the App Store",
+    "gallery": [
+      {
+        "image": "/simple-sudoku-screen-paper.webp",
+        "alt": "Simple Sudoku in the Paper theme: a Medium puzzle with the selected square highlighted, Undo, Redo, Erase, Notes, and Hint buttons, and a 1–9 keypad.",
+        "width": 603,
+        "height": 1311,
+        "caption": "Paper: a Medium puzzle with Notes, Hint, and a keypad a thumb can reach."
+      },
+      {
+        "image": "/simple-sudoku-screen-coach-nudge.webp",
+        "alt": "Paper theme. Dashed outlines mark the two empty squares in row 2. Coach asks which two digits are missing.",
+        "width": 603,
+        "height": 1311,
+        "caption": "Coach, 1.1 beta: Give me a nudge highlights the two empty squares in row 2 and asks which digits are missing."
+      },
+      {
+        "image": "/simple-sudoku-screen-coach-ask.webp",
+        "alt": "Midnight theme. Coach circles the 6 in row 6, directly below the selected square in column 7.",
+        "width": 603,
+        "height": 1311,
+        "caption": "Ask Coach: “Can 6 go here?” Coach circles a 6 farther down the column, so the square must be 8."
+      },
+      {
+        "image": "/simple-sudoku-screen-coach-notes.webp",
+        "alt": "Sage theme. Coach flags the penciled 6 in row 2, column 7 and offers to remove just that note.",
+        "width": 603,
+        "height": 1311,
+        "caption": "Check my notes: Coach flags the penciled 6 and offers to remove just that note."
+      }
+    ]
+  },
+  {
     "slug": "tritonai-harness-chat",
     "image": "/harness-chat-pocket.jpg",
     "imageAlt": "TritonAI Harness Chat on an iPhone: King Triton waves above \"What can I do for you?\" and three suggested requests, under the line \"Your work computer, right in your pocket.\"",

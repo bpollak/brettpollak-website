@@ -35,7 +35,7 @@ export type HomeUpdatesData = {
 };
 
 export const homeUpdates: HomeUpdatesData = {
-  lastUpdated: '2026-12-20',
+  lastUpdated: '2026-12-26',
   updates: [
     // ── UC San Diego work ─────────────────────────────────────────────
     {
@@ -62,6 +62,13 @@ export const homeUpdates: HomeUpdatesData = {
 
     // ── Personal work ─────────────────────────────────────────────────
     {
+      date: '2026-12-26',
+      area: 'personal',
+      text: 'Simple Sudoku 1.0.0 is live on the App Store',
+      note: 'Free and ad-free: 10,000 offline puzzles, hints that explain the logic, saved games, and three themes. AI Coach is in private 1.1 beta.',
+      href: 'https://simplesudokuapp.com/',
+    },
+    {
       date: '2026-12-20',
       area: 'personal',
       text: 'Wolf Creek Ski Guide submitted to the App Store',
@@ -74,13 +81,6 @@ export const homeUpdates: HomeUpdatesData = {
       text: 'Resolution Companion 1.7.1: quicker daily check-ins',
       note: 'Check-ins and note edits now save only what changed, Coach has more room for the conversation, and the Journey calendar keeps the month and arrows in view.',
       href: 'https://resolutioncompanion.com/',
-    },
-    {
-      date: '2026-11-30',
-      area: 'personal',
-      text: 'Horse Racing Companion: 2026 season complete, 54 of 113 (47.8%) at Bing Crosby',
-      note: 'Summer: 45 of 103 (43.7%). Dead-heat grading, Pool money card, and Season Pass screen. Next meet: summer 2027.',
-      href: 'https://horseracingcompanion.com/',
     },
     {
       date: '2026-12-13',
