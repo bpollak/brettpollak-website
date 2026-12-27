@@ -763,19 +763,20 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
     "imageWidth": 1200,
     "imageHeight": 630,
     "title": "Wolf Creek Ski Guide",
-    "group": "personal-apps",
+    "group": "app-store",
     "category": "Ski-day guide",
-    "status": "In App Review · v1.0",
-    "description": "An independent iPhone and Apple Watch guide to Wolf Creek Ski Area in Colorado: check the drive over US 160, compare snow and grooming, preview four runs in 3D, and record your ski day. Version 1.0 is in App Review.",
+    "status": "Live on the App Store · v1.1.3 · Free, U.S. only",
+    "description": "An independent iPhone and Apple Watch guide to Wolf Creek Ski Area in Colorado: check the drive over US 160, compare snow and grooming, preview four runs in 3D, and record your ski day. Version 1.1.3 is live on the U.S. App Store, free, with push alerts for fresh snow and openings, widgets for the Home Screen, Lock Screen, and Watch face, and a Know before you go card when something on the pass or mountain is out of the ordinary.",
     "purpose": "Wolf Creek starts at the pass: whether the day happens depends on US 160, and once you are on the mountain the snow report, lifts, and grooming notices are spread across several places. This guide puts the drive, the mountain, and your own runs in one app that keeps working when service drops.",
     "features": [
-      "Drive the pass: US 160 road reports, restrictions, and scheduled work from COtrip, with optional closure and chain alerts for either approach",
-      "Snow and weather: new snowfall, base and summit depths, a short forecast, and base, summit, and lift-line cameras",
-      "Terrain: lifts and groomed runs by difficulty, with lift colors only when a report named that lift in the last two hours",
+      "Know before you go: a US 160 closure, chain law, weather advisory, heavy snow, or lift hold opens at the top of the app",
+      "Drive the pass: US 160 road reports, restrictions, and scheduled work from COtrip, with alerts for either approach and notice ahead of a scheduled full closure",
+      "Snow and weather: new snowfall, base and summit depths, an hourly forecast, and base, summit, and lift-line cameras",
+      "Push alerts for fresh snow, lift and terrain openings, and US 160, plus widgets for the Home Screen, Lock Screen, and Apple Watch face",
+      "Terrain: tap a lift area to see its lifts, with lift colors only when a report named that lift in the last two hours",
       "First Descent: preview four runs in 3D as a skier or snowboarder, offline",
-      "My Day: runs, vertical drop, and distance on iPhone and a paired Apple Watch, with GPS samples staying on the phone",
-      "Trip details: ticket estimates, Local Appreciation dates, food, lessons, rentals, Nordic trails, meeting spots, and your parking row",
-      "Offline maps and the latest report for areas with limited service"
+      "My Day: runs, vertical drop, and distance on iPhone, day history with editable dates, and a paired Apple Watch view — GPS samples stay on the phone",
+      "Trip details and offline maps: ticket estimates, Local Appreciation dates, food, lessons, rentals, Nordic trails, meeting spots, and your parking row"
     ],
     "steps": [
       [
@@ -791,9 +792,11 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
         "Start My Day to estimate runs, vertical drop, and distance. Progress shows on the Lock Screen or a paired Apple Watch, and you can save a meeting spot and your parking row before you split up."
       ]
     ],
-    "boundary": "Wolf Creek Ski Guide is an independent app and is not affiliated with Wolf Creek Ski Area or the Colorado Department of Transportation. Version 1.0 was submitted to the App Store for review on December 20, 2026 and is planned to be free in the U.S. only, with no account, subscription, or ads. Conditions change quickly: check report times, posted signs, and ski patrol instructions, and check the official road report before you drive. Guest reports are unverified, and the run previews are for orientation only.",
+    "boundary": "Wolf Creek Ski Guide is an independent app and is not affiliated with Wolf Creek Ski Area or the Colorado Department of Transportation. It is free on the U.S. App Store as of December 21, 2026, requires iOS 17 or later, and has no account, subscription, or ads. Conditions change quickly: check report times, posted signs, and ski patrol instructions, and check the official road report before you drive. Road alert enrollment is limited, and alerts can be delayed or missed. Guest reports are unverified, and the run previews are for orientation only — they cannot show current hazards or establish that a run is open.",
     "publicUrl": "https://wolfcreekskiguide.com/",
     "publicLabel": "Visit the app's website",
+    "creditUrl": "https://apps.apple.com/us/app/wolf-creek-ski-guide/id6849562461",
+    "creditLabel": "Download on the App Store",
     "gallery": [
       {
         "image": "/wolf-creek-ski-guide-drive.webp",

@@ -27,7 +27,7 @@ export const SITE_URL = "https://brettcpollak.com";
  */
 export const staticPageDates: Record<string, string> = {
   ...Object.fromEntries(projectWalkthroughs.map(project => [`/products/${project.slug}`, "2026-09-07"])),
-  "/": "2026-12-20",  // Shorter search title; Harness Chat panel compact on phones
+  "/": "2026-12-26",  // Apps: Simple Sudoku + Wolf Creek cards; Harness 0.4.4 dispatch
   "/work": "2026-12-17",  // November Gateway usage report
   "/about": "2026-12-13",  // Peer platform list now names UC ANR alongside BearGPT, SCOUT, FredGPT
   "/tritongpt": "2026-12-17",  // Harness and Gateway, workshop exercise and usage figures
@@ -49,7 +49,7 @@ export const staticPageDates: Record<string, string> = {
   "/products/steel-city-gameday": "2026-12-17",  // Clarify how to join public and private Crews
   "/products/tritonai-dictation": "2026-12-16",  // new walkthrough: desktop pilot for Mac and Windows
   "/products/uc-san-diego-next": "2026-12-16",  // new walkthrough: student-experience prototype
-  "/products/wolf-creek-ski-guide": "2026-12-20",  // new walkthrough: v1.0 in App Review
+  "/products/wolf-creek-ski-guide": "2026-12-26",  // live on the App Store v1.1.3; promoted to app-store group
   "/products/immerse": "2026-12-20",  // new walkthrough: internal TestFlight
   "/products/simple-sudoku": "2026-12-26",  // new walkthrough: v1.0.0 live on the U.S. App Store
 };

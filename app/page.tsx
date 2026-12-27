@@ -128,6 +128,26 @@ const showFeaturedEpisode =
 
 const featuredApps = [
   {
+    title: 'Simple Sudoku',
+    category: 'Puzzle game',
+    description: 'A free, ad-free iPhone Sudoku app: 10,000 puzzles stored on the device, from Easy to Expert, with hints that explain the logic and three themes.',
+    latest: 'Version 1.0.0 now live in the U.S. App Store — 10,000 offline puzzles, hints that explain the move, saved games, and Paper, Sage, and Midnight themes. AI Coach is in private 1.1 beta.',
+    image: '/simple-sudoku-social.webp',
+    imageAlt: 'Simple Sudoku social card: the app on an iPhone beside the line "Sudoku, without ads." above a lake, hills, and pine trees at sunset.',
+    href: '/products/simple-sudoku',
+    appStoreUrl: 'https://apps.apple.com/us/app/simple-sudoku-quiet-nine/id6852170523',
+  },
+  {
+    title: 'Wolf Creek Ski Guide',
+    category: 'Ski-day guide',
+    description: 'An independent iPhone and Apple Watch guide to Wolf Creek Ski Area: US 160 pass conditions, snow and grooming, 3D run previews, and My Day.',
+    latest: 'Version 1.1.3 now live in the App Store — an hourly forecast on Report, My Day keeps runs from different dates separate, and lift areas open right below the Report map.',
+    image: '/wolf-creek-ski-guide-social.webp',
+    imageAlt: 'Wolf Creek Ski Guide social card: a skier in a red jacket turns through powder in the trees beneath the words Colorado / The San Juans, Wolf Creek.',
+    href: '/products/wolf-creek-ski-guide',
+    appStoreUrl: 'https://apps.apple.com/us/app/wolf-creek-ski-guide/id6849562461',
+  },
+  {
     title: 'Pocket Relay',
     category: 'Developer tools',
     description: 'An iPhone and iPad app for following your coding agent in Google Antigravity, approving its actions, and answering its questions away from your desk.',
@@ -541,14 +561,14 @@ export default function Home() {
           <p className="mt-3 max-w-2xl text-base leading-7 text-body">
             Nights and weekends I build independent mobile apps, campus prototypes, and automated personal agent systems.
           </p>
-          <div className="mt-8 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+          <div className="mt-8 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
             {featuredApps.map(app => {
               const release = splitReleaseNote(app.latest);
               return (
                 <article key={app.title} className={`${styles.appCard} flex flex-col overflow-hidden rounded-lg border border-line bg-paper-strong`}>
                   <div className="relative aspect-[1200/630] border-b border-line bg-white">
                     <Image src={app.image} alt={app.imageAlt} fill
-                      className="object-cover" sizes="(min-width: 1280px) 290px, (min-width: 768px) 50vw, 100vw" />
+                      className="object-cover" sizes="(min-width: 1280px) 410px, (min-width: 768px) 50vw, 100vw" />
                   </div>
                   <div className="flex flex-1 flex-col p-6">
                     <p className="text-[13px] font-semibold text-signal-blue">

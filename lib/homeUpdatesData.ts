@@ -46,10 +46,10 @@ export const homeUpdates: HomeUpdatesData = {
       href: 'https://tritonai.ucsd.edu/dictation/',
     },
     {
-      date: '2026-12-10',
+      date: '2026-12-20',
       area: 'work',
-      text: 'Harness 0.4.3 is the current stable release',
-      note: 'Default (Work / Tasks) or Heavy (Build / Code) model choice, Microsoft 365 sign-in through the browser, and dictation from the message box.',
+      text: 'Harness 0.4.4 is the current stable release',
+      note: 'Save an API key under Secrets and ask for it by name — Harness always asks before using it to make changes. Also Outlook meeting times, Teams chat and Lucid in place, Auto-accept edits on by default for new chats, and a Linux AppImage or Debian package.',
       href: 'https://tritonai.ucsd.edu/developer-apis/harness-release-notes.html',
     },
     {
@@ -69,11 +69,11 @@ export const homeUpdates: HomeUpdatesData = {
       href: 'https://simplesudokuapp.com/',
     },
     {
-      date: '2026-12-20',
+      date: '2026-12-21',
       area: 'personal',
-      text: 'Wolf Creek Ski Guide submitted to the App Store',
-      note: 'An independent iPhone and Apple Watch guide to Wolf Creek Ski Area, Colorado: US 160 driving conditions, snow and grooming, 3D run previews, and ski-day tracking.',
-      href: 'https://wolfcreekskiguide.com/',
+      text: 'Wolf Creek Ski Guide is live on the App Store',
+      note: 'Free for iPhone and Apple Watch: US 160 pass conditions, snow and grooming, 3D run previews, and My Day. Version 1.1.3 adds push alerts, widgets, and an hourly forecast.',
+      href: 'https://wolfcreekskiguide.com/app',
     },
     {
       date: '2026-12-21',

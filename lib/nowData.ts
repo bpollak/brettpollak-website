@@ -29,7 +29,7 @@ export type NowSnapshot = {
 };
 
 export const currentNow: NowSnapshot = {
-  lastUpdated: "2026-12-20",
+  lastUpdated: "2026-12-26",
   location: "San Diego, California",
   intro:
     "A short record of where my attention is going, at UC San Diego and on the apps I build. Updated when something material changes.",
@@ -57,7 +57,7 @@ export const currentNow: NowSnapshot = {
     {
       label: "The apps I build",
       body:
-        "Resolution Companion 1.7 is live. Its coach now names two or three steps toward a goal so you can pick a first one. With Harness Chat 1.6, I can search conversations, filter by project and preview files on my phone. A voice-immersion language app is in TestFlight. A fantasy football app is back in TestFlight after its builds expired. Pocket Relay, a small client for a desktop coding agent, is live. A guide to Wolf Creek Ski Area for iPhone and Apple Watch is in App Review.",
+        "Simple Sudoku is live on the App Store: a free, ad-free Sudoku app for iPhone with 10,000 offline puzzles, hints that explain the move, and three themes. An AI Coach is in a private beta. Wolf Creek Ski Guide is live for iPhone and Apple Watch, now at 1.1 with push alerts, widgets, and an hourly forecast. Resolution Companion 1.7 is live; its coach now names two or three steps toward a goal. With Harness Chat 1.6, I can search conversations, filter by project and preview files on my phone. Pocket Relay, a small client for a desktop coding agent, is live. A voice-immersion language app is in TestFlight.",
     },
   ],
 };
