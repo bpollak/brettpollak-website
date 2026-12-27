@@ -21,7 +21,7 @@ if(route==='/'&&width===390){checks.homeActions=data.ctaBottom<844;checks.select
 const structuredDataBlocks=data.jsonld.length;delete data.jsonld;
 results.push({route,width,...data,structuredDataBlocks,errors,checks});
 if([390,1440].includes(width)&&['/','/work/','/speaking/','/products/','/media/','/ai-digest/','/ucsd-ai-news/','/ucsd-ai-news/2026-08-31/','/ai-agent-architecture/'].includes(route)){
-for(const img of await p.locator('main img').all()){await img.scrollIntoViewIfNeeded();await img.evaluate(x=>x.complete||new Promise(resolve=>{x.onload=resolve;x.onerror=resolve}));}
+for(const img of await p.locator('main img:visible').all()){await img.scrollIntoViewIfNeeded();await img.evaluate(x=>x.complete||new Promise(resolve=>{x.onload=resolve;x.onerror=resolve}));}
 await p.evaluate(()=>scrollTo(0,0));const slug=route==='/'?'home':route.replaceAll('/','-').replace(/^-|-$/g,'');
 await p.screenshot({path:`${dest}/${slug}-${width}.png`,fullPage:true});
 if(route==='/')await p.screenshot({path:`${dest}/home-viewport-${width}.png`});

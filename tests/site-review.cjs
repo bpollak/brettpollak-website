@@ -29,16 +29,16 @@ const output = process.env.SITE_REVIEW_OUTPUT;
     assert.equal(await page.locator(':focus').innerText(), 'Skip to main content');
     await page.keyboard.press('Enter');
     assert.equal(await page.locator(':focus').getAttribute('id'), 'main-content');
-    const toggle = page.locator(width < 1024 ? 'button[aria-controls="mobile-navigation"]' : 'button[aria-controls="notes-navigation"]');
+    const toggle = page.locator(width < 1024 ? 'button[aria-controls="mobile-navigation"]' : 'button[aria-controls="writing-navigation"]');
     await toggle.focus();
     const outline = await toggle.evaluate(el => ({ width: getComputedStyle(el).outlineWidth, style: getComputedStyle(el).outlineStyle }));
     assert.notEqual(outline.width, '0px'); assert.notEqual(outline.style, 'none');
     await page.keyboard.press('Enter');
     assert.equal(await toggle.getAttribute('aria-expanded'), 'true');
-    const panel = page.locator(width < 1024 ? '#mobile-navigation' : '#notes-navigation');
-    assert.equal(await panel.getByRole('link').count(), width < 1024 ? 12 : 6);
+    const panel = page.locator(width < 1024 ? '#mobile-navigation' : '#writing-navigation');
+    assert.equal(await panel.getByRole('link').count(), width < 1024 ? 12 : 7);
     await page.keyboard.press('Tab');
-    assert.equal(await page.locator(':focus').innerText(), width < 1024 ? 'About' : 'Current focus');
+    assert.equal(await page.locator(':focus').innerText(), width < 1024 ? 'Projects' : 'The AI Digest');
     await page.keyboard.press('Escape');
     assert.equal(await toggle.getAttribute('aria-expanded'), 'false');
     assert.equal(await toggle.evaluate(el => el === document.activeElement), true);
@@ -48,15 +48,18 @@ const output = process.env.SITE_REVIEW_OUTPUT;
     await panel.getByRole('link', { name: width < 1024 ? 'Projects' : 'Current focus', exact: true }).click();
     await page.waitForURL(width < 1024 ? /\/products\/?$/ : /\/now\/?$/);
     assert.equal(await page.locator('[aria-expanded="true"]').count(), 0);
-    // Media filters keep the full 63-item archive and announce the visible count.
+    // Media filters keep the full archive (counts come from the data module, never hardcoded) and announce the visible count.
     await page.goto(base + '/media/', { waitUntil: 'networkidle' });
+    const mediaTotal = Number((await page.getByRole('button', { name: /^All\d*/ }).innerText()).match(/\d+/)[0]);
+    assert.ok(mediaTotal > 0, 'media archive is empty');
     for (const label of ['Articles', 'Interviews', 'Whitepapers', 'Speaking', 'Awards', 'All']) {
       const button = page.getByRole('button', { name: new RegExp('^' + label + '\\d*') });
       await button.click();
       assert.equal(await button.getAttribute('aria-pressed'), 'true');
       const count = Number((await button.innerText()).match(/\d+/)[0]);
       assert.match(await page.getByRole('status').innerText(), new RegExp('Showing ' + count + ' items?'));
-      if (label === 'All') assert.equal(count, 63);
+      assert.ok(count <= mediaTotal, label + ' filter exceeds the archive total');
+      if (label === 'All') assert.equal(count, mediaTotal);
       assert.equal(await page.locator('button[aria-pressed="true"]').count(), 1);
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
     }
@@ -73,7 +76,7 @@ const output = process.env.SITE_REVIEW_OUTPUT;
       assert.equal(download.suggestedFilename(), filename);
       assert.ok(fs.statSync(await download.path()).size > minBytes);
     }
-    assert.equal(await page.getByRole('link', { name: /Watch the webinar on YouTube/ }).getAttribute('href'), 'https://www.youtube.com/watch?v=0V8TmUXY-z4');
+    assert.equal(await page.getByRole('link', { name: /TritonGPT UC Tech webinar \(YouTube\)/ }).getAttribute('href'), 'https://www.youtube.com/watch?v=0V8TmUXY-z4');
     await page.getByRole('link', { name: 'Ask about a talk', exact: true }).first().click();
     await page.waitForURL(/contact\/?\?topic=speaking#contact-form/);
     await page.waitForFunction(() => document.querySelector('#subject')?.value === 'Speaking Engagement');

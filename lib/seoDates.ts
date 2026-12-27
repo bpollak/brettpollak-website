@@ -50,6 +50,9 @@ export const staticPageDates: Record<string, string> = {
   "/products/tritonai-dictation": "2026-12-16",  // new walkthrough: desktop pilot for Mac and Windows
   "/products/uc-san-diego-next": "2026-12-16",  // new walkthrough: student-experience prototype
   "/products/wolf-creek-ski-guide": "2026-12-26",  // live on the App Store v1.1.3; promoted to app-store group
+  "/products/process-discovery": "2026-10-04",  // last entry edit (git history)
+  "/products/tritonai-meeting-scheduler": "2026-10-04",  // entry added
+  "/products/reviewdraft": "2026-12-16",  // last entry edit (git history)
   "/products/immerse": "2026-12-20",  // new walkthrough: internal TestFlight
   "/products/simple-sudoku": "2026-12-26",  // new walkthrough: v1.0.0 live on the U.S. App Store
   "/products/purgatory-ski-guide": "2026-12-26",  // new walkthrough: v1.1 live on the U.S. App Store
@@ -68,20 +71,33 @@ function minIso(dates: string[]): string {
   return dates.reduce((a, b) => (a < b ? a : b));
 }
 
-const buildDateIso = new Date().toISOString().slice(0, 10);
+// Build date in Pacific time, the site's editorial timezone: a UTC date would
+// stamp an evening build with tomorrow's date.
+const buildDateIso = new Intl.DateTimeFormat('en-CA', {
+  timeZone: 'America/Los_Angeles',
+  year: 'numeric',
+  month: '2-digit',
+  day: '2-digit',
+}).format(new Date());
 
 /**
  * Media items can carry future dates (scheduled talks and events). A future
- * <lastmod> makes crawlers distrust the whole sitemap, so derived dates are
- * clamped to the build date.
+ * <lastmod> makes crawlers distrust the whole sitemap, so future-dated items
+ * are left out of the derivation and anything still ahead of the build date is
+ * clamped to it.
  */
 function clampToBuildDate(iso: string): string {
   return iso > buildDateIso ? buildDateIso : iso;
 }
 
 // Derived automatically from the data modules; nothing to maintain here.
+// Future-dated items are excluded, so one scheduled talk cannot pin <lastmod>
+// to the build date on every deploy.
 export const latestMediaDate = clampToBuildDate(
-  maxIso(['2026-11-20', ...mediaItems.map((item) => item.date)]) // Featured selections revised November 20.
+  maxIso([
+    '2026-11-20', // Featured selections revised November 20.
+    ...mediaItems.map((item) => item.date).filter((date) => date <= buildDateIso),
+  ]),
 );
 
 export const latestDigestDate = clampToBuildDate(
