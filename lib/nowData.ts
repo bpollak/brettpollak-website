@@ -29,7 +29,7 @@ export type NowSnapshot = {
 };
 
 export const currentNow: NowSnapshot = {
-  lastUpdated: "2026-12-26",
+  lastUpdated: "2026-12-27",
   location: "San Diego, California",
   intro:
     "A short record of where my attention is going, at UC San Diego and on the apps I build. Updated when something material changes.",
@@ -57,7 +57,7 @@ export const currentNow: NowSnapshot = {
     {
       label: "The apps I build",
       body:
-        "Simple Sudoku is live on the App Store: a free, ad-free Sudoku app for iPhone with 10,000 offline puzzles, hints that explain the move, and three themes. An AI Coach is in a private beta. Wolf Creek Ski Guide and Purgatory Ski Guide are live for iPhone and Apple Watch — US 160 and US 550 conditions, offline terrain, and run tracking, both with push alerts and widgets. Resolution Companion 1.7 is live; its coach now names two or three steps toward a goal. With Harness Chat 1.6, I can search conversations, filter by project and preview files on my phone. Pocket Relay, a small client for a desktop coding agent, is live. A voice-immersion language app is in TestFlight.",
+        "Simple Sudoku is live on the App Store: free, ad-free, 10,000 offline puzzles, hints that explain the move, and three themes. Version 1.1 adds a Coach, in TestFlight now. Wolf Creek Ski Guide and Purgatory Ski Guide are live for iPhone and Apple Watch. Both carry US 160 and US 550 conditions, offline terrain, run tracking, push alerts, and widgets. Resolution Companion 1.7 is live; its coach names two or three steps toward a goal. With Harness Chat 1.6, I can search conversations, filter by project and preview files on my phone. Pocket Relay, a small client for a desktop coding agent, is live. A voice-immersion language app is in TestFlight. Moonhop, a one-tap timing game, and Powder Rush, a downhill snowboard game, are in TestFlight.",
     },
   ],
 };
