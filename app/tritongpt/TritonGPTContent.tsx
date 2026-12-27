@@ -427,8 +427,8 @@ export default function TritonGPTContent() {
         <div className="mt-7 grid gap-7 border-t-2 border-ink pt-7 md:grid-cols-3">
           {[
             {
-              visual: 'plugins', label: 'Desktop pilot · Dec 10', name: 'Harness 0.4.3',
-              body: 'The stable Mac and Windows release adds a choice of Default for everyday work or Heavy for coding with UC-hosted models. You can sign in to Microsoft 365 in your browser and dictate a message inside the Harness.',
+              visual: 'plugins', label: 'Desktop pilot · Dec 20', name: 'Harness 0.4.4',
+              body: 'Saved API keys now live in Settings under Secrets, and the Harness asks before using one to make a change, even in Full access. New chats start with Auto-accept edits on, and it can find a meeting time in Outlook or read your own Teams chat.',
               href: 'https://tritonai.ucsd.edu/developer-apis/harness-release-notes.html', link: 'Read the release notes',
             },
             {
@@ -445,7 +445,7 @@ export default function TritonGPTContent() {
             <article key={item.name} className="flex flex-col">
               <div className="relative mb-5 aspect-[1.8] overflow-hidden rounded-lg border border-line bg-[#dfedf4]">
                 {item.visual === 'plugins' ? (
-                  <Image src="/tritonai/harness-0.4.3-plugins.png" width={2120} height={1360} alt="Harness 0.4.3 plugin settings for GitHub, Google Workspace and Microsoft 365."
+                  <Image src="/tritonai/harness-0.4.3-plugins.png" width={2120} height={1360} alt="Harness plugin settings for GitHub, Google Workspace and Microsoft 365."
                     className="absolute top-[-69%] left-[-43%] w-[151%] max-w-none" sizes="(min-width: 768px) 600px, 150vw" />
                 ) : item.visual === 'voice' ? (
                   <Image src="/tritonai-dictation-social.webp" alt="TritonAI Dictation showing a recording and the resulting transcript." fill className="object-cover" sizes="(min-width: 768px) 400px, 100vw" />
