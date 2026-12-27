@@ -29,7 +29,7 @@ export const staticPageDates: Record<string, string> = {
   ...Object.fromEntries(projectWalkthroughs.map(project => [`/products/${project.slug}`, "2026-09-07"])),
   "/": "2026-12-26",  // Apps: Simple Sudoku + Wolf Creek cards; Harness 0.4.4 dispatch
   "/work": "2026-12-17",  // November Gateway usage report
-  "/about": "2026-12-13",  // Peer platform list now names UC ANR alongside BearGPT, SCOUT, FredGPT
+  "/about": "2026-12-26",  // App count refreshed (six in the App Store, names Simple Sudoku)
   "/tritongpt": "2026-12-17",  // Harness and Gateway, workshop exercise and usage figures
   "/speaking": "2026-11-20",  // refreshed bio, 2026 topics, May 2026 UC AI Council featured session
   "/products": "2026-12-26",  // Added Simple Sudoku walkthrough
