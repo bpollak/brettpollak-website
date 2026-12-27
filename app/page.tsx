@@ -148,6 +148,16 @@ const featuredApps = [
     appStoreUrl: 'https://apps.apple.com/us/app/wolf-creek-ski-guide/id6849562461',
   },
   {
+    title: 'Purgatory Ski Guide',
+    category: 'Ski-day guide',
+    description: 'An independent iPhone and Apple Watch guide to Purgatory Resort near Durango: US 550 conditions for your approach, snow and grooming, an offline terrain map, and a My day plan to share.',
+    latest: 'Version 1.1 now live on the U.S. App Store — push alerts for US 550 restrictions, fresh snow and pinned lifts, an hourly forecast on Today, and a My day itinerary you can share with your group.',
+    image: '/purgatory-ski-guide-social.webp',
+    imageAlt: 'Purgatory Ski Guide social card: a mid-century-style illustration of skiers and an orange chairlift below snow-covered peaks and a large sun.',
+    href: '/products/purgatory-ski-guide',
+    appStoreUrl: 'https://apps.apple.com/us/app/purgatory-ski-guide/id6850788979',
+  },
+  {
     title: 'Pocket Relay',
     category: 'Developer tools',
     description: 'An iPhone and iPad app for following your coding agent in Google Antigravity, approving its actions, and answering its questions away from your desk.',
@@ -561,14 +571,14 @@ export default function Home() {
           <p className="mt-3 max-w-2xl text-base leading-7 text-body">
             Nights and weekends I build independent mobile apps, campus prototypes, and automated personal agent systems.
           </p>
-          <div className="mt-8 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+          <div className="mt-8 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
             {featuredApps.map(app => {
               const release = splitReleaseNote(app.latest);
               return (
                 <article key={app.title} className={`${styles.appCard} flex flex-col overflow-hidden rounded-lg border border-line bg-paper-strong`}>
                   <div className="relative aspect-[1200/630] border-b border-line bg-white">
                     <Image src={app.image} alt={app.imageAlt} fill
-                      className="object-cover" sizes="(min-width: 1280px) 410px, (min-width: 768px) 50vw, 100vw" />
+                      className="object-cover" sizes="(min-width: 1280px) 290px, (min-width: 768px) 50vw, 100vw" />
                   </div>
                   <div className="flex flex-1 flex-col p-6">
                     <p className="text-[13px] font-semibold text-signal-blue">

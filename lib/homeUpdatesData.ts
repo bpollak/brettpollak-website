@@ -62,6 +62,13 @@ export const homeUpdates: HomeUpdatesData = {
 
     // ── Personal work ─────────────────────────────────────────────────
     {
+      date: '2026-12-24',
+      area: 'personal',
+      text: 'Purgatory Ski Guide is live on the App Store',
+      note: 'Free for iPhone and Apple Watch: US 550 conditions for the Durango or Silverton approach, an offline terrain map, and a My day plan to share. Version 1.1 adds push alerts and an hourly forecast.',
+      href: 'https://purgatoryskiguide.com/app/',
+    },
+    {
       date: '2026-12-26',
       area: 'personal',
       text: 'Simple Sudoku 1.0.0 is live on the App Store',
@@ -81,13 +88,6 @@ export const homeUpdates: HomeUpdatesData = {
       text: 'Resolution Companion 1.7.1: quicker daily check-ins',
       note: 'Check-ins and note edits now save only what changed, Coach has more room for the conversation, and the Journey calendar keeps the month and arrows in view.',
       href: 'https://resolutioncompanion.com/',
-    },
-    {
-      date: '2026-12-13',
-      area: 'personal',
-      text: 'Steel City Gameday 1.0.13: Crew chat keeps your place',
-      note: 'Scroll back through a busy thread and reply without losing your spot, with correct tie displays and a Lock Screen refresh prompt.',
-      href: 'https://steelcitygameday.com/updates/#v1-0-13',
     },
 
     // ── Media & speaking ──────────────────────────────────────────────

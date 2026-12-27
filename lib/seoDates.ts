@@ -52,6 +52,7 @@ export const staticPageDates: Record<string, string> = {
   "/products/wolf-creek-ski-guide": "2026-12-26",  // live on the App Store v1.1.3; promoted to app-store group
   "/products/immerse": "2026-12-20",  // new walkthrough: internal TestFlight
   "/products/simple-sudoku": "2026-12-26",  // new walkthrough: v1.0.0 live on the U.S. App Store
+  "/products/purgatory-ski-guide": "2026-12-26",  // new walkthrough: v1.1 live on the U.S. App Store
 };
 
 /** First-published dates for long-form pages that carry Article JSON-LD. */

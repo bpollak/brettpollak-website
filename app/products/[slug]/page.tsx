@@ -21,6 +21,7 @@ const OG_IMAGES: Record<string, { url: string; alt: string }> = {
   'steel-city-gameday': { url: '/steel-city-gameday.png', alt: 'Steel City Gameday app social card: Pittsburgh Steelers gameday app with crews, picks, and season coverage.' },
   'wolf-creek-ski-guide': { url: '/wolf-creek-ski-guide-social.webp', alt: 'Wolf Creek Ski Guide social card: a skier in a red jacket turns through powder in the trees beneath the words Colorado / The San Juans, Wolf Creek.' },
   'simple-sudoku': { url: '/simple-sudoku-social.webp', alt: 'Simple Sudoku social card: the app on an iPhone beside the line "Sudoku, without ads." above a lake, hills, and pine trees at sunset.' },
+  'purgatory-ski-guide': { url: '/purgatory-ski-guide-social.webp', alt: 'Purgatory Ski Guide social card: a mid-century-style illustration of skiers and an orange chairlift below snow-covered peaks and a large sun.' },
 };
 const OG_IMAGE_FALLBACK = { url: '/brett-pollak-og-card.png', alt: 'Brett Pollak, technology leader at UC San Diego and independent app developer' };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

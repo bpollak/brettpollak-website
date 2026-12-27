@@ -829,6 +829,79 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
     ]
   },
   {
+    "slug": "purgatory-ski-guide",
+    "image": "/purgatory-ski-guide-social.webp",
+    "imageAlt": "Purgatory Ski Guide social card: a mid-century-style illustration of skiers and an orange chairlift below snow-covered peaks and a large sun.",
+    "imageCaption": "Social card from purgatoryskiguide.com, a crop of the site's Needles illustration. The app screens below come from the App Store listing.",
+    "imageWidth": 1200,
+    "imageHeight": 630,
+    "title": "Purgatory Ski Guide",
+    "group": "app-store",
+    "category": "Ski-day guide",
+    "status": "Live on the App Store · v1.1 · Free, U.S. only",
+    "description": "An independent iPhone and Apple Watch guide to Purgatory Resort near Durango, Colorado: US 550 conditions for your approach, snow and grooming, an offline terrain map, and a My day plan to share with your group. Version 1.1 is live on the U.S. App Store, free.",
+    "purpose": "Purgatory starts on US 550, and the day depends on which side you come from: Durango to the south or Silverton over the pass. This guide puts the road, the snow report, the mountain, and the village in one app — built on the same template as Wolf Creek Ski Guide, with a free accountless app and a ten-minute conditions refresh.",
+    "features": [
+      "Before you drive: US 550 reports for your approach — Durango or Silverton — with closures and traction restrictions from COtrip",
+      "Snow and weather: 24- and 48-hour snowfall, base depth, and an hourly National Weather Service forecast near the base, with the time on every report",
+      "Optional push alerts for US 550 restrictions, weather, fresh snow thresholds, pinned lift changes, and resort announcements, checked about every 10 minutes",
+      "Terrain: a partial mountain map saved for offline use, trails filtered by difficulty and grooming, favorite lifts pinned, and runs marked skied",
+      "Village: dining options, ticket offers, lessons and activities, and resort cameras",
+      "My day: an itinerary to share with your group, a one-time meeting pin, trip reminders, and parking notes that stay private",
+      "Record your day: runs, distance, and vertical estimated on iPhone, with totals on the Lock Screen or a paired Apple Watch — the route is never saved",
+      "A conditions widget for the Home Screen"
+    ],
+    "steps": [
+      [
+        "Check the road",
+        "Choose Durango or Silverton and see US 550 reports for that approach, from closures and traction restrictions to the road surface and its operator timestamp. Turn on road alerts before you leave and check COtrip while parked."
+      ],
+      [
+        "Pick your first run",
+        "Open Terrain for the offline mountain map, filter trails by difficulty and grooming, and star a lift to follow its status. Compare dining and ticket offers in Village before you commit."
+      ],
+      [
+        "Track the day",
+        "Start recording on iPhone to estimate runs, distance, and vertical. Watch totals on the Lock Screen or a paired Apple Watch, share a meeting pin before you split up, and keep trip reminders on the phone."
+      ]
+    ],
+    "boundary": "Purgatory Ski Guide is an independent app, unaffiliated with Purgatory Resort or CDOT. It is free on the U.S. App Store as of December 24, 2026, requires iOS 17 or later, and has no account or subscription. The terrain map is partial and reports can be delayed; confirm travel conditions with COtrip, and follow posted signs, closures, and patrol directions on the mountain. Push alerts refresh about every 10 minutes and can arrive late or be missed, and trip reminders stay on the iPhone. Location is optional: recording uses iPhone GPS while the screen is locked and can increase battery use, and the app saves totals without saving your route.",
+    "publicUrl": "https://purgatoryskiguide.com/",
+    "publicLabel": "Visit the app's website",
+    "creditUrl": "https://apps.apple.com/us/app/purgatory-ski-guide/id6850788979",
+    "creditLabel": "Download on the App Store",
+    "gallery": [
+      {
+        "image": "/purgatory-ski-guide-today.webp",
+        "alt": "Purgatory Ski Guide Today screen: a base forecast of 25°F with a chance of snow showers, 6 inches of new snow in 24 hours, a 24-inch base, and 10 of 12 lifts open.",
+        "width": 598,
+        "height": 1300,
+        "caption": "Today: the base forecast and snow totals, lifts and trails open, and US 550 for your approach."
+      },
+      {
+        "image": "/purgatory-ski-guide-terrain.webp",
+        "alt": "Purgatory Ski Guide Terrain screen with the Beginner and Groomed only filters set, recommending the Apprentice run in the Columbine beginner area.",
+        "width": 598,
+        "height": 1300,
+        "caption": "Terrain: filter by difficulty and grooming, and see which lifts serve the run."
+      },
+      {
+        "image": "/purgatory-ski-guide-us550.webp",
+        "alt": "Purgatory Ski Guide US 550 screen for the Durango approach: COtrip road surface from Durango to the ski area, and a Find your car section with Save car at my location.",
+        "width": 598,
+        "height": 1300,
+        "caption": "US 550: COtrip road reports for the Durango or Silverton approach, with your parking row kept on the phone."
+      },
+      {
+        "image": "/purgatory-ski-guide-watch.webp",
+        "alt": "Purgatory Ski Guide on Apple Watch: vertical and runs recorded today, with a Start on iPhone button.",
+        "width": 416,
+        "height": 496,
+        "caption": "Apple Watch: vertical and runs for the day, synced from the paired iPhone."
+      }
+    ]
+  },
+  {
     "slug": "immerse",
     "image": "/immerse-scene.webp",
     "imageAlt": "Immerse live scene: an Order at the café conversation in Ciudad de México, with the spoken exchange in Spanish and the Live indicator.",

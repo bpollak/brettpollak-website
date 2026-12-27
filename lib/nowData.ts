@@ -57,7 +57,7 @@ export const currentNow: NowSnapshot = {
     {
       label: "The apps I build",
       body:
-        "Simple Sudoku is live on the App Store: a free, ad-free Sudoku app for iPhone with 10,000 offline puzzles, hints that explain the move, and three themes. An AI Coach is in a private beta. Wolf Creek Ski Guide is live for iPhone and Apple Watch, now at 1.1 with push alerts, widgets, and an hourly forecast. Resolution Companion 1.7 is live; its coach now names two or three steps toward a goal. With Harness Chat 1.6, I can search conversations, filter by project and preview files on my phone. Pocket Relay, a small client for a desktop coding agent, is live. A voice-immersion language app is in TestFlight.",
+        "Simple Sudoku is live on the App Store: a free, ad-free Sudoku app for iPhone with 10,000 offline puzzles, hints that explain the move, and three themes. An AI Coach is in a private beta. Wolf Creek Ski Guide and Purgatory Ski Guide are live for iPhone and Apple Watch — US 160 and US 550 conditions, offline terrain, and run tracking, both with push alerts and widgets. Resolution Companion 1.7 is live; its coach now names two or three steps toward a goal. With Harness Chat 1.6, I can search conversations, filter by project and preview files on my phone. Pocket Relay, a small client for a desktop coding agent, is live. A voice-immersion language app is in TestFlight.",
     },
   ],
 };
