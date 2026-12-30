@@ -231,10 +231,10 @@ export default function About() {
             Pittsburgh native. San Diego transplant. Ships his own apps.
           </h2>
           <p className="max-w-3xl text-base leading-7 text-body">
-            Nights and weekends I build independent iOS apps. Seven are in the
-            App Store, including Resolution Companion, Simple Sudoku and a
-            Steelers gameday app my family&apos;s group chat runs on every
-            Sunday. The same
+            Nights and weekends I build independent iOS apps. Eight are in the
+            App Store, including Resolution Companion, Simple Sudoku, Powder
+            Rush Freeride and a Steelers gameday app my family&apos;s group
+            chat runs on every Sunday. The same
             instinct as the day job, smaller blast radius: build it, ship it,
             keep it honest.
           </p>

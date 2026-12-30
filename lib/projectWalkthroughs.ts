@@ -7,17 +7,89 @@ export type ProjectWalkthrough = {
 
 export const projectWalkthroughs: ProjectWalkthrough[] = [
   {
+    "slug": "powder-rush-freeride",
+    "image": "/powder-rush-freeride-social.webp",
+    "imageAlt": "Powder Rush Freeride social card: a snowboarder in an orange jacket carves through deep powder on a sunlit alpine slope, with snow-capped peaks behind.",
+    "imageCaption": "Social card from powderrushfreeride.com. The app screens below show four of the six trails: Glacier Pass, Ember Ridge, Polar Night, and the Summit Park halfpipe.",
+    "imageWidth": 1200,
+    "imageHeight": 630,
+    "title": "Powder Rush Freeride",
+    "group": "app-store",
+    "category": "Downhill snowboarding game",
+    "status": "Live on the App Store \u00b7 v1.0 \u00b7 Free, U.S. only",
+    "description": "A free downhill snowboarding and skiing game for iPhone: carve six mountain trails, land tricks, race a ghost or a friend, and chase the weekly top 10. Version 1.0 is live on the U.S. App Store.",
+    "purpose": "Most mobile snowboard games ask for an account, a timer, or a new run every few minutes. Powder Rush Freeride is one continuous descent: pick skis or a snowboard, learn to steer with your thumbs, and ride a trail from the gates at the top to the finish \u2014 then replay the best trick at half speed.",
+    "features": [
+      "Six trails with their own character: Glacier Pass, Ember Ridge, Polar Night, Open Mountain, Summit Park (slopestyle), and High Alpine (big mountain)",
+      "Skis or a snowboard, with a Gear screen to tune ride speed, turn strength, and lines",
+      "One-thumb steering: tap either side to turn, hold to carve, pull down and release to jump \u2014 no buttons to aim for",
+      "Tricks: 360s, front and backflips, grabs, rails, boxes, and the Summit Park halfpipe",
+      "Ghost racing against your fastest matching run, Game Center live races, and Quick Match",
+      "Half-speed trick replays you can share as a vertical clip or turn into a challenge for a friend",
+      "Solo runs work offline; an optional nickname posts scores to each trail's world standings and the weekly competition"
+    ],
+    "steps": [
+      [
+        "Pick a trail and your gear",
+        "Choose one of six trails and pick skis or a snowboard. Start on the empty practice slope to learn the gestures, then take Glacier Pass first."
+      ],
+      [
+        "Ride the line",
+        "Tap either side of the screen to turn and hold to carve. Pull down and release to jump, swipe up for a quick takeoff, and use the blue ramps and rails to add tricks."
+      ],
+      [
+        "Land it, then chase your best",
+        "The airtime bar shows when a spin or flip fits. After the run, race the ghost of your fastest matching run, or watch the best trick again at half speed."
+      ]
+    ],
+    "boundary": "Powder Rush Freeride is an independent game, not affiliated with any ski area, and is free on the U.S. App Store as of December 30, 2026. It requires an iPhone on iOS 17 or later and has no ads or third-party analytics. Solo play needs no account; posting a score publishes your nickname, trail, and score, and live races need Game Center and another player on the same build. Terrain draws on USGS 3DEP elevation data. Trails, riders, and scoring are part of a game, not a real-mountain guide.",
+    "publicUrl": "https://powderrushfreeride.com/",
+    "publicLabel": "Visit the game's website",
+    "creditUrl": "https://apps.apple.com/us/app/powder-rush-freeride/id6852504880",
+    "creditLabel": "Download on the App Store",
+    "gallery": [
+      {
+        "image": "/powder-rush-freeride-screen-glacier-pass.webp",
+        "alt": "Powder Rush Freeride on Glacier Pass: a snowboarder in an orange jacket rides toward a blue jump ramp, with star collectibles on the snow, gates either side, and a gondola crossing the sky.",
+        "width": 602,
+        "height": 1309,
+        "caption": "Glacier Pass: the easy first trail \u2014 follow the stars through the gates to the ramp."
+      },
+      {
+        "image": "/powder-rush-freeride-screen-ember-ridge.webp",
+        "alt": "Powder Rush Freeride on Ember Ridge at sunset: a snowboarder in an orange jacket rides toward a jump ramp under a purple and orange sky.",
+        "width": 602,
+        "height": 1309,
+        "caption": "Ember Ridge: a sunset run through 17 gates, with a ramp and a line of stars ahead."
+      },
+      {
+        "image": "/powder-rush-freeride-screen-polar-night.webp",
+        "alt": "Powder Rush Freeride on Polar Night: a snowboarder rides a blue-tinted slope with the northern lights glowing above the mountains.",
+        "width": 602,
+        "height": 1309,
+        "caption": "Polar Night: the longest gated trail, under the northern lights."
+      },
+      {
+        "image": "/powder-rush-freeride-screen-summit-park.webp",
+        "alt": "Powder Rush Freeride in the Summit Park halfpipe: a snowboarder rides between the curved walls with a crowd along the top and the speed at 72 km/h.",
+        "width": 602,
+        "height": 1309,
+        "caption": "Summit Park: three jumps lead into the halfpipe \u2014 ride up one wall, carry your speed across."
+      }
+    ]
+  },
+  {
     "slug": "resolution-companion",
     "image": "/resolution-companion-social.webp",
     "imageAlt": "Resolution Companion: a real app screen showing a reading habit and its two-minute alternative, with the app name and tagline.",
-    "imageCaption": "Current social card from resolutioncompanion.com. App screens below show the core Today, Plan, Journey, and Coach flows; version 1.7.1 is live on the App Store.",
+    "imageCaption": "Current social card from resolutioncompanion.com. App screens below show the core Today, Plan, Journey, and Coach flows; version 1.7.2 is live on the App Store.",
     "imageWidth": 1200,
     "imageHeight": 630,
     "title": "Resolution Companion",
     "group": "app-store",
     "category": "AI-powered habit building",
-    "status": "Available on iOS as “Resolution: Habit Tracker” · v1.7.1",
-    "description": "An iPhone app for identity-based habit change: define who you're becoming, complete small daily actions, and review progress with an AI coach. Version 1.7.1 is now live on the App Store.",
+    "status": "Available on iOS as \u201cResolution: Habit Tracker\u201d \u00b7 v1.7.2",
+    "description": "An iPhone app for identity-based habit change: define who you're becoming, complete small daily actions, and review progress with an AI coach. Version 1.7.2 is now live on the App Store.",
     "purpose": "Most habit apps count streaks, and one broken streak ends the habit. Resolution Companion starts from identity instead: name who you are becoming, then log small daily actions that reinforce it, with an AI coach in the loop for the days when motivation runs out.",
     "features": [
       "Identity-based plans, not streak counts",
@@ -40,7 +112,7 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
         "Chat-based check-ins, weekly reviews, and direct habit adjustments from the Journey calendar. Nothing changes until it is confirmed."
       ]
     ],
-    "boundary": "Resolution Companion is live on the App Store with a free core and an optional Premium subscription. Plans and actions are stored on the device; the AI coach provides motivational and informational guidance only. Version 1.7.1 is live on the App Store as of December 21, 2026.",
+    "boundary": "Resolution Companion is live on the App Store with a free core and an optional Premium subscription. Plans and actions are stored on the device; the AI coach provides motivational and informational guidance only. Version 1.7.2 is live on the App Store as of December 28, 2026.",
     "gallery": [
       {
         "image": "/resolution-companion-screen-today.webp",
@@ -86,16 +158,16 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
     "title": "Horse Racing Companion",
     "group": "app-store",
     "category": "Independent race-day analysis",
-    "status": "Available on iOS · v1.0.3 · Next meet: Del Mar summer 2027",
+    "status": "Available on iOS \u00b7 v1.0.3 \u00b7 Next meet: Del Mar summer 2027",
     "description": "An independent iPhone app for Del Mar race days: one pick per race with the reasons, every horse's estimated win chance, and a saved record of each final pick beside the official result. Version 1.0.3 added dead-heat grading, the Pool money card showing exotic-pool prices beside the pick, and the Season Pass screen for meet-by-meet access.",
-    "purpose": "A day at Del Mar had one frustrating part: the betting window. Horse Racing Companion weighs public odds, past Del Mar results for horses, trainers, jockeys, and post position the same way for every race — and says so when the information is not there.",
+    "purpose": "A day at Del Mar had one frustrating part: the betting window. Horse Racing Companion weighs public odds, past Del Mar results for horses, trainers, jockeys, and post position the same way for every race \u2014 and says so when the information is not there.",
     "features": [
       "One pick per race: Win, Show, or a three-horse Trifecta box",
       "Estimated win chance for every horse in the race",
       "Odds, scratches, and post times rechecked until just before post",
       "Final picks saved before post and kept beside official results",
       "2026 record: 54 of 113 (47.8%) across 13 Bing Crosby cards, 45 of 103 (43.7%) across 13 summer cards",
-      "Pool money card: exotic-pool prices beside the pick — information only, never a bet slip",
+      "Pool money card: exotic-pool prices beside the pick \u2014 information only, never a bet slip",
       "Del Mar summer 2027 meet included when season passes return"
     ],
     "steps": [
@@ -112,7 +184,7 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
         "About two minutes before post the pick is saved. The Results tab shows it beside the official finish, marked Matched or Did Not Match, with a summary for each race day."
       ]
     ],
-    "boundary": "Horse Racing Companion is an independent app and is not affiliated with Del Mar Thoroughbred Club. It has no bet slip, wagering account, or connection to a betting operator, and it never places a wager. The tracked 2026 records — 54 of 113 final picks matched (47.8%) across 13 Bing Crosby cards, November 6–29, and 45 of 103 (43.7%) across 13 summer cards, August 20 through September 7, with no pick in 16 of 121 settled summer races — are small samples that do not establish profitability or a betting edge. Del Mar summer and fall 2026 meets are complete. Next meet: summer 2027. For adults 18+.",
+    "boundary": "Horse Racing Companion is an independent app and is not affiliated with Del Mar Thoroughbred Club. It has no bet slip, wagering account, or connection to a betting operator, and it never places a wager. The tracked 2026 records \u2014 54 of 113 final picks matched (47.8%) across 13 Bing Crosby cards, November 6\u201329, and 45 of 103 (43.7%) across 13 summer cards, August 20 through September 7, with no pick in 16 of 121 settled summer races \u2014 are small samples that do not establish profitability or a betting edge. Del Mar summer and fall 2026 meets are complete. Next meet: summer 2027. For adults 18+.",
     "publicUrl": "https://horseracingcompanion.com/",
     "publicLabel": "Visit the app's website",
     "creditUrl": "https://apps.apple.com/us/app/horse-racing-companion/id6802113749",
@@ -128,7 +200,7 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
     "title": "Steel City Gameday",
     "group": "app-store",
     "category": "Sports group experience",
-    "status": "Live on the App Store · v1.0.13",
+    "status": "Live on the App Store \u00b7 v1.0.13",
     "description": "Join Steel City Public Crew to chat with other Steelers fans on your iPhone, or start a private Crew with friends. Make picks before kickoff and during the game, then see where you stand for the season. Version 1.0.13 keeps your place in Crew chat when you scroll back and reply.",
     "purpose": "Watching the game apart is normal now, but group texts lose the season. Steel City Gameday turns the people you watch with into a Crew and gives every game a scored record that lasts all year.",
     "features": [
@@ -145,7 +217,7 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
       ],
       [
         "Make picks before and during the game",
-        "Answer pregame questions — who wins, total points, first touchdown — then timed Flash Picks while the game is live. Picks stay private until they lock."
+        "Answer pregame questions \u2014 who wins, total points, first touchdown \u2014 then timed Flash Picks while the game is live. Picks stay private until they lock."
       ],
       [
         "Keep the season tally",
@@ -168,7 +240,7 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
     "title": "Pocket Relay",
     "group": "app-store",
     "category": "Developer tools",
-    "status": "Live on the App Store · v1.3.0",
+    "status": "Live on the App Store \u00b7 v1.3.0",
     "description": "A free iPhone and iPad app that pairs with Google Antigravity on your own computer, so you can follow your coding agent, approve or deny its actions, and answer its questions away from your desk, at home or anywhere else. Version 1.3.0 is live on the App Store.",
     "purpose": "Coding agents now run for minutes at a time, and they stall the moment they need a person: a command to approve, a question to answer. Pocket Relay puts those moments on your phone, so a long task keeps moving while you are in a meeting or across the room.",
     "features": [
@@ -225,24 +297,26 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
     "slug": "simple-sudoku",
     "image": "/simple-sudoku-social.webp",
     "imageAlt": "Simple Sudoku social card: the app on an iPhone beside the line \"Sudoku, without ads.\" above a lake, hills, and pine trees at sunset.",
-    "imageCaption": "Social card from simplesudokuapp.com. The app screens below are the game and the 1.1 AI Coach beta in the Paper, Sage, and Midnight themes.",
+    "imageCaption": "Social card from simplesudokuapp.com. The app screens below are the game and Coach in the Paper, Sage, and Midnight themes.",
     "imageWidth": 1200,
     "imageHeight": 630,
     "title": "Simple Sudoku",
     "group": "app-store",
     "category": "Ad-free puzzle game",
-    "status": "Live on the U.S. App Store as “Simple Sudoku: Quiet Nine” · v1.0.0 · AI Coach in private 1.1 beta",
-    "description": "A free, ad-free iPhone Sudoku app: 10,000 puzzles on the device, from Easy to Expert, with hints that explain the logic, saved games, and three themes. Version 1.0.0 is live on the U.S. App Store, and an AI Coach is in private 1.1 beta.",
+    "status": "Live on the U.S. App Store as \u201cSimple Sudoku: Quiet Nine\u201d \u00b7 v1.2",
+    "description": "A free, ad-free Sudoku app for iPhone and iPad: 10,000 puzzles on the device, from Easy to Expert, with hints that explain the logic, saved games, and three themes. Version 1.2 is live on the U.S. App Store with iPad play and Coach, which explains one mistake at a time.",
     "purpose": "Sudoku is a coffee-break habit, and most free puzzle apps interrupt it with an ad, a subscription prompt, or a sign-in. Simple Sudoku keeps the board quiet: 10,000 puzzles stored on the phone, a hint that nudges without solving the square for you, and a saved place for every unfinished game. The app's footer says it plainly: made with love, for Gaby.",
     "features": [
-      "10,000 verified puzzles stored on the phone, playable offline",
+      "10,000 verified puzzles stored on the device, playable offline on iPhone and iPad",
       "Easy, Medium, Hard, and Expert, plus a daily puzzle and a calendar of past days",
       "Saved games keeps every unfinished board, pencil notes included",
       "Hint gives a nudge about where to look, and Show the logic explains the move",
       "Pencil notes, fill-in-all candidates, checkpoints, and undo that brings notes back",
       "Paper, Sage, or Midnight themes, with high contrast, a single-row keypad, and an optional timer",
-      "No ads, subscriptions, in-app purchases, or accounts — and no tracking or third-party analytics",
-      "AI Coach (1.1 private beta): a nudge, a question about a square, a notes check, or a technique, working offline"
+      "iPad: turn it sideways to move the keypad beside the board, or play with a keyboard",
+      "Coach: ask for a nudge, check your pencil notes, or find out where you went wrong \u2014 one mistake at a time, offline",
+      "A short captioned tutorial in How to play",
+      "No ads, subscriptions, in-app purchases, or accounts \u2014 and no tracking or third-party analytics"
     ],
     "steps": [
       [
@@ -254,11 +328,11 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
         "Tap a square, then a number. Turn on Notes for pencil marks, save a checkpoint before trying an idea, or tap Hint for a nudge about where to look and the logic behind it."
       ],
       [
-        "Ask Coach (beta)",
-        "In the 1.1 beta, select a square and tap Coach to ask whether the 6 can go there, check your penciled notes, or learn a technique. Coach explains the move from the puzzle's own rules."
+        "Ask Coach",
+        "Select a square and tap Coach to ask whether the 6 can go there, check your penciled notes, or get a nudge toward the next move. Coach explains the move from the puzzle\u2019s own rules and never gives away the solution."
       ]
     ],
-    "boundary": "Simple Sudoku is free on the U.S. App Store as of December 26, 2026 and requires an iPhone on iOS 17 or later. It has no ads, subscriptions, in-app purchases, or accounts; puzzles, hints, and statistics work offline, and games and preferences stay on the device, with no tracking or third-party analytics. AI Coach is a version 1.1 private beta: guided lessons and basic questions work offline, Apple Intelligence on supported iPhones can help interpret typed questions, and the app does not save questions. Because there is no account or sync service, the developer cannot restore a deleted game.",
+    "boundary": "Simple Sudoku is free on the U.S. App Store as of December 26, 2026 and requires iOS 17 or later. It has no ads, subscriptions, in-app purchases, or accounts; puzzles, hints, statistics, Coach, and the tutorial work offline, and games and preferences stay on the device, with no tracking or third-party analytics. Apple Intelligence on supported iPhones can help interpret typed questions, and the app does not save questions. Because there is no account or sync service, the developer cannot restore a deleted game.",
     "publicUrl": "https://simplesudokuapp.com/",
     "publicLabel": "Visit the app's website",
     "creditUrl": "https://apps.apple.com/us/app/simple-sudoku-quiet-nine/id6852170523",
@@ -266,7 +340,7 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
     "gallery": [
       {
         "image": "/simple-sudoku-screen-paper.webp",
-        "alt": "Simple Sudoku in the Paper theme: a Medium puzzle with the selected square highlighted, Undo, Redo, Erase, Notes, and Hint buttons, and a 1–9 keypad.",
+        "alt": "Simple Sudoku in the Paper theme: a Medium puzzle with the selected square highlighted, Undo, Redo, Erase, Notes, and Hint buttons, and a 1\u20139 keypad.",
         "width": 603,
         "height": 1311,
         "caption": "Paper: a Medium puzzle with Notes, Hint, and a keypad a thumb can reach."
@@ -276,14 +350,14 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
         "alt": "Paper theme. Dashed outlines mark the two empty squares in row 2. Coach asks which two digits are missing.",
         "width": 603,
         "height": 1311,
-        "caption": "Coach, 1.1 beta: Give me a nudge highlights the two empty squares in row 2 and asks which digits are missing."
+        "caption": "Coach: Give me a nudge highlights the two empty squares in row 2 and asks which digits are missing."
       },
       {
         "image": "/simple-sudoku-screen-coach-ask.webp",
         "alt": "Midnight theme. Coach circles the 6 in row 6, directly below the selected square in column 7.",
         "width": 603,
         "height": 1311,
-        "caption": "Ask Coach: “Can 6 go here?” Coach circles a 6 farther down the column, so the square must be 8."
+        "caption": "Ask Coach: \u201cCan 6 go here?\u201d Coach circles a 6 farther down the column, so the square must be 8."
       },
       {
         "image": "/simple-sudoku-screen-coach-notes.webp",
@@ -304,7 +378,7 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
     "title": "TritonAI Harness Chat",
     "group": "campus-tools",
     "category": "Mobile companion for UC San Diego staff",
-    "status": "Available on iOS · v1.6.1 · UC San Diego employees",
+    "status": "Available on iOS \u00b7 v1.6.1 \u00b7 UC San Diego employees",
     "description": "The phone side of the TritonAI Harness: UC San Diego employees ask a question or hand off a task on their iPhone, and the Harness on their Mac or PC does the work, with the answer in one running conversation. Version 1.6 adds search, project filtering, and file previews.",
     "purpose": "Staff do a lot of their work away from a desk: between meetings, on the way across campus, at the end of the day. The Harness already does real work on their computer with their files, calendar, and campus tools. The phone app gives them the same assistant on a second screen, without projects, threads, or model settings to learn.",
     "features": [
@@ -385,6 +459,66 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
         "width": 598,
         "height": 1300,
         "caption": "The Library keeps everything it wrote, with search."
+      }
+    ]
+  },
+  {
+    "slug": "moonhop",
+    "image": "/moonhop-home.webp",
+    "imageAlt": "Moonhop home screen: the nine games in one list \u2014 Moon Hop, Star Sling, Switchback, Twin Stars, Eclipse, Lane Leap, Gravity Flip, Comet Dash, and Orbit Breaker \u2014 each with its goal and progress.",
+    "imageCaption": "Moonhop in the iOS simulator: all nine games in one list, with Daily Hop, Compete, and Bunnies below. Internal TestFlight build 8.",
+    "imageWidth": 603,
+    "imageHeight": 1311,
+    "title": "Moonhop",
+    "group": "personal-apps",
+    "category": "One-tap arcade game",
+    "status": "Internal TestFlight \u00b7 v1.0 build 8",
+    "description": "A one-tap timing game for iPhone: tap when the bunny reaches the mint arc and hop a little closer to the moon. Nine games, 198 levels, Daily Hop, and bosses \u2014 in internal TestFlight.",
+    "purpose": "Moonhop started from an App Store link and a single instruction: make a better version of this game. It keeps the timing game to its purest form \u2014 one tap decides each jump, and a miss is one tap from a retry \u2014 then builds it out to nine games, a galaxy map, and bosses.",
+    "features": [
+      "Nine games: Moon Hop (54 levels) plus 18 each of Star Sling, Switchback, Twin Stars, Eclipse, Lane Leap, Gravity Flip, Comet Dash, and Orbit Breaker \u2014 198 levels in all",
+      "One tap: jump when the bunny reaches the glowing mint arc, with a gold star for perfect timing",
+      "A galaxy map across six themed skies, with 24 bosses and gems to earn",
+      "Daily Hop, Game Center Compete, and eight unlockable bunnies",
+      "Three-star scoring, instant retry, practice, and a guide for every game",
+      "Works offline; progress and iCloud saves carry across devices"
+    ],
+    "steps": [
+      [
+        "Pick a game",
+        "All nine games sit in one list, each with its goal, your progress, and Resume. Start with Moon Hop, or try a different rhythm like Star Sling, Switchback, or Comet Dash."
+      ],
+      [
+        "Tap on the arc",
+        "Tap when the bunny reaches the mint arc to hop. A gold star marks a perfect jump, and each game adds one twist: a second arc, a rotating wheel, a lane switch, or gravity."
+      ],
+      [
+        "Beat the bosses",
+        "Clear a world to reach its boss and earn a gem, then unlock more bunnies and bragging rights on Game Center. Daily Hop gives you a fresh challenge each day."
+      ]
+    ],
+    "boundary": "Moonhop is a personal app in internal TestFlight testing on iPhone and is not on the App Store. It has no ads. Progress is saved on the device and in iCloud; Compete and friend challenges use Game Center, and Daily Hop resets each day. The app has not been submitted to App Review.",
+    "gallery": [
+      {
+        "image": "/moonhop-galaxy-map.webp",
+        "alt": "Moonhop Galaxy map: Saturn's Rings with levels 1\u20135 completed and the level 6 boss ready, and Meteor Valley locked below it.",
+        "width": 390,
+        "height": 844,
+        "caption": "Galaxy map: six worlds per game, a boss at every sixth level, and a gem for beating it."
+      },
+      {
+        "image": "/moonhop-double-orbit.webp",
+        "alt": "Moonhop Star Sling boss 6: a sleeping moon rings two rotating wheels of mint and red segments, with a glowing star ready to fire.",
+        "width": 390,
+        "height": 844,
+        "caption": "Boss 6 in Star Sling: fill the outer wheel, then the inner, and avoid the red shields."
+      },
+      {
+        "image": "/moonhop-bunnies.webp",
+        "alt": "Moonhop Bunnies screen: eight bunnies to unlock \u2014 Snow, Astronaut, Ninja, Golden, Galaxy, Shadow, Rainbow, and Legendary Moon \u2014 each with its unlock condition.",
+        "width": 390,
+        "height": 844,
+        "caption": "Bunnies: eight to unlock with stars, bosses, and Daily Hops."
       }
     ]
   },
@@ -685,14 +819,14 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
     "title": "TritonAI Dictation",
     "group": "campus-tools",
     "category": "Speech-to-text for campus work",
-    "status": "Desktop pilot · Mac and Windows",
-    "description": "System-wide speech-to-text for Mac and Windows, distributed through the TritonAI Harness. Hold a key and speak in any app — email, chat, documents, forms — and the words appear at the cursor, cleaned up by an AI model on UC-hosted infrastructure.",
+    "status": "Desktop pilot \u00b7 Mac and Windows",
+    "description": "System-wide speech-to-text for Mac and Windows, distributed through the TritonAI Harness. Hold a key and speak in any app \u2014 email, chat, documents, forms \u2014 and the words appear at the cursor, cleaned up by an AI model on UC-hosted infrastructure.",
     "purpose": "Typing slows people down most when the words are already in their head: a reply to a colleague, a form field, notes after a meeting. TritonAI Dictation puts voice input into every app on the computer, with filler removal and formatting handled by the same campus AI infrastructure the Harness already uses.",
     "features": [
       "Works in any app: email, chat, documents, and forms",
       "Hold Right Option on a Mac or F8 on Windows, speak, release to insert",
       "AI cleanup removes filler words and false starts",
-      "Formatting adapts to the app — email, chat, or document style",
+      "Formatting adapts to the app \u2014 email, chat, or document style",
       "Three languages: English, Spanish, and French",
       "Voice commands for punctuation, new lines, and bullets",
       "Saved shortcuts: record a message and insert it by voice",
@@ -726,7 +860,7 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
     "title": "UC San Diego Next",
     "group": "campus-tools",
     "category": "Student mobile experience",
-    "status": "Prototype · TestFlight testing",
+    "status": "Prototype \u00b7 TestFlight testing",
     "description": "A student-experience mobile app for UC San Diego: a unified view of academics, money, campus life, and services on the iPhone, with a voice assistant and live public data including transit schedules, library hours, and campus events.",
     "purpose": "Students piece together their day across half a dozen unrelated apps and portals. UC San Diego Next brings academics, finances, campus services, and daily logistics into one place, with a voice assistant that can answer campus questions without navigating menus.",
     "features": [
@@ -740,7 +874,7 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
     "steps": [
       [
         "Start with today",
-        "See the next class, upcoming assignments, and anything that needs attention — holds, payments, or deadlines — in one view."
+        "See the next class, upcoming assignments, and anything that needs attention \u2014 holds, payments, or deadlines \u2014 in one view."
       ],
       [
         "Dig into the detail",
@@ -765,17 +899,20 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
     "title": "Wolf Creek Ski Guide",
     "group": "app-store",
     "category": "Ski-day guide",
-    "status": "Live on the App Store · v1.1.3 · Free, U.S. only",
-    "description": "An independent iPhone and Apple Watch guide to Wolf Creek Ski Area in Colorado: check the drive over US 160, compare snow and grooming, preview four runs in 3D, and record your ski day. Version 1.1.3 is live on the U.S. App Store, free, with push alerts for fresh snow and openings, widgets for the Home Screen, Lock Screen, and Watch face, and a Know before you go card when something on the pass or mountain is out of the ordinary.",
+    "status": "Live on the App Store \u00b7 v1.2.2 \u00b7 Free, U.S. only",
+    "description": "An independent iPhone and Apple Watch guide to Wolf Creek Ski Area in Colorado: check the drive over US 160, compare snow and grooming, preview four runs in 3D, and record your ski day. Version 1.2.2 is live on the U.S. App Store, free \u2014 record on Apple Watch without your iPhone nearby, save workouts to Apple Health, and share a mountain postcard of your runs, vertical feet, and distance. Push alerts, widgets, and the Know before you go card are included.",
     "purpose": "Wolf Creek starts at the pass: whether the day happens depends on US 160, and once you are on the mountain the snow report, lifts, and grooming notices are spread across several places. This guide puts the drive, the mountain, and your own runs in one app that keeps working when service drops.",
     "features": [
+      "Mountain postcard: share your day\u2019s runs, vertical feet, and distance \u2014 and see which run had the biggest drop on multi-run days",
+      "Apple Watch recording without your iPhone nearby; totals sync to My Day when you reconnect",
+      "Save workouts to Apple Health, including past ski days, with a chance to confirm times and check for duplicates first",
       "Know before you go: a US 160 closure, chain law, weather advisory, heavy snow, or lift hold opens at the top of the app",
       "Drive the pass: US 160 road reports, restrictions, and scheduled work from COtrip, with alerts for either approach and notice ahead of a scheduled full closure",
       "Snow and weather: new snowfall, base and summit depths, an hourly forecast, and base, summit, and lift-line cameras",
       "Push alerts for fresh snow, lift and terrain openings, and US 160, plus widgets for the Home Screen, Lock Screen, and Apple Watch face",
       "Terrain: tap a lift area to see its lifts, with lift colors only when a report named that lift in the last two hours",
       "First Descent: preview four runs in 3D as a skier or snowboarder, offline",
-      "My Day: runs, vertical drop, and distance on iPhone, day history with editable dates, and a paired Apple Watch view — GPS samples stay on the phone",
+      "My Day: runs, vertical drop, and distance on iPhone, day history with editable dates, and a paired Apple Watch view \u2014 GPS samples stay on the phone",
       "Trip details and offline maps: ticket estimates, Local Appreciation dates, food, lessons, rentals, Nordic trails, meeting spots, and your parking row"
     ],
     "steps": [
@@ -789,10 +926,10 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
       ],
       [
         "Record your day",
-        "Start My Day to estimate runs, vertical drop, and distance. Progress shows on the Lock Screen or a paired Apple Watch, and you can save a meeting spot and your parking row before you split up."
+        "Start My Day to estimate runs, vertical drop, and distance \u2014 on the phone, or on a paired Apple Watch without the phone nearby. Progress shows on the Lock Screen, and you can save a meeting spot and your parking row before you split up."
       ]
     ],
-    "boundary": "Wolf Creek Ski Guide is an independent app and is not affiliated with Wolf Creek Ski Area or the Colorado Department of Transportation. It is free on the U.S. App Store as of December 21, 2026, requires iOS 17 or later, and has no account, subscription, or ads. Conditions change quickly: check report times, posted signs, and ski patrol instructions, and check the official road report before you drive. Road alert enrollment is limited, and alerts can be delayed or missed. Guest reports are unverified, and the run previews are for orientation only — they cannot show current hazards or establish that a run is open.",
+    "boundary": "Wolf Creek Ski Guide is an independent app and is not affiliated with Wolf Creek Ski Area or the Colorado Department of Transportation. It is free on the U.S. App Store as of December 21, 2026, requires iOS 17 or later, and has no account, subscription, or ads. Conditions change quickly: check report times, posted signs, and ski patrol instructions, and check the official road report before you drive. Road alert enrollment is limited, and alerts can be delayed or missed. Guest reports are unverified, and the run previews are for orientation only \u2014 they cannot show current hazards or establish that a run is open.",
     "publicUrl": "https://wolfcreekskiguide.com/",
     "publicLabel": "Visit the app's website",
     "creditUrl": "https://apps.apple.com/us/app/wolf-creek-ski-guide/id6849562461",
@@ -838,17 +975,17 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
     "title": "Purgatory Ski Guide",
     "group": "app-store",
     "category": "Ski-day guide",
-    "status": "Live on the App Store · v1.1 · Free, U.S. only",
-    "description": "An independent iPhone and Apple Watch guide to Purgatory Resort near Durango, Colorado: US 550 conditions for your approach, snow and grooming, an offline terrain map, and a My day plan to share with your group. Version 1.1 is live on the U.S. App Store, free.",
-    "purpose": "Purgatory starts on US 550, and the day depends on which side you come from: Durango to the south or Silverton over the pass. This guide puts the road, the snow report, the mountain, and the village in one app — built on the same template as Wolf Creek Ski Guide, with a free accountless app and a ten-minute conditions refresh.",
+    "status": "Live on the App Store \u00b7 v1.1.1 \u00b7 Free, U.S. only",
+    "description": "An independent iPhone and Apple Watch guide to Purgatory Resort near Durango, Colorado: US 550 conditions for your approach, snow and grooming, an offline terrain map, and a My day plan to share with your group. Version 1.1.1 is live on the U.S. App Store, free, and now shows snow totals when the resort reports 72-hour snowfall and keeps yesterday\u2019s report until the new one arrives.",
+    "purpose": "Purgatory starts on US 550, and the day depends on which side you come from: Durango to the south or Silverton over the pass. This guide puts the road, the snow report, the mountain, and the village in one app \u2014 built on the same template as Wolf Creek Ski Guide, with a free accountless app and a ten-minute conditions refresh.",
     "features": [
-      "Before you drive: US 550 reports for your approach — Durango or Silverton — with closures and traction restrictions from COtrip",
+      "Before you drive: US 550 reports for your approach \u2014 Durango or Silverton \u2014 with closures and traction restrictions from COtrip",
       "Snow and weather: 24- and 48-hour snowfall, base depth, and an hourly National Weather Service forecast near the base, with the time on every report",
       "Optional push alerts for US 550 restrictions, weather, fresh snow thresholds, pinned lift changes, and resort announcements, checked about every 10 minutes",
       "Terrain: a partial mountain map saved for offline use, trails filtered by difficulty and grooming, favorite lifts pinned, and runs marked skied",
       "Village: dining options, ticket offers, lessons and activities, and resort cameras",
       "My day: an itinerary to share with your group, a one-time meeting pin, trip reminders, and parking notes that stay private",
-      "Record your day: runs, distance, and vertical estimated on iPhone, with totals on the Lock Screen or a paired Apple Watch — the route is never saved",
+      "Record your day: runs, distance, and vertical estimated on iPhone, with totals on the Lock Screen or a paired Apple Watch \u2014 the route is never saved",
       "A conditions widget for the Home Screen"
     ],
     "steps": [
@@ -873,7 +1010,7 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
     "gallery": [
       {
         "image": "/purgatory-ski-guide-today.webp",
-        "alt": "Purgatory Ski Guide Today screen: a base forecast of 25°F with a chance of snow showers, 6 inches of new snow in 24 hours, a 24-inch base, and 10 of 12 lifts open.",
+        "alt": "Purgatory Ski Guide Today screen: a base forecast of 25\u00b0F with a chance of snow showers, 6 inches of new snow in 24 hours, a 24-inch base, and 10 of 12 lifts open.",
         "width": 598,
         "height": 1300,
         "caption": "Today: the base forecast and snow totals, lifts and trails open, and US 550 for your approach."
@@ -904,19 +1041,19 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
   {
     "slug": "immerse",
     "image": "/immerse-scene.webp",
-    "imageAlt": "Immerse live scene: an Order at the café conversation in Ciudad de México, with the spoken exchange in Spanish and the Live indicator.",
-    "imageCaption": "Immerse in the iOS simulator: an Order at the café scene in Mexico City, with the app's sample session.",
+    "imageAlt": "Immerse live scene: an Order at the caf\u00e9 conversation in Ciudad de M\u00e9xico, with the spoken exchange in Spanish and the Live indicator.",
+    "imageCaption": "Immerse in the iOS simulator: an Order at the caf\u00e9 scene in Mexico City, with the app's sample session.",
     "imageWidth": 598,
     "imageHeight": 1300,
     "title": "Immerse",
     "group": "personal-apps",
     "category": "Language immersion",
-    "status": "TestFlight · v0.2.0",
-    "description": "A voice-immersion iPhone app for learning a language by living through it: live voice scenes in a foreign city — a café, a pharmacy, an apartment viewing — spoken in the target language, with corrections after the scene. In internal TestFlight.",
+    "status": "TestFlight \u00b7 v0.2.0",
+    "description": "A voice-immersion iPhone app for learning a language by living through it: live voice scenes in a foreign city \u2014 a caf\u00e9, a pharmacy, an apartment viewing \u2014 spoken in the target language, with corrections after the scene. In internal TestFlight.",
     "purpose": "Language apps teach vocabulary; a trip asks for a conversation. Immerse drops you into the everyday scenes of a city and has you talk your way through them by voice, with a short recap of what worked and what to say better next time.",
     "features": [
-      "Live voice scenes: order at the café, shop at the market, visit the pharmacy, dinner out, take a taxi, view an apartment, and more",
-      "Eight languages, each set in a city: Spanish in Mexico City, French in Lyon, Italian in Bologna, German in Berlin, Portuguese in São Paulo, Japanese in Osaka, Korean in Seoul, Mandarin in Taipei",
+      "Live voice scenes: order at the caf\u00e9, shop at the market, visit the pharmacy, dinner out, take a taxi, view an apartment, and more",
+      "Eight languages, each set in a city: Spanish in Mexico City, French in Lyon, Italian in Bologna, German in Berlin, Portuguese in S\u00e3o Paulo, Japanese in Osaka, Korean in Seoul, Mandarin in Taipei",
       "A four-minute placement chat that finds your level",
       "Scene recaps: what worked, what to say better next time, and the phrases you heard",
       "English on request: ask aloud what was said and the character repeats it in English, then the target language",
@@ -929,7 +1066,7 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
       ],
       [
         "Talk your way through a scene",
-        "Start a scene and speak out loud. The character answers in the target language, and the scene ends on its own — or say that you want to stop."
+        "Start a scene and speak out loud. The character answers in the target language, and the scene ends on its own \u2014 or say that you want to stop."
       ],
       [
         "Review after the scene",
@@ -940,7 +1077,7 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
     "gallery": [
       {
         "image": "/immerse-city.webp",
-        "alt": "Immerse city screen for Ciudad de México: the placement chat and scenes including Order at the café, Shop at the market, and At the pharmacy",
+        "alt": "Immerse city screen for Ciudad de M\u00e9xico: the placement chat and scenes including Order at the caf\u00e9, Shop at the market, and At the pharmacy",
         "width": 598,
         "height": 1300,
         "caption": "A city: the placement chat and scenes by CEFR level."

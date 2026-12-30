@@ -35,7 +35,7 @@ export type HomeUpdatesData = {
 };
 
 export const homeUpdates: HomeUpdatesData = {
-  lastUpdated: '2026-12-26',
+  lastUpdated: '2026-12-30',
   updates: [
     // ── UC San Diego work ─────────────────────────────────────────────
     {
@@ -62,32 +62,32 @@ export const homeUpdates: HomeUpdatesData = {
 
     // ── Personal work ─────────────────────────────────────────────────
     {
-      date: '2026-12-24',
+      date: '2026-12-30',
       area: 'personal',
-      text: 'Purgatory Ski Guide is live on the App Store',
-      note: 'Free for iPhone and Apple Watch: US 550 conditions for the Durango or Silverton approach, an offline terrain map, and a My day plan to share. Version 1.1 adds push alerts and an hourly forecast.',
-      href: 'https://purgatoryskiguide.com/app/',
+      text: 'Powder Rush Freeride is live on the App Store',
+      note: 'Free for iPhone: six trails, skis or a snowboard, ghost racing and Game Center live races, half-speed trick replays, and a weekly top 10.',
+      href: 'https://powderrushfreeride.com/',
     },
     {
-      date: '2026-12-26',
+      date: '2026-12-29',
       area: 'personal',
-      text: 'Simple Sudoku 1.0.0 is live on the App Store',
-      note: 'Free and ad-free: 10,000 offline puzzles, hints that explain the logic, saved games, and three themes. AI Coach is in private 1.1 beta.',
+      text: 'Simple Sudoku 1.2 adds iPad support and Coach',
+      note: 'Play sideways with the keypad beside the board, or with a keyboard. Coach gives a nudge, checks notes, or explains one mistake at a time — offline. Free and ad-free.',
       href: 'https://simplesudokuapp.com/',
     },
     {
-      date: '2026-12-21',
+      date: '2026-12-28',
       area: 'personal',
-      text: 'Wolf Creek Ski Guide is live on the App Store',
-      note: 'Free for iPhone and Apple Watch: US 160 pass conditions, snow and grooming, 3D run previews, and My Day. Version 1.1.3 adds push alerts, widgets, and an hourly forecast.',
+      text: 'Wolf Creek Ski Guide 1.2.2: a postcard of your day',
+      note: 'Share your runs, vertical feet and distance; record on Apple Watch without your iPhone nearby; save workouts to Apple Health.',
       href: 'https://wolfcreekskiguide.com/app',
     },
     {
-      date: '2026-12-21',
+      date: '2026-12-28',
       area: 'personal',
-      text: 'Resolution Companion 1.7.1: quicker daily check-ins',
-      note: 'Check-ins and note edits now save only what changed, Coach has more room for the conversation, and the Journey calendar keeps the month and arrows in view.',
-      href: 'https://resolutioncompanion.com/',
+      text: 'Purgatory Ski Guide 1.1.1 fixes snow totals',
+      note: 'Snow totals now show when the resort reports 72-hour snowfall, and Today keeps yesterday’s report until the new one arrives.',
+      href: 'https://purgatoryskiguide.com/app/',
     },
 
     // ── Media & speaking ──────────────────────────────────────────────

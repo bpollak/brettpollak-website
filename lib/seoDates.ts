@@ -27,13 +27,13 @@ export const SITE_URL = "https://brettcpollak.com";
  */
 export const staticPageDates: Record<string, string> = {
   ...Object.fromEntries(projectWalkthroughs.map(project => [`/products/${project.slug}`, "2026-09-07"])),
-  "/": "2026-12-26",  // Apps: Simple Sudoku + Wolf Creek cards; Harness 0.4.4 dispatch
+  "/": "2026-12-30",  // Apps: Powder Rush Freeride card and version refreshes
   "/work": "2026-12-17",  // November Gateway usage report
-  "/about": "2026-12-26",  // App count refreshed (six in the App Store, names Simple Sudoku)
+  "/about": "2026-12-30",  // App count refreshed (eight in the App Store, names Powder Rush Freeride)
   "/tritongpt": "2026-12-17",  // Harness and Gateway, workshop exercise and usage figures
   "/speaking": "2026-11-20",  // refreshed bio, 2026 topics, May 2026 UC AI Council featured session
-  "/products": "2026-12-26",  // Added Simple Sudoku walkthrough
-  "/products/resolution-companion": "2026-12-21",  // version 1.7.1 live on the App Store
+  "/products": "2026-12-30",  // Added Powder Rush Freeride and Moonhop walkthroughs
+  "/products/resolution-companion": "2026-12-28",  // version 1.7.2 live on the App Store
   "/products/tritonai-harness-chat": "2026-12-16",  // v1.6: search, project filtering, file previews; promoted to campus-tools
   "/products/pocket-relay": "2026-12-13",  // Pocket Relay 1.3.0: rebuilt chat, voice mode, encrypted relay
   "/products/passports-visitor-management": "2026-11-20",  // clarified prototype vs campus production
@@ -49,13 +49,15 @@ export const staticPageDates: Record<string, string> = {
   "/products/steel-city-gameday": "2026-12-17",  // Clarify how to join public and private Crews
   "/products/tritonai-dictation": "2026-12-16",  // new walkthrough: desktop pilot for Mac and Windows
   "/products/uc-san-diego-next": "2026-12-16",  // new walkthrough: student-experience prototype
-  "/products/wolf-creek-ski-guide": "2026-12-26",  // live on the App Store v1.1.3; promoted to app-store group
+  "/products/wolf-creek-ski-guide": "2026-12-28",  // v1.2.2 live: postcard, Watch without iPhone, Apple Health
   "/products/process-discovery": "2026-10-04",  // last entry edit (git history)
   "/products/tritonai-meeting-scheduler": "2026-10-04",  // entry added
   "/products/reviewdraft": "2026-12-16",  // last entry edit (git history)
   "/products/immerse": "2026-12-20",  // new walkthrough: internal TestFlight
-  "/products/simple-sudoku": "2026-12-26",  // new walkthrough: v1.0.0 live on the U.S. App Store
-  "/products/purgatory-ski-guide": "2026-12-26",  // new walkthrough: v1.1 live on the U.S. App Store
+  "/products/simple-sudoku": "2026-12-29",  // v1.2 live: iPad support and Coach
+  "/products/purgatory-ski-guide": "2026-12-28",  // v1.1.1 live: snow-total fix
+  "/products/powder-rush-freeride": "2026-12-30",  // new walkthrough: v1.0 live on the U.S. App Store
+  "/products/moonhop": "2026-12-30",  // new walkthrough: internal TestFlight build 8
 };
 
 /** First-published dates for long-form pages that carry Article JSON-LD. */
