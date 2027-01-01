@@ -465,16 +465,18 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
   {
     "slug": "moonhop",
     "image": "/moonhop-home.webp",
-    "imageAlt": "Moonhop home screen: the nine games in one list \u2014 Moon Hop, Star Sling, Switchback, Twin Stars, Eclipse, Lane Leap, Gravity Flip, Comet Dash, and Orbit Breaker \u2014 each with its goal and progress.",
-    "imageCaption": "Moonhop in the iOS simulator: all nine games in one list, with Daily Hop, Compete, and Bunnies below. Internal TestFlight build 8.",
+    "imageAlt": "Bunny Orbit home screen: the nine games in one list \u2014 Moon Hop, Star Sling, Switchback, Twin Stars, Eclipse, Lane Leap, Gravity Flip, Comet Dash, and Orbit Breaker \u2014 each with its goal and progress.",
+    "imageCaption": "Bunny Orbit in the iOS simulator: all nine games in one list, with Daily Hop, Compete, and Bunnies below. Internal TestFlight build 8.",
     "imageWidth": 603,
     "imageHeight": 1311,
-    "title": "Moonhop",
+    "title": "Bunny Orbit",
     "group": "personal-apps",
     "category": "One-tap arcade game",
-    "status": "Internal TestFlight \u00b7 v1.0 build 8",
-    "description": "A one-tap timing game for iPhone: tap when the bunny reaches the mint arc and hop a little closer to the moon. Nine games, 198 levels, Daily Hop, and bosses \u2014 in internal TestFlight.",
-    "purpose": "Moonhop started from an App Store link and a single instruction: make a better version of this game. It keeps the timing game to its purest form \u2014 one tap decides each jump, and a miss is one tap from a retry \u2014 then builds it out to nine games, a galaxy map, and bosses.",
+    "status": "Coming soon to iPhone and iPad",
+    "publicUrl": "https://bunnyorbit.com/",
+    "publicLabel": "Visit Bunny Orbit",
+    "description": "Nine one-tap arcade games, 198 levels and one sleepy moon. Time each jump, beat the bosses and try a new Daily Hop challenge every day.",
+    "purpose": "Bunny Orbit started with a simple timing challenge. Tap when the bunny reaches the mint arc to hop closer to the moon. Across nine games, the same tap can launch a star, reverse a spin or flip gravity.",
     "features": [
       "Nine games: Moon Hop (54 levels) plus 18 each of Star Sling, Switchback, Twin Stars, Eclipse, Lane Leap, Gravity Flip, Comet Dash, and Orbit Breaker \u2014 198 levels in all",
       "One tap: jump when the bunny reaches the glowing mint arc, with a gold star for perfect timing",
@@ -497,25 +499,25 @@ export const projectWalkthroughs: ProjectWalkthrough[] = [
         "Clear a world to reach its boss and earn a gem, then unlock more bunnies and bragging rights on Game Center. Daily Hop gives you a fresh challenge each day."
       ]
     ],
-    "boundary": "Moonhop is a personal app in internal TestFlight testing on iPhone and is not on the App Store. It has no ads. Progress is saved on the device and in iCloud; Compete and friend challenges use Game Center, and Daily Hop resets each day. The app has not been submitted to App Review.",
+    "boundary": "Bunny Orbit is coming to iPhone and iPad. It has no ads. You can play offline, sync progress through iCloud and challenge friends through Game Center.",
     "gallery": [
       {
         "image": "/moonhop-galaxy-map.webp",
-        "alt": "Moonhop Galaxy map: Saturn's Rings with levels 1\u20135 completed and the level 6 boss ready, and Meteor Valley locked below it.",
+        "alt": "Bunny Orbit Galaxy map: Saturn's Rings with levels 1\u20135 completed and the level 6 boss ready, and Meteor Valley locked below it.",
         "width": 390,
         "height": 844,
         "caption": "Galaxy map: six worlds per game, a boss at every sixth level, and a gem for beating it."
       },
       {
         "image": "/moonhop-double-orbit.webp",
-        "alt": "Moonhop Star Sling boss 6: a sleeping moon rings two rotating wheels of mint and red segments, with a glowing star ready to fire.",
+        "alt": "Bunny Orbit Star Sling boss 6: a sleeping moon rings two rotating wheels of mint and red segments, with a glowing star ready to fire.",
         "width": 390,
         "height": 844,
         "caption": "Boss 6 in Star Sling: fill the outer wheel, then the inner, and avoid the red shields."
       },
       {
         "image": "/moonhop-bunnies.webp",
-        "alt": "Moonhop Bunnies screen: eight bunnies to unlock \u2014 Snow, Astronaut, Ninja, Golden, Galaxy, Shadow, Rainbow, and Legendary Moon \u2014 each with its unlock condition.",
+        "alt": "Bunny Orbit Bunnies screen: eight bunnies to unlock \u2014 Snow, Astronaut, Ninja, Golden, Galaxy, Shadow, Rainbow, and Legendary Moon \u2014 each with its unlock condition.",
         "width": 390,
         "height": 844,
         "caption": "Bunnies: eight to unlock with stars, bosses, and Daily Hops."
