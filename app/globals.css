@@ -606,3 +606,81 @@ html {
 .reading-copy a { color: var(--signal-blue); text-decoration: underline; text-underline-offset: 3px; }
 .reading-copy hr { margin-block: 2rem; border-color: var(--line); }
 .reading-copy strong { color: var(--ink); font-weight: 600; }
+
+/* Decorative product links use the official website covers. The linked
+   walkthroughs still show the full, uncropped original captures. */
+article > a[aria-hidden="true"][href="/products/moonhop"] {
+  aspect-ratio: 1200 / 630;
+  background: #101340 url("/img-opt/bunny-orbit-share.png.1080.webp") center / cover no-repeat;
+}
+article > a[aria-hidden="true"][href="/ai-agent-architecture"] {
+  aspect-ratio: 16 / 9;
+  background: white url("/ai-architecture-linkedin.png") center / contain no-repeat;
+}
+article > a[aria-hidden="true"][href="/products/steel-city-gameday"] {
+  background: #131313 url("/steel-city-gameday-v4.png") center / cover no-repeat;
+}
+article > a[aria-hidden="true"][href="/products/wolf-creek-ski-guide"] {
+  background: #142653 url("/wolf-creek-home.jpg") center / cover no-repeat;
+}
+article > a[aria-hidden="true"]:is([href="/products/moonhop"], [href="/ai-agent-architecture"], [href="/products/steel-city-gameday"], [href="/products/wolf-creek-ski-guide"]) > img {
+  display: none;
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  article > a[aria-hidden="true"][href="/products/moonhop"] {
+    position: relative;
+  }
+  article > a[aria-hidden="true"][href="/products/moonhop"]::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: #101340 url("/bunny-orbit-lane.webp") center / contain no-repeat;
+    opacity: 0;
+    transition: opacity 320ms ease;
+  }
+  article > a[aria-hidden="true"][href="/products/moonhop"]:hover::after {
+    opacity: 1;
+  }
+}
+
+/* Frame tall simulator captures at a legible scale. */
+article > a[aria-hidden="true"]:is([href="/products/numbers-game-hq"], [href="/products/immerse"]) {
+  position: relative;
+  align-items: flex-start;
+  padding: 0;
+  background: linear-gradient(135deg, #116961, #09172e);
+}
+article > a[aria-hidden="true"]:is([href="/products/numbers-game-hq"], [href="/products/immerse"]) > img {
+  position: absolute;
+  top: 6%;
+  width: 71%;
+  height: auto;
+  border: 3px solid #101827;
+  border-radius: 1rem;
+  box-shadow: 0 10px 28px #0007;
+}
+article > a[aria-hidden="true"][href="/products/immerse"] {
+  background: linear-gradient(140deg, #2c3667, #14162a 55%, #bc702a);
+}
+article > a[aria-hidden="true"][href="/products/immerse"] > img {
+  width: 35%;
+  border: 1px solid #ffffff50;
+  z-index: 1;
+}
+article > a[aria-hidden="true"][href="/products/immerse"]::before,
+article > a[aria-hidden="true"][href="/products/immerse"]::after {
+  content: "";
+  position: absolute;
+  top: 18%;
+  bottom: 0;
+  width: 29%;
+  border-radius: .75rem .75rem 0 0;
+  border: 1px solid #ffffff40;
+  background: url("/immerse-city.webp") top center / 100% auto no-repeat;
+  left: 2%;
+}
+article > a[aria-hidden="true"][href="/products/immerse"]::after {
+  left: auto;
+  right: 2%;
+  background-image: url("/immerse-feedback.webp");
+}
