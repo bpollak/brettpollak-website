@@ -9,8 +9,18 @@
  * executing script and GA silently collected nothing (Jan–Sep 2026 outage,
  * diagnosed 2026-09-15). Plain synchronous script tags land in the static
  * HTML and always execute.
+ *
+ * The ID is the web data stream's measurement ID (GA4 Admin > Data streams >
+ * "Brett Pollak Personal Site"). Until 2026-12-20 this file fell back to
+ * 'G-380433232', which is the GA *account* number with a G- prefix, not a
+ * stream: Google served a tag for it and the page sent hits, but they were
+ * discarded, so nothing was recorded. A leftover override carrying that value
+ * is ignored so it cannot bring the outage back.
  */
-const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || 'G-380433232';
+const GA_ACCOUNT_NUMBER_MISTAKEN_FOR_ID = 'G-380433232';
+const configuredId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
+const GA_MEASUREMENT_ID =
+  configuredId && configuredId !== GA_ACCOUNT_NUMBER_MISTAKEN_FOR_ID ? configuredId : 'G-DE5VR4525D';
 
 export default function GoogleAnalytics() {
   return (
